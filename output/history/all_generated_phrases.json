@@ -24663,7 +24663,399 @@
       "transliteration": "deSCan-se sem CUP-la",
       "category": "Positive Life",
       "generated_at": "2026-11-28T21:46:56.157940"
+    },
+    {
+      "english": "I’m on board, with that plan.",
+      "portuguese": "Estou a bordo com esse plano.",
+      "transliteration": "ES-tou a BOR-do com es-se PLAA-no",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-11-29T21:48:11.158965"
+    },
+    {
+      "english": "That sounds reasonable to me.",
+      "portuguese": "Isso soa-me razoável.",
+      "transliteration": "IS-so SOA-me ra-zo-AH-vel",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-11-29T21:48:11.158965"
+    },
+    {
+      "english": "I agree, and here’s why.",
+      "portuguese": "Concordo, e é por isso.",
+      "transliteration": "kon-DOR-do, e e por IS-so",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-11-29T21:48:11.158965"
+    },
+    {
+      "english": "I think we should do it.",
+      "portuguese": "Acho que devemos fazê-lo.",
+      "transliteration": "a-SHOO que de-ve-MOS FA-ze-lo",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-11-29T21:48:11.158965"
+    },
+    {
+      "english": "Yes, that works for me.",
+      "portuguese": "Sim, isso funciona para mim.",
+      "transliteration": "sim, IS-so FUN-ci-o-na pa-ra MIM",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-11-29T21:48:11.158965"
+    },
+    {
+      "english": "I agree in principle, yes.",
+      "portuguese": "Concordo em princípio, sim.",
+      "transliteration": "kon-DOR-do en prin-SI-pio, SIM",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-11-29T21:48:11.158965"
+    },
+    {
+      "english": "That’s not how I’d see it.",
+      "portuguese": "Não vejo isso da mesma forma.",
+      "transliteration": "na-o VE-jo IS-so da MES-ma FOR-ma",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-11-29T21:48:11.158965"
+    },
+    {
+      "english": "Thanks for having my back today.",
+      "portuguese": "Obrigado por estar ao meu lado hoje.",
+      "transliteration": "OBRIGADO por estar ao meu LADO hoje",
+      "category": "Gratitude",
+      "generated_at": "2026-11-29T21:48:11.158965"
+    },
+    {
+      "english": "I truly appreciate your encouragement.",
+      "portuguese": "Eu realmente aprecio o seu incentivo.",
+      "transliteration": "eu REAlmente aPREcio o seu inCENtivo",
+      "category": "Gratitude",
+      "generated_at": "2026-11-29T21:48:11.158965"
+    },
+    {
+      "english": "You made me feel understood, really.",
+      "portuguese": "Você me fez sentir compreendido, de verdade.",
+      "transliteration": "VOCE me fez senTIR comPREENdido, de VERdade",
+      "category": "Gratitude",
+      "generated_at": "2026-11-29T21:48:11.158965"
+    },
+    {
+      "english": "Thank you for checking in with me.",
+      "portuguese": "Obrigado por me checar, por favor.",
+      "transliteration": "OBRIGADO por me cheCAR, por faVOR",
+      "category": "Gratitude",
+      "generated_at": "2026-11-29T21:48:11.158965"
+    },
+    {
+      "english": "Your support gave me confidence to go on.",
+      "portuguese": "O seu apoio me deu confiança para continuar.",
+      "transliteration": "o seu aPOio me deu CONfianca para conTIuAR",
+      "category": "Gratitude",
+      "generated_at": "2026-11-29T21:48:11.158965"
+    },
+    {
+      "english": "Thanks for handling that so quickly.",
+      "portuguese": "Obrigado por resolver isso tão rápido.",
+      "transliteration": "OBRIGADO por reZOLver isSo tão RAPIdo",
+      "category": "Gratitude",
+      "generated_at": "2026-11-29T21:48:11.158965"
+    },
+    {
+      "english": "I needed that kind of reassurance.",
+      "portuguese": "Eu precisava dessa segurança.",
+      "transliteration": "eu preCIsava des sa SEguRANca",
+      "category": "Gratitude",
+      "generated_at": "2026-11-29T21:48:11.158965"
+    },
+    {
+      "english": "Where exactly does it hurt most?",
+      "portuguese": "Onde dói mais, exatamente?",
+      "transliteration": "ON-de DO-i MAI, exa-ta-men-te?",
+      "category": "Emergency & Health",
+      "generated_at": "2026-11-29T21:48:11.158965"
+    },
+    {
+      "english": "When did this start, in minutes?",
+      "portuguese": "Quando começou, há quantos minutos?",
+      "transliteration": "QUAN-do co-me-ÇOU, a quantos mi-NU-tos?",
+      "category": "Emergency & Health",
+      "generated_at": "2026-11-29T21:48:11.158965"
+    },
+    {
+      "english": "Describe it, sharp, burning, or tight?",
+      "portuguese": "Descreva, é uma dor latejante, ardendo ou apertada?",
+      "transliteration": "des-cre-va, e uma dor la-te-jan-te, ar-den-do OU apER-ta-da?",
+      "category": "Emergency & Health",
+      "generated_at": "2026-11-29T21:48:11.158965"
+    },
+    {
+      "english": "Does anything make it better?",
+      "portuguese": "O que melhora, alguma coisa?",
+      "transliteration": "O que me-LHO-ra, al-gU-ma COI-sa?",
+      "category": "Emergency & Health",
+      "generated_at": "2026-11-29T21:48:11.158965"
+    },
+    {
+      "english": "Or does it get worse quickly?",
+      "portuguese": "Ou piora rápido?",
+      "transliteration": "OU PI-o-ra RÁ-pi-do?",
+      "category": "Emergency & Health",
+      "generated_at": "2026-11-29T21:48:11.158965"
+    },
+    {
+      "english": "Can you walk to me safely?",
+      "portuguese": "Você consegue vir até mim com segurança?",
+      "transliteration": "vo-SE con-se-GUE viR a-té miM com se-gu-RAN-ça?",
+      "category": "Emergency & Health",
+      "generated_at": "2026-11-29T21:48:11.158965"
+    },
+    {
+      "english": "Don’t eat or drink right now.",
+      "portuguese": "Não coma nem beba agora, por favor.",
+      "transliteration": "NAO co-ma nem be-ba a-GO-ra, por fa-VOR.",
+      "category": "Emergency & Health",
+      "generated_at": "2026-11-29T21:48:11.158965"
+    },
+    {
+      "english": "How do you greet here, exactly?",
+      "portuguese": "Como vocês se cumprimentam aqui, exatamente?",
+      "transliteration": "KOMo vokes se KUMprimen tam aki, EXatamEnte?",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-11-29T21:48:11.158965"
+    },
+    {
+      "english": "Should I remove my shoes?",
+      "portuguese": "Eu devo tirar os sapatos antes?",
+      "transliteration": "Eu devo TIrar os sapaTOS anTES?",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-11-29T21:48:11.158965"
+    },
+    {
+      "english": "I brought something local, for sharing.",
+      "portuguese": "Trouxe algo local para dividir com todos.",
+      "transliteration": "TROUxe ALgo LOcal pa ra diVIR com TOdos.",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-11-29T21:48:11.158965"
+    },
+    {
+      "english": "What do you pray for during this?",
+      "portuguese": "O que vocês pedem ou agradecem nessa hora?",
+      "transliteration": "O kE voCES pe-dem ou aGRAde-cem nes-sa HOra?",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-11-29T21:48:11.158965"
+    },
+    {
+      "english": "Do people stay for the whole meal?",
+      "portuguese": "As pessoas ficam até o fim da refeição?",
+      "transliteration": "As PESsoas FIKam aTE o FIM da reFEIção?",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-11-29T21:48:11.158965"
+    },
+    {
+      "english": "Tell me the meaning of that symbol.",
+      "portuguese": "Me conta a história desse símbolo.",
+      "transliteration": "me KONta a HIStoria des se SIMbo-lo.",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-11-29T21:48:11.158965"
+    },
+    {
+      "english": "I’m learning the rhythm of greetings.",
+      "portuguese": "Estou aprendendo o ritmo do cumprimento.",
+      "transliteration": "EStou aPREnden-do o RITmo do kumPRIMen-to.",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-11-29T21:48:11.158965"
+    },
+    {
+      "english": "I need a quiet hour to focus.",
+      "portuguese": "Preciso de uma hora em silêncio para focar.",
+      "transliteration": "Preciso de uma HORA EM siLÊncio para FOCar.",
+      "category": "Work & Office",
+      "generated_at": "2026-11-29T21:48:11.158965"
+    },
+    {
+      "english": "Can we set a clear deadline?",
+      "portuguese": "Podemos definir um prazo claro, por favor?",
+      "transliteration": "Podemos definir um PRAZO CLARO, por fAVOR.",
+      "category": "Work & Office",
+      "generated_at": "2026-11-29T21:48:11.158965"
+    },
+    {
+      "english": "I will unblock this for you now.",
+      "portuguese": "Vou desbloquear isso para você agora.",
+      "transliteration": "Vou desBLOquear ISso para VOcê AGOra.",
+      "category": "Work & Office",
+      "generated_at": "2026-11-29T21:48:11.158965"
+    },
+    {
+      "english": "Please keep me in the loop.",
+      "portuguese": "Pode me manter a par do que acontece?",
+      "transliteration": "Pode me MANter a PAR do que aconTEce?",
+      "category": "Work & Office",
+      "generated_at": "2026-11-29T21:48:11.158965"
+    },
+    {
+      "english": "Before we start, what matters most?",
+      "portuguese": "Antes de começarmos, o que é mais importante?",
+      "transliteration": "ANtes de coMEçarEMos, o que é mais imPORtante?",
+      "category": "Work & Office",
+      "generated_at": "2026-11-29T21:48:11.158965"
+    },
+    {
+      "english": "I can take that, no problem.",
+      "portuguese": "Eu posso ficar com isso, sem problema.",
+      "transliteration": "Eu POSso fiCAR com ISso, sem PROblema.",
+      "category": "Work & Office",
+      "generated_at": "2026-11-29T21:48:11.158965"
+    },
+    {
+      "english": "Let’s keep this meeting short.",
+      "portuguese": "Vamos manter esta reunião curta.",
+      "transliteration": "VaMos manTER esta reuNIão CURta.",
+      "category": "Work & Office",
+      "generated_at": "2026-11-29T21:48:11.158965"
+    },
+    {
+      "english": "Try a bad idea on purpose",
+      "portuguese": "Tente uma ideia ruim de propósito, hoje.",
+      "transliteration": "TENTE uma IDEA RUIM de PROPÓSITO, hoje.",
+      "category": "Creativity",
+      "generated_at": "2026-11-29T21:48:11.158965"
+    },
+    {
+      "english": "Write first, edit later, please",
+      "portuguese": "Escreva primeiro, edite depois, com calma.",
+      "transliteration": "ESCREVA PRImeIRO, EDiTE dePOIS, com CALma.",
+      "category": "Creativity",
+      "generated_at": "2026-11-29T21:48:11.158965"
+    },
+    {
+      "english": "Borrow a rhythm, create your own",
+      "portuguese": "Pegue um ritmo emprestado, crie o seu.",
+      "transliteration": "PEgue um RITmo emPREStaDO, CRIE o seu.",
+      "category": "Creativity",
+      "generated_at": "2026-11-29T21:48:11.158965"
+    },
+    {
+      "english": "Let your doodles lead the way",
+      "portuguese": "Deixe seus rabiscos guiarem o caminho.",
+      "transliteration": "DEIxe seus raBIScos GUIarem o CAminho.",
+      "category": "Creativity",
+      "generated_at": "2026-11-29T21:48:11.158965"
+    },
+    {
+      "english": "Turn one photo into ten stories",
+      "portuguese": "Transforme uma foto em dez histórias.",
+      "transliteration": "TRANSforME uma FOto em DEZ HIStórias.",
+      "category": "Creativity",
+      "generated_at": "2026-11-29T21:48:11.158965"
+    },
+    {
+      "english": "Change your scene, change your ideas",
+      "portuguese": "Mude o cenário, mude as ideias.",
+      "transliteration": "MUDE o CEnáRIO, MUDE as iDÉias.",
+      "category": "Creativity",
+      "generated_at": "2026-11-29T21:48:11.158965"
+    },
+    {
+      "english": "Ask, what if the opposite worked?",
+      "portuguese": "Pergunte: e se o contrário funcionar?",
+      "transliteration": "perGUNte: e se o conTRÁrio funCIoNAR?",
+      "category": "Creativity",
+      "generated_at": "2026-11-29T21:48:11.158965"
+    },
+    {
+      "english": "I don’t quit after one bad try.",
+      "portuguese": "Eu não desisto depois de uma tentativa ruim.",
+      "transliteration": "Eu nao DESisto depois de uma tentativa RUIM.",
+      "category": "Perseverance",
+      "generated_at": "2026-11-29T21:48:11.158965"
+    },
+    {
+      "english": "I make it through, even on low energy.",
+      "portuguese": "Eu atravesso, mesmo com pouca energia.",
+      "transliteration": "Eu aTRAVESso, mesmo com POuca ENERgia.",
+      "category": "Perseverance",
+      "generated_at": "2026-11-29T21:48:11.158965"
+    },
+    {
+      "english": "I stay consistent, not just motivated.",
+      "portuguese": "Eu continuo constante, não só motivado.",
+      "transliteration": "Eu conTInuo CONStante, nao so moTIvaDO.",
+      "category": "Perseverance",
+      "generated_at": "2026-11-29T21:48:11.158965"
+    },
+    {
+      "english": "Messy day, steady effort.",
+      "portuguese": "Dia confuso, esforço constante.",
+      "transliteration": "DIA conFUso, ESforco conSTANTE.",
+      "category": "Perseverance",
+      "generated_at": "2026-11-29T21:48:11.158965"
+    },
+    {
+      "english": "I continue quietly, one minute at a time.",
+      "portuguese": "Eu continuo em silêncio, um minuto por vez.",
+      "transliteration": "Eu conTInuo em SIlenCIO, um MInuTo por VEZ.",
+      "category": "Perseverance",
+      "generated_at": "2026-11-29T21:48:11.158965"
+    },
+    {
+      "english": "I handle setbacks, then re-focus.",
+      "portuguese": "Eu lidô com os tropeços, depois volto ao foco.",
+      "transliteration": "Eu LIDo com os TROpeços, dePOIS volTO ao FOco.",
+      "category": "Perseverance",
+      "generated_at": "2026-11-29T21:48:11.158965"
+    },
+    {
+      "english": "Even if it’s slow, I don’t stop.",
+      "portuguese": "Mesmo devagar, eu não paro.",
+      "transliteration": "MESmo deVAgar, eu nao PAro.",
+      "category": "Perseverance",
+      "generated_at": "2026-11-29T21:48:11.158965"
+    },
+    {
+      "english": "I stretch first, then I decide.",
+      "portuguese": "Eu alongo primeiro, depois eu decido.",
+      "transliteration": "Eu alongo PRImeiro, depois eu deCIdo.",
+      "category": "Self Improvement",
+      "generated_at": "2026-11-29T21:48:11.158965"
+    },
+    {
+      "english": "I pause, breathe, and answer kindly.",
+      "portuguese": "Eu paro, respiro e respondo com gentileza.",
+      "transliteration": "Eu paRO, resPIro e resPONdo com genTIleza.",
+      "category": "Self Improvement",
+      "generated_at": "2026-11-29T21:48:11.158965"
+    },
+    {
+      "english": "I tidy one corner, not the whole room.",
+      "portuguese": "Eu organizo um canto, não a casa inteira.",
+      "transliteration": "Eu ORganizo um CANto, nao a caSA INteira.",
+      "category": "Self Improvement",
+      "generated_at": "2026-11-29T21:48:11.158965"
+    },
+    {
+      "english": "I learn one sentence in Portuguese today.",
+      "portuguese": "Eu aprendo uma frase em português hoje.",
+      "transliteration": "Eu aPREndo uma FRAse em porTUguÊs HOje.",
+      "category": "Self Improvement",
+      "generated_at": "2026-11-29T21:48:11.158965"
+    },
+    {
+      "english": "I ask, what would future me want?",
+      "portuguese": "Eu pergunto, o que meu eu do futuro quer?",
+      "transliteration": "Eu perGUNto, o que meu eu do FUtuRO quer?",
+      "category": "Self Improvement",
+      "generated_at": "2026-11-29T21:48:11.158965"
+    },
+    {
+      "english": "I do the smallest brave step now.",
+      "portuguese": "Eu dou o menor passo corajoso agora.",
+      "transliteration": "Eu DAu o MEnoR PASso coRAjoSO aGOra.",
+      "category": "Self Improvement",
+      "generated_at": "2026-11-29T21:48:11.158965"
+    },
+    {
+      "english": "I end meetings with one clear next step.",
+      "portuguese": "Eu termino as reuniões com um próximo passo claro.",
+      "transliteration": "Eu TERmino as reuNIoes com um PRÓximo PASso claRO.",
+      "category": "Self Improvement",
+      "generated_at": "2026-11-29T21:48:11.158965"
     }
   ],
-  "last_updated": "2026-11-28T21:46:56.157940"
+  "last_updated": "2026-11-29T21:48:11.158965"
 }
