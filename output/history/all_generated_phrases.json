@@ -25055,7 +25055,399 @@
       "transliteration": "Eu TERmino as reuNIoes com um PRÓximo PASso claRO.",
       "category": "Self Improvement",
       "generated_at": "2026-11-29T21:48:11.158965"
+    },
+    {
+      "english": "I miss your laugh, come back soon.",
+      "portuguese": "Sinto falta da tua risada, volta logo.",
+      "transliteration": "Sinto FA-LTA da TUA ri-SA-da, VOL-ta LO-go.",
+      "category": "Love",
+      "generated_at": "2026-12-01T04:45:42.816057"
+    },
+    {
+      "english": "Hold me for five minutes, just now.",
+      "portuguese": "Me abraça por cinco minutos, agora.",
+      "transliteration": "Me a-bRA-ça por CIN-co MI-nu-tos, a-GO-ra.",
+      "category": "Love",
+      "generated_at": "2026-12-01T04:45:42.816057"
+    },
+    {
+      "english": "Let’s make tonight easy together.",
+      "portuguese": "Vamos deixar a noite leve, juntos.",
+      "transliteration": "Va-mos dei-XAR a NOI-te LE-ve, JUN-tos.",
+      "category": "Love",
+      "generated_at": "2026-12-01T04:45:42.816057"
+    },
+    {
+      "english": "I want your honesty, even tough days.",
+      "portuguese": "Eu quero tua verdade, mesmo nos dias difíceis.",
+      "transliteration": "Eu QUE-ro tu-a VER-da-de, MES-mo nos DI-as DI-fí-ceis.",
+      "category": "Love",
+      "generated_at": "2026-12-01T04:45:42.816057"
+    },
+    {
+      "english": "Your kindness changes my whole mood.",
+      "portuguese": "A tua gentileza muda meu dia inteiro.",
+      "transliteration": "A tu-a gen-ti-LE-za MU-da meu DI-a in-teI-ro.",
+      "category": "Love",
+      "generated_at": "2026-12-01T04:45:42.816057"
+    },
+    {
+      "english": "I choose you, and I mean it.",
+      "portuguese": "Eu te escolho, e eu quero dizer isso.",
+      "transliteration": "Eu te es-co-LHO, e eu que-ro DI-zer is-so.",
+      "category": "Love",
+      "generated_at": "2026-12-01T04:45:42.816057"
+    },
+    {
+      "english": "I’m proud of how you try.",
+      "portuguese": "Fico feliz com o jeito que você tenta.",
+      "transliteration": "Fi-co FE-liz com o JEI-cho que VO-cê ten-ta.",
+      "category": "Love",
+      "generated_at": "2026-12-01T04:45:42.816057"
+    },
+    {
+      "english": "I let joy meet me halfway.",
+      "portuguese": "Eu deixo a alegria me encontrar.",
+      "transliteration": "Eu deixo a ALEGRIA me encontrar.",
+      "category": "Joy",
+      "generated_at": "2026-12-01T04:45:42.816057"
+    },
+    {
+      "english": "This is my moment to breathe.",
+      "portuguese": "É meu momento, só pra viver.",
+      "transliteration": "E meu MOMENTO, so pra viver.",
+      "category": "Joy",
+      "generated_at": "2026-12-01T04:45:42.816057"
+    },
+    {
+      "english": "I’m smiling, even if quietly.",
+      "portuguese": "Eu sorrio, mesmo que seja baixinho.",
+      "transliteration": "Eu sorRIO, mesmo que seja baixINHO.",
+      "category": "Joy",
+      "generated_at": "2026-12-01T04:45:42.816057"
+    },
+    {
+      "english": "Joy makes everything feel softer.",
+      "portuguese": "A alegria deixa tudo mais leve.",
+      "transliteration": "A ALEGRIA deixa TUDO mais LEVE.",
+      "category": "Joy",
+      "generated_at": "2026-12-01T04:45:42.816057"
+    },
+    {
+      "english": "I choose to notice beauty.",
+      "portuguese": "Eu escolho notar a beleza hoje.",
+      "transliteration": "Eu escolho noTAR a BELEZA hoje.",
+      "category": "Joy",
+      "generated_at": "2026-12-01T04:45:42.816057"
+    },
+    {
+      "english": "My body knows when I’m safe.",
+      "portuguese": "Meu corpo reconhece quando é seguro.",
+      "transliteration": "Meu CORpo reconhece quanDO e seGUro.",
+      "category": "Joy",
+      "generated_at": "2026-12-01T04:45:42.816057"
+    },
+    {
+      "english": "I don’t need reasons to smile.",
+      "portuguese": "Eu sorrio sem precisar de motivo.",
+      "transliteration": "Eu sorRIO sem preciSAR de MOtivo.",
+      "category": "Joy",
+      "generated_at": "2026-12-01T04:45:42.816057"
+    },
+    {
+      "english": "What’s the best card for travel?",
+      "portuguese": "Qual é o melhor cartão para viajar?",
+      "transliteration": "QUAL é o ME-LHOR CAR-tão pa ra VIA-jar?",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-01T04:45:42.816057"
+    },
+    {
+      "english": "Is there a monthly account fee?",
+      "portuguese": "Há alguma taxa mensal pela conta?",
+      "transliteration": "HÁ al-gU-ma TA-xa MEN-sal pe-la CON-ta?",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-01T04:45:42.816057"
+    },
+    {
+      "english": "Where can I deposit a cheque?",
+      "portuguese": "Onde posso depositar um cheque?",
+      "transliteration": "ON-de POS-so de-po-SI-tar um CHE-que?",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-01T04:45:42.816057"
+    },
+    {
+      "english": "Can I get a PIN reset?",
+      "portuguese": "Vocês podem fazer reset do meu PIN?",
+      "transliteration": "VO-cês po-dem FA-zer re-set do MEU PIN?",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-01T04:45:42.816057"
+    },
+    {
+      "english": "I want to cancel a transfer",
+      "portuguese": "Quero cancelar uma transferência, por favor.",
+      "transliteration": "QUE-ro can-CEL-ar uma trans-fe-RÊN-cia, por FA-vor.",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-01T04:45:42.816057"
+    },
+    {
+      "english": "Do you support instant transfers?",
+      "portuguese": "Vocês fazem transferências instantâneas?",
+      "transliteration": "VO-cês FA-zem trans-fe-RÊN-cias in-STAN-tâ-ne-as?",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-01T04:45:42.816057"
+    },
+    {
+      "english": "Can I freeze my account?",
+      "portuguese": "Posso bloquear a minha conta?",
+      "transliteration": "POS-so blo-QUE-ar a mi-nha CON-ta?",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-01T04:45:42.816057"
+    },
+    {
+      "english": "Is the room quiet at night?",
+      "portuguese": "O quarto é silencioso à noite, por favor?",
+      "transliteration": "O QUARTO e SILENcioso à NOITE, POR FAVOR?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-01T04:45:42.816057"
+    },
+    {
+      "english": "Do you have rooms with soundproofing?",
+      "portuguese": "Vocês têm quartos com isolamento acústico?",
+      "transliteration": "VOCÊS TÊM QUARTOS com isolaMENTO aCÚSTICO?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-01T04:45:42.816057"
+    },
+    {
+      "english": "How far is it to the beach?",
+      "portuguese": "A que distância fica a praia, mais ou menos?",
+      "transliteration": "A que DIStância FICA a PRAIA, mais ou MENOS?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-01T04:45:42.816057"
+    },
+    {
+      "english": "Can I request a higher floor?",
+      "portuguese": "Posso pedir um andar mais alto?",
+      "transliteration": "POSso PEdir um ANdar mais ALTO?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-01T04:45:42.816057"
+    },
+    {
+      "english": "Is there a desk for work, please?",
+      "portuguese": "Tem uma mesa para trabalhar no quarto?",
+      "transliteration": "TEM uma MEsa pa ra TRAbaLHAR no QUARto?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-01T04:45:42.816057"
+    },
+    {
+      "english": "Do you offer luggage storage after check out?",
+      "portuguese": "Vocês guardam as malas depois do check-out?",
+      "transliteration": "VOcês GUARdam as MALas dePOIS do CHECK-out?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-01T04:45:42.816057"
+    },
+    {
+      "english": "What is the parking cost per day?",
+      "portuguese": "Quanto custa o estacionamento por dia?",
+      "transliteration": "QUANto CUsTA o EStaCIonaMENto POR diA?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-01T04:45:42.816057"
+    },
+    {
+      "english": "Hi, it s me, call when you can.",
+      "portuguese": "Oi, sou eu, liga quando puderes.",
+      "transliteration": "Oi, sou EU, LIGA quando PUDERES.",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-01T04:45:42.816057"
+    },
+    {
+      "english": "I left you a voicemail, did you get it?",
+      "portuguese": "Deixei uma mensagem na caixa, você recebeu?",
+      "transliteration": "DeIXEI uma MENsagem na CAIXa, VOCE receBEU?",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-01T04:45:42.816057"
+    },
+    {
+      "english": "Are you available right now?",
+      "portuguese": "Você está disponível agora?",
+      "transliteration": "VOCE esta DISponivel AGoRA?",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-01T04:45:42.816057"
+    },
+    {
+      "english": "I m calling about the package delivery.",
+      "portuguese": "Estou ligando sobre a entrega do pacote.",
+      "transliteration": "EStou liGANdo soBRE a ENtrega do PACote.",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-01T04:45:42.816057"
+    },
+    {
+      "english": "Can we schedule a call for tomorrow?",
+      "portuguese": "Podemos marcar uma ligação para amanhã?",
+      "transliteration": "POdemos MARcar uma liGAcao para Amanha?",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-01T04:45:42.816057"
+    },
+    {
+      "english": "I need to change our meeting time.",
+      "portuguese": "Preciso mudar o horário do nosso encontro.",
+      "transliteration": "PreCIso muDAR o HORario do NOSso enCONtro.",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-01T04:45:42.816057"
+    },
+    {
+      "english": "Thanks, I got your message.",
+      "portuguese": "Obrigado, recebi sua mensagem.",
+      "transliteration": "OBRIGado, reCEbi sua MENsagem.",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-01T04:45:42.816057"
+    },
+    {
+      "english": "Is this bus going to the airport?",
+      "portuguese": "Este ônibus vai para o aeroporto?",
+      "transliteration": "Este ôNibus vai para o aERporto?",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-01T04:45:42.816057"
+    },
+    {
+      "english": "Which stop should I get off at?",
+      "portuguese": "Em que ponto devo descer?",
+      "transliteration": "Em que PONto deVO desCER?",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-01T04:45:42.816057"
+    },
+    {
+      "english": "Do I need to tap the card again?",
+      "portuguese": "Preciso encostar o cartão de novo?",
+      "transliteration": "PreCIso enCOChar o CARtão de NOvo?",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-01T04:45:42.816057"
+    },
+    {
+      "english": "Where do I validate the ticket?",
+      "portuguese": "Onde eu valido o bilhete?",
+      "transliteration": "ONde eu VAli do biLHETE?",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-01T04:45:42.816057"
+    },
+    {
+      "english": "How much is a single ride?",
+      "portuguese": "Quanto custa uma viagem só de ida?",
+      "transliteration": "QUANto cusTA uMA viAgem SÓ de iDA?",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-01T04:45:42.816057"
+    },
+    {
+      "english": "Can I use my phone ticket here?",
+      "portuguese": "Posso usar o bilhete no celular?",
+      "transliteration": "POSso uSAR o biLHETE no ceLuLAR?",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-01T04:45:42.816057"
+    },
+    {
+      "english": "Does this line run at night too?",
+      "portuguese": "Essa linha funciona de noite também?",
+      "transliteration": "ESsa liNha FUNciona de NOIte tamBÉM?",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-01T04:45:42.816057"
+    },
+    {
+      "english": "Morning coffee, but no rush today.",
+      "portuguese": "Meu café da manhã, mas sem pressa hoje.",
+      "transliteration": "Meu CAFÉ da manhã, MAS sem PREssa HOje.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-01T04:45:42.816057"
+    },
+    {
+      "english": "I listen to music while dressing.",
+      "portuguese": "Eu coloco uma música enquanto me arrumo.",
+      "transliteration": "Eu COloCO uma MÚsiCA enQUANto me aRUMo.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-01T04:45:42.816057"
+    },
+    {
+      "english": "Brush teeth, then smile in the mirror.",
+      "portuguese": "Escovo os dentes, e sorrio no espelho.",
+      "transliteration": "EsCOvo os DENtes, e sorRIO no esPELho.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-01T04:45:42.816057"
+    },
+    {
+      "english": "I check the weather before I go.",
+      "portuguese": "Eu confiro a previsão do tempo antes de sair.",
+      "transliteration": "Eu conFIro a preVISÃo do TEMpo ANtes de SAIR.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-01T04:45:42.816057"
+    },
+    {
+      "english": "I refill my reusable bottle right now.",
+      "portuguese": "Eu reabasteço minha garrafa reutilizável agora.",
+      "transliteration": "Eu reAUSteço miNHa GARrafa reUTiLIzÁvel aGOra.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-01T04:45:42.816057"
+    },
+    {
+      "english": "I take a short walk after lunch.",
+      "portuguese": "Eu dou uma voltinha depois do almoço.",
+      "transliteration": "Eu DAU uma volTINha dePOIS do AÇmo.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-01T04:45:42.816057"
+    },
+    {
+      "english": "I make a quick list for tonight.",
+      "portuguese": "Eu anoto uma lista rápida para hoje à noite.",
+      "transliteration": "Eu aNOto uma LISta RÁpiDa paRa HOje À NOite.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-01T04:45:42.816057"
+    },
+    {
+      "english": "I can pause, then continue.",
+      "portuguese": "Eu posso pausar, e depois continuar.",
+      "transliteration": "Eu POSSO pausar, e DEPOIS continuar.",
+      "category": "Confidence",
+      "generated_at": "2026-12-01T04:45:42.816057"
+    },
+    {
+      "english": "I deserve to take up space.",
+      "portuguese": "Eu mereço ocupar espaço.",
+      "transliteration": "Eu MEREÇO ocupar ESpaço.",
+      "category": "Confidence",
+      "generated_at": "2026-12-01T04:45:42.816057"
+    },
+    {
+      "english": "My voice counts, even quietly.",
+      "portuguese": "Minha voz conta, mesmo baixinho.",
+      "transliteration": "MiNHA VOZ CONTA, mes-mo baIXINHO.",
+      "category": "Confidence",
+      "generated_at": "2026-12-01T04:45:42.816057"
+    },
+    {
+      "english": "I make a call, then accept it.",
+      "portuguese": "Eu decido, e depois aceito.",
+      "transliteration": "Eu deCIdo, e dePOIS aCEiTO.",
+      "category": "Confidence",
+      "generated_at": "2026-12-01T04:45:42.816057"
+    },
+    {
+      "english": "I set boundaries and stay kind.",
+      "portuguese": "Eu coloco limites, e continuo sendo gentil.",
+      "transliteration": "Eu coLOCO LImites, e conTInuo senDO GENtil.",
+      "category": "Confidence",
+      "generated_at": "2026-12-01T04:45:42.816057"
+    },
+    {
+      "english": "I ask, without needing permission.",
+      "portuguese": "Eu peço, sem precisar de permissão.",
+      "transliteration": "Eu PEÇO, sem preCIsar de perMISsão.",
+      "category": "Confidence",
+      "generated_at": "2026-12-01T04:45:42.816057"
+    },
+    {
+      "english": "I can start before I feel ready.",
+      "portuguese": "Eu posso começar antes de estar pronto.",
+      "transliteration": "Eu posSO coMEçar ANtes de esTAR PRONto.",
+      "category": "Confidence",
+      "generated_at": "2026-12-01T04:45:42.816057"
     }
   ],
-  "last_updated": "2026-11-29T21:48:11.158965"
+  "last_updated": "2026-12-01T04:45:42.816057"
 }

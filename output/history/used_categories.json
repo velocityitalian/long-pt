@@ -675,7 +675,39 @@
     {
       "category": "Self Improvement",
       "date": "2026-11-29"
+    },
+    {
+      "category": "Love",
+      "date": "2026-12-01"
+    },
+    {
+      "category": "Joy",
+      "date": "2026-12-01"
+    },
+    {
+      "category": "Banking & Money",
+      "date": "2026-12-01"
+    },
+    {
+      "category": "Hotel & Accommodation",
+      "date": "2026-12-01"
+    },
+    {
+      "category": "Phone Calls & Messages",
+      "date": "2026-12-01"
+    },
+    {
+      "category": "Public Transportation",
+      "date": "2026-12-01"
+    },
+    {
+      "category": "Daily Routine",
+      "date": "2026-12-01"
+    },
+    {
+      "category": "Confidence",
+      "date": "2026-12-01"
     }
   ],
-  "last_updated": "2026-11-29T21:48:11.176969"
+  "last_updated": "2026-12-01T04:45:42.838461"
 }
