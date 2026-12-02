@@ -25447,7 +25447,399 @@
       "transliteration": "Eu posSO coMEçar ANtes de esTAR PRONto.",
       "category": "Confidence",
       "generated_at": "2026-12-01T04:45:42.816057"
+    },
+    {
+      "english": "Excuse me, where is the nearest ATM?",
+      "portuguese": "Com licença, onde fica o caixa eletrônico mais próximo?",
+      "transliteration": "Com LICSENÇA, onde fica o KAIXA eletrônico mais PRÓXimo?",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-02T12:30:40.541515"
+    },
+    {
+      "english": "How can I reach the train station?",
+      "portuguese": "Como eu chego à estação de trem?",
+      "transliteration": "KoMO eu CHEgo à ESTAção de TREm?",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-02T12:30:40.541515"
+    },
+    {
+      "english": "Is there a pedestrian bridge nearby?",
+      "portuguese": "Tem uma ponte para pedestres por aqui?",
+      "transliteration": "Tem uma PONte para peDESTres por AQUI?",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-02T12:30:40.541515"
+    },
+    {
+      "english": "What’s the fastest way by bus?",
+      "portuguese": "Qual é o caminho mais rápido de ônibus?",
+      "transliteration": "Qual é o KAminho mais RÁpido de ÔNibus?",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-02T12:30:40.541515"
+    },
+    {
+      "english": "Can I walk there from here?",
+      "portuguese": "Dá para ir a pé daqui?",
+      "transliteration": "DA para ir a PÉ DAQUI?",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-02T12:30:40.541515"
+    },
+    {
+      "english": "Which exit should I take?",
+      "portuguese": "Qual saída eu devo pegar?",
+      "transliteration": "Qual SAÍda eu deVO PEgar?",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-02T12:30:40.541515"
+    },
+    {
+      "english": "Where’s the nearest crosswalk?",
+      "portuguese": "Onde fica a faixa de pedestres mais perto?",
+      "transliteration": "Onde fica a FAIXa de peDESTres mais PERto?",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-02T12:30:40.541515"
+    },
+    {
+      "english": "Choose the long path, not the quick fix",
+      "portuguese": "Escolha o caminho longo, não o atalho",
+      "transliteration": "escolha o CAMInho lonGO, nAO o aTAlo",
+      "category": "Wisdom",
+      "generated_at": "2026-12-02T12:30:40.541515"
+    },
+    {
+      "english": "Wisdom is asking, then waiting",
+      "portuguese": "Sabedoria é perguntar, e depois esperar",
+      "transliteration": "saBEDOria é perGUNtar, e dePOIS esPErar",
+      "category": "Wisdom",
+      "generated_at": "2026-12-02T12:30:40.541515"
+    },
+    {
+      "english": "Say it simply, and mean it",
+      "portuguese": "Diga de forma simples, e diga com verdade",
+      "transliteration": "DIga de FORma SIMples, e DIga com verDAde",
+      "category": "Wisdom",
+      "generated_at": "2026-12-02T12:30:40.541515"
+    },
+    {
+      "english": "Before reacting, check your assumptions",
+      "portuguese": "Antes de reagir, verifique as suas suposições",
+      "transliteration": "ANtes de reAgir, veRIfique as suas suPOsições",
+      "category": "Wisdom",
+      "generated_at": "2026-12-02T12:30:40.541515"
+    },
+    {
+      "english": "Your pace can be wise",
+      "portuguese": "O seu ritmo pode ser sábio",
+      "transliteration": "o seU RITmo poDE ser SÁbio",
+      "category": "Wisdom",
+      "generated_at": "2026-12-02T12:30:40.541515"
+    },
+    {
+      "english": "Let silence do its work",
+      "portuguese": "Deixe o silêncio fazer o trabalho",
+      "transliteration": "deiXe o siÊncio faZER o traBAlho",
+      "category": "Wisdom",
+      "generated_at": "2026-12-02T12:30:40.541515"
+    },
+    {
+      "english": "Trust effort, not hype",
+      "portuguese": "Confie no esforço, não na empolgação",
+      "transliteration": "conFIE no ESforço, nAO na emPOlgaçao",
+      "category": "Wisdom",
+      "generated_at": "2026-12-02T12:30:40.541515"
+    },
+    {
+      "english": "Turn toward what you hear",
+      "portuguese": "Vire a atenção para o que você ouve.",
+      "transliteration": "Vire a ATENÇÃO para o que VOCÊ OUVE.",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-02T12:30:40.541515"
+    },
+    {
+      "english": "Relax your eyes, see clearly",
+      "portuguese": "Relaxe os olhos, veja com clareza.",
+      "transliteration": "Re-LAxe os OLhos, VEja com CLA-reza.",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-02T12:30:40.541515"
+    },
+    {
+      "english": "Notice your hands without judging",
+      "portuguese": "Perceba suas mãos sem julgar.",
+      "transliteration": "Per-ce-ba su-AS MÃOs sem JUlgar.",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-02T12:30:40.541515"
+    },
+    {
+      "english": "Feel your breath behind your ribs",
+      "portuguese": "Sinta a respiração por trás das costelas.",
+      "transliteration": "SINta a res-piRA-ção por TRÁS das COS-te-las.",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-02T12:30:40.541515"
+    },
+    {
+      "english": "Let your thoughts arrive and leave",
+      "portuguese": "Deixe os pensamentos chegarem e irem embora.",
+      "transliteration": "Dei-xe os pen-SA-men-tos che-gaREM e irem em-bORa.",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-02T12:30:40.541515"
+    },
+    {
+      "english": "Soften your belly, unclench",
+      "portuguese": "Amac I e o abdômen, solte.",
+      "transliteration": "A-mA-c i e o ab-DÔ-men, sol-te.",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-02T12:30:40.541515"
+    },
+    {
+      "english": "Stop scrolling, feel this moment",
+      "portuguese": "Pare de rolar a tela e sinta este momento.",
+      "transliteration": "PAre de ro-lAR a te-la e SINta es-te MO-men-to.",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-02T12:30:40.541515"
+    },
+    {
+      "english": "I’m ready to do what matters.",
+      "portuguese": "Estou pronto para fazer o que importa.",
+      "transliteration": "ES-too PRON-too pa-ra fa-ZER oo kee IMpor-ta",
+      "category": "Purpose",
+      "generated_at": "2026-12-02T12:30:40.541515"
+    },
+    {
+      "english": "Today, I choose to trust myself.",
+      "portuguese": "Hoje, escolho confiar em mim.",
+      "transliteration": "OH-je, es-co-LHO con-fiar een MIM",
+      "category": "Purpose",
+      "generated_at": "2026-12-02T12:30:40.541515"
+    },
+    {
+      "english": "My purpose is serving with respect.",
+      "portuguese": "Meu propósito é servir com respeito.",
+      "transliteration": "MEU pro-PÓ-si-too ee ser-VIR com reSPEI-too",
+      "category": "Purpose",
+      "generated_at": "2026-12-02T12:30:40.541515"
+    },
+    {
+      "english": "I’m here to build real connection.",
+      "portuguese": "Estou aqui para construir conexões de verdade.",
+      "transliteration": "ES-tou a-kee pa-ra con-STROO-eer con-EX-ões je VER-da-de",
+      "category": "Purpose",
+      "generated_at": "2026-12-02T12:30:40.541515"
+    },
+    {
+      "english": "I move forward with kindness, on purpose.",
+      "portuguese": "Eu avanço com gentileza, de propósito.",
+      "transliteration": "eu AVAN-so com jen-tee-LEH-za, de pro-PÓ-si-too",
+      "category": "Purpose",
+      "generated_at": "2026-12-02T12:30:40.541515"
+    },
+    {
+      "english": "My purpose is learning to set boundaries.",
+      "portuguese": "Meu propósito é aprender a colocar limites.",
+      "transliteration": "MEU pro-PÓ-si-too ee a-pren-der a koh-lo-car LIM-ites",
+      "category": "Purpose",
+      "generated_at": "2026-12-02T12:30:40.541515"
+    },
+    {
+      "english": "I want to be a steady presence.",
+      "portuguese": "Quero ser uma presença constante.",
+      "transliteration": "KEH-ro ser oo-ma PRE-zen-sa kon-STAN-te",
+      "category": "Purpose",
+      "generated_at": "2026-12-02T12:30:40.541515"
+    },
+    {
+      "english": "I return to my breath, gently.",
+      "portuguese": "Eu volto à minha respiração, com suavidade.",
+      "transliteration": "Eu VOLTO à MINHA respiRAÇÃO, com suAviDADE.",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-02T12:30:40.541515"
+    },
+    {
+      "english": "My chest softens, and I’m safe.",
+      "portuguese": "Meu peito amolece, e eu estou em segurança.",
+      "transliteration": "Meu PEIto aMOLEce, e eu esTOU em seGUranÇA.",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-02T12:30:40.541515"
+    },
+    {
+      "english": "I let the day be imperfect.",
+      "portuguese": "Eu deixo o dia ser imperfeito.",
+      "transliteration": "Eu deiXO o DIA ser imPERFEIto.",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-02T12:30:40.541515"
+    },
+    {
+      "english": "I loosen my grip on outcomes.",
+      "portuguese": "Eu solto o controle sobre os resultados.",
+      "transliteration": "Eu SOlto o conTROle soBRE os reSULtaDOS.",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-02T12:30:40.541515"
+    },
+    {
+      "english": "I choose patience over reacting.",
+      "portuguese": "Eu escolho a paciência em vez de reagir.",
+      "transliteration": "Eu esCOLho a paCIênCIA em vez de reAGIR.",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-02T12:30:40.541515"
+    },
+    {
+      "english": "I hear my body, not my worry.",
+      "portuguese": "Eu ouço meu corpo, não a minha preocupação.",
+      "transliteration": "Eu OUço meu CORpo, não a miNHA preocuPAÇÃO.",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-02T12:30:40.541515"
+    },
+    {
+      "english": "Even this feeling can pass.",
+      "portuguese": "Até este sentimento pode passar.",
+      "transliteration": "Ate esTE senTIMENto poDE pasSAR.",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-02T12:30:40.541515"
+    },
+    {
+      "english": "Give me a moment, I’m here.",
+      "portuguese": "Me dá um minuto, eu tô aqui.",
+      "transliteration": "Me DA um MI-Nu-to, eu tô A-qui.",
+      "category": "Patience",
+      "generated_at": "2026-12-02T12:30:40.541515"
+    },
+    {
+      "english": "I can handle slow progress.",
+      "portuguese": "Eu aguento progresso devagar.",
+      "transliteration": "Eu AGUEN-to pro-GRE-so de-VA-gar.",
+      "category": "Patience",
+      "generated_at": "2026-12-02T12:30:40.541515"
+    },
+    {
+      "english": "I let my mind catch up.",
+      "portuguese": "Eu deixo minha mente alcançar.",
+      "transliteration": "Eu deI-xo mi-Nha MEN-te al-can-ÇAR.",
+      "category": "Patience",
+      "generated_at": "2026-12-02T12:30:40.541515"
+    },
+    {
+      "english": "I choose steadiness over speed.",
+      "portuguese": "Eu escolho firmeza em vez de pressa.",
+      "transliteration": "Eu es-co-LHO FIR-me-za em VEZ de PRES-sa.",
+      "category": "Patience",
+      "generated_at": "2026-12-02T12:30:40.541515"
+    },
+    {
+      "english": "Today, I don’t force outcomes.",
+      "portuguese": "Hoje, eu não forço os resultados.",
+      "transliteration": "HO-Je, eu não FOR-ço os re-SUL-ta-dos.",
+      "category": "Patience",
+      "generated_at": "2026-12-02T12:30:40.541515"
+    },
+    {
+      "english": "I’ll wait, then try again calmly.",
+      "portuguese": "Eu espero, e depois tento de novo, com calma.",
+      "transliteration": "Eu es-pe-ro, e de-POIS ten-to de NO-vo, com CAL-ma.",
+      "category": "Patience",
+      "generated_at": "2026-12-02T12:30:40.541515"
+    },
+    {
+      "english": "I respond after I feel ready.",
+      "portuguese": "Eu respondo quando eu estiver pronto.",
+      "transliteration": "Eu res-PON-do quan-do eu es-ti-ver PRON-to.",
+      "category": "Patience",
+      "generated_at": "2026-12-02T12:30:40.541515"
+    },
+    {
+      "english": "I ll call my mom after work",
+      "portuguese": "Eu ligo para a minha mãe depois do trabalho.",
+      "transliteration": "Eu LIGO para a MINHA MÃE depois do TRABALHO.",
+      "category": "Family & Home",
+      "generated_at": "2026-12-02T12:30:40.541515"
+    },
+    {
+      "english": "Who takes out the trash tonight?",
+      "portuguese": "Quem tira o lixo esta noite?",
+      "transliteration": "Quem TIra o LIXO esTA noiTE?",
+      "category": "Family & Home",
+      "generated_at": "2026-12-02T12:30:40.541515"
+    },
+    {
+      "english": "Let s do a family check-in",
+      "portuguese": "Vamos fazer um check-in em família.",
+      "transliteration": "Vamos faZER um CHECK-in em FAmilia.",
+      "category": "Family & Home",
+      "generated_at": "2026-12-02T12:30:40.541515"
+    },
+    {
+      "english": "The sofa cover is in the closet",
+      "portuguese": "A capa do sofá está no armário.",
+      "transliteration": "A CAPA do SOFÁ esTA no arMÁrio.",
+      "category": "Family & Home",
+      "generated_at": "2026-12-02T12:30:40.541515"
+    },
+    {
+      "english": "Can we hang coats by the door?",
+      "portuguese": "Podemos pendurar os casacos na porta?",
+      "transliteration": "PoDEmos penDURar os caSAcos na PORta?",
+      "category": "Family & Home",
+      "generated_at": "2026-12-02T12:30:40.541515"
+    },
+    {
+      "english": "I m making pancakes for the kids",
+      "portuguese": "Estou fazendo panquecas para as crianças.",
+      "transliteration": "EStou faZENdo panQUEcas para as CRIANças.",
+      "category": "Family & Home",
+      "generated_at": "2026-12-02T12:30:40.541515"
+    },
+    {
+      "english": "We need fresh towels for guests",
+      "portuguese": "Precisamos de toalhas limpas para os convidados.",
+      "transliteration": "PreCIsaMOS de TOalhas LIMpas para os conVIdaDOS.",
+      "category": "Family & Home",
+      "generated_at": "2026-12-02T12:30:40.541515"
+    },
+    {
+      "english": "We need another basket of bread",
+      "portuguese": "Podem trazer mais um cesto de pão, por favor.",
+      "transliteration": "PO-dem TRAR mais um CES-to de PÃO, por FA-voR.",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-02T12:30:40.541515"
+    },
+    {
+      "english": "Can I get extra napkins, please?",
+      "portuguese": "Pode me dar guardanapos a mais, por favor.",
+      "transliteration": "PO-de me dar guar-daNA-pos a MAIS, por FA-voR.",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-02T12:30:40.541515"
+    },
+    {
+      "english": "Do you have nonalcoholic drinks?",
+      "portuguese": "Vocês têm bebidas sem álcool?",
+      "transliteration": "VO-cês TÊM be-BI-das SEM ÁL-co?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-02T12:30:40.541515"
+    },
+    {
+      "english": "I’ll take sparkling water instead",
+      "portuguese": "Prefiro água com gás, por favor.",
+      "transliteration": "pre-FI-ro ÁU-a com GÁS, por FA-voR.",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-02T12:30:40.541515"
+    },
+    {
+      "english": "Can I see the specials, please?",
+      "portuguese": "Tem sugestões do dia, por favor?",
+      "transliteration": "TEM su-GES-tões do DIA, por FA-voR?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-02T12:30:40.541515"
+    },
+    {
+      "english": "Is the seafood fresh today?",
+      "portuguese": "O peixe do mar é fresco hoje?",
+      "transliteration": "o PEI-che do MAR é FRES-co HO-je?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-02T12:30:40.541515"
+    },
+    {
+      "english": "What’s the spiciest option here?",
+      "portuguese": "Qual é a opção mais apimentada aqui?",
+      "transliteration": "qual é a op-ção mais a-pi-men-TA-da A-qui?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-02T12:30:40.541515"
     }
   ],
-  "last_updated": "2026-12-01T04:45:42.816057"
+  "last_updated": "2026-12-02T12:30:40.541515"
 }
