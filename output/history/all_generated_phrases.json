@@ -26231,7 +26231,399 @@
       "transliteration": "Es-TÔ pen-san-do num BRUNCH de DO-min-go",
       "category": "Making Plans",
       "generated_at": "2026-12-03T17:24:33.967951"
+    },
+    {
+      "english": "Where do I go for boarding?",
+      "portuguese": "Para onde eu vou para fazer o embarque?",
+      "transliteration": "PaRa onde eu VOu paRa FAzer o emBARque?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-04T22:02:50.210183"
+    },
+    {
+      "english": "How do I find my departure terminal?",
+      "portuguese": "Como encontro o meu terminal de partida?",
+      "transliteration": "KOmo ENcontrO o MEU terMINAL de PARtida?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-04T22:02:50.210183"
+    },
+    {
+      "english": "Is there a place to charge my phone?",
+      "portuguese": "Tem algum lugar para carregar meu celular?",
+      "transliteration": "TEM alGUM luGAR paRa carREGar meu seLULAUr?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-04T22:02:50.210183"
+    },
+    {
+      "english": "Where can I buy a SIM card?",
+      "portuguese": "Onde posso comprar um chip SIM?",
+      "transliteration": "ONde POSso COMprar um chip SIM?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-04T22:02:50.210183"
+    },
+    {
+      "english": "Can I get help with my stroller?",
+      "portuguese": "Vocês podem ajudar com o carrinho?",
+      "transliteration": "VOcês poDEM ajuDAR com o carRInho?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-04T22:02:50.210183"
+    },
+    {
+      "english": "Do you have a lost and found desk?",
+      "portuguese": "Vocês têm um achados e perdidos?",
+      "transliteration": "VOcês TEM um aCHAdoS e PERdiDOS?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-04T22:02:50.210183"
+    },
+    {
+      "english": "I need wheelchair assistance, please.",
+      "portuguese": "Preciso de assistência para cadeira de rodas, por favor.",
+      "transliteration": "PREciSO de asSiSTênciA paRa CAdeiRa de ROdas, por faVOR.",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-04T22:02:50.210183"
+    },
+    {
+      "english": "Can I get a small Americano?",
+      "portuguese": "Posso pedir um Americano pequeno?",
+      "transliteration": "POS-so PED-ir um a-me-ri-CAN-o PE-que-no",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-04T22:02:50.210183"
+    },
+    {
+      "english": "What bread is best for sandwiches?",
+      "portuguese": "Qual é o melhor pão para sanduíches?",
+      "transliteration": "QUAL é o me-LHOR PÃO pa-ra SAN-duí-ches",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-04T22:02:50.210183"
+    },
+    {
+      "english": "Do you have hot chocolate today?",
+      "portuguese": "Vocês têm chocolate quente hoje?",
+      "transliteration": "VO-cês TÊM CHO-co-late QUEN-te HO-je",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-04T22:02:50.210183"
+    },
+    {
+      "english": "Is the croissant buttery, not dry?",
+      "portuguese": "O croissant é amanteigado, não fica seco?",
+      "transliteration": "o croi-SANT é aMAN-tei-ga-do, não FI-ca SE-co",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-04T22:02:50.210183"
+    },
+    {
+      "english": "Can I try a mini tart, please?",
+      "portuguese": "Posso provar uma tartaleta pequena, por favor?",
+      "transliteration": "POS-so pro-VAR u-ma tar-ta-LE-ta PE-que-na, por FA-vor",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-04T22:02:50.210183"
+    },
+    {
+      "english": "What’s the filling in the brioche?",
+      "portuguese": "Qual é o recheio do brioche?",
+      "transliteration": "qual é o re-CHEI-o do brio-SHE",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-04T22:02:50.210183"
+    },
+    {
+      "english": "Is there a sugar-free jam option?",
+      "portuguese": "Tem alguma geleia sem açúcar?",
+      "transliteration": "TEm al-gU-ma ge-lei-a SEM a-ÇÚ-car",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-04T22:02:50.210183"
+    },
+    {
+      "english": "I grow by staying consistent, quietly",
+      "portuguese": "Eu cresço ficando constante, em silêncio",
+      "transliteration": "Eu CRESco ficando CONS-tan-te, em si-lEN-sio",
+      "category": "Growth",
+      "generated_at": "2026-12-04T22:02:50.210183"
+    },
+    {
+      "english": "Momentum beats motivation, day after day",
+      "portuguese": "O impulso vence a motivação, dia após dia",
+      "transliteration": "O IM-pul-so VEn-ce a mo-ti-va-SaO, dia aPÓS dia",
+      "category": "Growth",
+      "generated_at": "2026-12-04T22:02:50.210183"
+    },
+    {
+      "english": "I stretch my limits, one notch",
+      "portuguese": "Eu estico meus limites, um pouco a mais",
+      "transliteration": "Eu ES-ti-co meus LI-mi-tes, um pou-co a MAIS",
+      "category": "Growth",
+      "generated_at": "2026-12-04T22:02:50.210183"
+    },
+    {
+      "english": "Small improvements, big results over time",
+      "portuguese": "Pequenos avanços, grandes resultados com o tempo",
+      "transliteration": "PE-que-nos a-van-COS, GRAN-des re-SUL-ta-dos com o TEM-po",
+      "category": "Growth",
+      "generated_at": "2026-12-04T22:02:50.210183"
+    },
+    {
+      "english": "I make room for learning daily",
+      "portuguese": "Eu arrumo espaço para aprender todo dia",
+      "transliteration": "Eu a-RU-mo ES-pa-co pa-ra a-PREN-der TO-do dia",
+      "category": "Growth",
+      "generated_at": "2026-12-04T22:02:50.210183"
+    },
+    {
+      "english": "I focus on the next right step",
+      "portuguese": "Eu me concentro no próximo passo certo",
+      "transliteration": "Eu me con-CEN-tro no PRÓ-xi-mo PAS-so CER-to",
+      "category": "Growth",
+      "generated_at": "2026-12-04T22:02:50.210183"
+    },
+    {
+      "english": "I turn setbacks into fuel, fast",
+      "portuguese": "Eu transformo reveses em combustível, rápido",
+      "transliteration": "Eu trans-FOR-mo re-VES-ses em com-BUS-tí-vel, RÁ-pi-do",
+      "category": "Growth",
+      "generated_at": "2026-12-04T22:02:50.210183"
+    },
+    {
+      "english": "I feel impatient for the train",
+      "portuguese": "Estou impaciente pelo trem,",
+      "transliteration": "EsTOU im-PACien-te pelo TREM,",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-04T22:02:50.210183"
+    },
+    {
+      "english": "I get shaky when I hear alarms",
+      "portuguese": "Fico tremendo quando ouço alarmes,",
+      "transliteration": "FICO treMEN-do quan-do OU-ço alAR-mes,",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-04T22:02:50.210183"
+    },
+    {
+      "english": "Today I feel grateful and light",
+      "portuguese": "Hoje me sinto grato e leve,",
+      "transliteration": "HO-je me SIN-to GRA-to e LE-ve,",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-04T22:02:50.210183"
+    },
+    {
+      "english": "I’m not mad, I’m just disappointed",
+      "portuguese": "Não estou com raiva, estou só decepcionado,",
+      "transliteration": "NÃO es-TOU com rai-va, es-TOU só de-CEP-cio-na-do,",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-04T22:02:50.210183"
+    },
+    {
+      "english": "That compliment made my day",
+      "portuguese": "Aquele elogio me fez o dia,",
+      "transliteration": "AQUE-le e-LO-gio me FEZ o DIA,",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-04T22:02:50.210183"
+    },
+    {
+      "english": "I feel safe when we talk calmly",
+      "portuguese": "Sinto-me seguro quando conversamos com calma,",
+      "transliteration": "SIN-to-me seGU-ro quan-do con-VEr-sa-mos com CAL-ma,",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-04T22:02:50.210183"
+    },
+    {
+      "english": "I’m overwhelmed by everything at once",
+      "portuguese": "Estou sobrecarregado com tudo de uma vez,",
+      "transliteration": "esTOU so-bre-car-RE-ga-do com TU-do de U-ma vez,",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-04T22:02:50.210183"
+    },
+    {
+      "english": "I love your energy, where are we going?",
+      "portuguese": "Eu adoro a sua energia, aonde a gente vai?",
+      "transliteration": "Eu adoro a SUA eNERgia, aONde a gente VAI?",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-04T22:02:50.210183"
+    },
+    {
+      "english": "Your vibe feels safe with me.",
+      "portuguese": "O seu jeito me faz sentir em segurança.",
+      "transliteration": "O seu JEIto me faz senTIR em seGuRANça.",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-04T22:02:50.210183"
+    },
+    {
+      "english": "Come sit closer, I want to hear you.",
+      "portuguese": "Vem sentar mais perto, quero te ouvir.",
+      "transliteration": "Vem SENtar mais PERto, QUEro te OUvir.",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-04T22:02:50.210183"
+    },
+    {
+      "english": "Can we talk without rushing tonight?",
+      "portuguese": "A gente pode conversar sem pressa hoje à noite?",
+      "transliteration": "A gen te poDE conVERSAR sem PRESsa HOje à noiTE?",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-04T22:02:50.210183"
+    },
+    {
+      "english": "I want your honest opinion, right now.",
+      "portuguese": "Quero sua opinião sincera, agora mesmo.",
+      "transliteration": "QUEro sua oPINião SINcera, aGOra MESmo.",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-04T22:02:50.210183"
+    },
+    {
+      "english": "Let’s plan something for next week.",
+      "portuguese": "Vamos combinar algo para a semana que vem.",
+      "transliteration": "VaMOS comBINar ALgo paRA a seMANA que VEM.",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-04T22:02:50.210183"
+    },
+    {
+      "english": "I noticed you, and I’m smiling.",
+      "portuguese": "Eu notei você, e estou sorrindo.",
+      "transliteration": "Eu NOtei voCÊ, e esTOU sorRInDO.",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-04T22:02:50.210183"
+    },
+    {
+      "english": "I ask, what would I do next?",
+      "portuguese": "Eu pergunto, o que eu faria agora a seguir?",
+      "transliteration": "eu PERGUNto, o que eu FAriA aGORa a seGUIr",
+      "category": "Inspiration",
+      "generated_at": "2026-12-04T22:02:50.210183"
+    },
+    {
+      "english": "My coffee and curiosity wake me up.",
+      "portuguese": "Meu café e minha curiosidade me despertam.",
+      "transliteration": "meu CAFÉ e miNHA cuRIOsiDAde me desPERtam",
+      "category": "Inspiration",
+      "generated_at": "2026-12-04T22:02:50.210183"
+    },
+    {
+      "english": "I replay a hard moment, gently.",
+      "portuguese": "Eu revisito um momento difícil, com gentileza.",
+      "transliteration": "eu reVIsiTO um MOmenTo DIfícil, com genTiLEza",
+      "category": "Inspiration",
+      "generated_at": "2026-12-04T22:02:50.210183"
+    },
+    {
+      "english": "I choose one brave message to send.",
+      "portuguese": "Eu escolho uma mensagem corajosa para enviar.",
+      "transliteration": "eu escoLHO uMA menSAgem coRAjoSA paRA enVIar",
+      "category": "Inspiration",
+      "generated_at": "2026-12-04T22:02:50.210183"
+    },
+    {
+      "english": "I keep moving, even slowly.",
+      "portuguese": "Eu sigo em frente, mesmo devagar.",
+      "transliteration": "eu SIgo em FRENte, mesMO deVAgar",
+      "category": "Inspiration",
+      "generated_at": "2026-12-04T22:02:50.210183"
+    },
+    {
+      "english": "I open a window, let ideas in.",
+      "portuguese": "Eu abro a janela, deixo as ideias entrarem.",
+      "transliteration": "eu aBRO a JAneLA, deiXO as iDéiAS enTRaRem",
+      "category": "Inspiration",
+      "generated_at": "2026-12-04T22:02:50.210183"
+    },
+    {
+      "english": "A messy draft still counts today.",
+      "portuguese": "Um rascunho bagunçado ainda conta hoje.",
+      "transliteration": "um rasCUnho baGuNÇAdo ainDA CONta HOje",
+      "category": "Inspiration",
+      "generated_at": "2026-12-04T22:02:50.210183"
+    },
+    {
+      "english": "I m not buying that story",
+      "portuguese": "Nao compro essa historia, nao mesmo.",
+      "transliteration": "Nao COMPRO essa HISTORIA, nao MESMO.",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-04T22:02:50.210183"
+    },
+    {
+      "english": "That s wild, what happened?",
+      "portuguese": "Isso e doido, o que aconteceu?",
+      "transliteration": "ISso e DOiDO, o que ACONteceu?",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-04T22:02:50.210183"
+    },
+    {
+      "english": "I m gonna dip, see you later",
+      "portuguese": "Vou dar um perdido, ate mais.",
+      "transliteration": "Vou dar um PERDiDO, aTE mais.",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-04T22:02:50.210183"
+    },
+    {
+      "english": "You re acting sus, for real",
+      "portuguese": "Voce ta com uma cara suspeita, de verdade.",
+      "transliteration": "Voce ta com uma CARA SUSpeiTA, de VERDAde.",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-04T22:02:50.210183"
+    },
+    {
+      "english": "We re out of here, now",
+      "portuguese": "Bora embora agora, sem enrolacao.",
+      "transliteration": "BOra emBORa AGOra, sem enROLaCAO.",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-04T22:02:50.210183"
+    },
+    {
+      "english": "Mind your business, please",
+      "portuguese": "Cuida da sua vida, por favor.",
+      "transliteration": "CUIda da SUA VIda, por faVOR.",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-04T22:02:50.210183"
+    },
+    {
+      "english": "Give me a sec, please",
+      "portuguese": "Me deixa um instante, por favor.",
+      "transliteration": "Me deiXA um INS tan te, por faVOR.",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-04T22:02:50.210183"
+    },
+    {
+      "english": "Hope makes room for better news.",
+      "portuguese": "A esperança abre espaço para notícias melhores.",
+      "transliteration": "A ESPERAnca abre ESPAco para NOTIcias melhores.",
+      "category": "Hope",
+      "generated_at": "2026-12-04T22:02:50.210183"
+    },
+    {
+      "english": "I speak hope, even softly.",
+      "portuguese": "Eu digo esperança, mesmo baixinho.",
+      "transliteration": "Eu digo esPERAnca, MESmo baIXInho.",
+      "category": "Hope",
+      "generated_at": "2026-12-04T22:02:50.210183"
+    },
+    {
+      "english": "Hope is my plan for tonight.",
+      "portuguese": "A esperança é meu plano para esta noite.",
+      "transliteration": "A esPERAnca é meu plaNO para esTA noiTE.",
+      "category": "Hope",
+      "generated_at": "2026-12-04T22:02:50.210183"
+    },
+    {
+      "english": "I carry hope like a small light.",
+      "portuguese": "Eu levo esperança como uma luz pequena.",
+      "transliteration": "Eu LEvo esPERAnca coMO uma LUZ peQUeNa.",
+      "category": "Hope",
+      "generated_at": "2026-12-04T22:02:50.210183"
+    },
+    {
+      "english": "I trust, even when I feel stuck.",
+      "portuguese": "Eu confio, mesmo quando me sinto preso.",
+      "transliteration": "Eu conFIO, MESmo quanDO me SINto PREso.",
+      "category": "Hope",
+      "generated_at": "2026-12-04T22:02:50.210183"
+    },
+    {
+      "english": "Hope is choosing the next right thing.",
+      "portuguese": "Esperança é escolher a próxima coisa certa.",
+      "transliteration": "esPErança é escoLHer a PRÓxima COiSa cerTA.",
+      "category": "Hope",
+      "generated_at": "2026-12-04T22:02:50.210183"
+    },
+    {
+      "english": "Let hope meet me where I am.",
+      "portuguese": "Que a esperança me encontre onde eu estou.",
+      "transliteration": "Que a esPERAnca me enCONtre onDE eu esTOU.",
+      "category": "Hope",
+      "generated_at": "2026-12-04T22:02:50.210183"
     }
   ],
-  "last_updated": "2026-12-03T17:24:33.967951"
+  "last_updated": "2026-12-04T22:02:50.210183"
 }
