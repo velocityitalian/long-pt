@@ -26623,7 +26623,399 @@
       "transliteration": "Que a esPERAnca me enCONtre onDE eu esTOU.",
       "category": "Hope",
       "generated_at": "2026-12-04T22:02:50.210183"
+    },
+    {
+      "english": "I make room for rest today.",
+      "portuguese": "Eu deixo espaço para descansar hoje.",
+      "transliteration": "Eu dEIXo ESPaço paRa desCANsar HOje.",
+      "category": "Balance",
+      "generated_at": "2026-12-05T21:56:29.328983"
+    },
+    {
+      "english": "I soften the tension in my jaw.",
+      "portuguese": "Eu relaxo a tensão na minha mandíbula.",
+      "transliteration": "Eu reLAxO a TEnsao na miNha manDiBULa.",
+      "category": "Balance",
+      "generated_at": "2026-12-05T21:56:29.328983"
+    },
+    {
+      "english": "Slow down, and let it balance out.",
+      "portuguese": "Devagar, e deixa o equilíbrio acontecer.",
+      "transliteration": "DeVAgar, e deiXA o eQUILíBRIO aCONtecer.",
+      "category": "Balance",
+      "generated_at": "2026-12-05T21:56:29.328983"
+    },
+    {
+      "english": "I check my shoulders, let go.",
+      "portuguese": "Eu verifico meus ombros, e solto.",
+      "transliteration": "Eu veriFiCO MEus OMbrOS, e SOLto.",
+      "category": "Balance",
+      "generated_at": "2026-12-05T21:56:29.328983"
+    },
+    {
+      "english": "Rest is part of my plan.",
+      "portuguese": "Descanso faz parte do meu plano.",
+      "transliteration": "DEScanço faz PARte do meu PLAno.",
+      "category": "Balance",
+      "generated_at": "2026-12-05T21:56:29.328983"
+    },
+    {
+      "english": "I choose steady actions over big swings.",
+      "portuguese": "Eu escolho ações constantes, não grandes viradas.",
+      "transliteration": "Eu esCOLho Acoes consTANtes, nao GRAndes viRAdas.",
+      "category": "Balance",
+      "generated_at": "2026-12-05T21:56:29.328983"
+    },
+    {
+      "english": "I return to calm, gently.",
+      "portuguese": "Eu volto ao calmo, com gentileza.",
+      "transliteration": "Eu VOLto ao CALmo, com GENtiLEza.",
+      "category": "Balance",
+      "generated_at": "2026-12-05T21:56:29.328983"
+    },
+    {
+      "english": "Send one message, then breathe.",
+      "portuguese": "Envie uma mensagem, depois respire.",
+      "transliteration": "Envie uma MENsagem, dePOIS resPIre.",
+      "category": "Motivation",
+      "generated_at": "2026-12-05T21:56:29.328983"
+    },
+    {
+      "english": "Motivation follows action, not waiting.",
+      "portuguese": "A motivação vem depois da ação, não da espera.",
+      "transliteration": "A moTIvaçao vem dePOIS da AÇão, não da ESpe ra.",
+      "category": "Motivation",
+      "generated_at": "2026-12-05T21:56:29.328983"
+    },
+    {
+      "english": "Make it small enough to start.",
+      "portuguese": "Deixe pequeno o suficiente para começar.",
+      "transliteration": "Deixe peQUEno o SUFIciente pa ra coMEçar.",
+      "category": "Motivation",
+      "generated_at": "2026-12-05T21:56:29.328983"
+    },
+    {
+      "english": "Today, choose progress over comfort.",
+      "portuguese": "Hoje, escolha progresso em vez de conforto.",
+      "transliteration": "HOje, escoLHA PROgresso em vez de conFORto.",
+      "category": "Motivation",
+      "generated_at": "2026-12-05T21:56:29.328983"
+    },
+    {
+      "english": "Say it wrong, then say it again.",
+      "portuguese": "Diga errado, e diga de novo.",
+      "transliteration": "DIga E rraDO, e DIga de NOvo.",
+      "category": "Motivation",
+      "generated_at": "2026-12-05T21:56:29.328983"
+    },
+    {
+      "english": "Give your future self a win.",
+      "portuguese": "Dê uma vitória ao seu eu de amanhã.",
+      "transliteration": "Dê uma VITó ria ao seu EU de aMA nhã.",
+      "category": "Motivation",
+      "generated_at": "2026-12-05T21:56:29.328983"
+    },
+    {
+      "english": "Switch on curiosity, not pressure.",
+      "portuguese": "Ligue a curiosidade, não a pressão.",
+      "transliteration": "LIGue a cuRIOsi da de, não a PRESsão.",
+      "category": "Motivation",
+      "generated_at": "2026-12-05T21:56:29.328983"
+    },
+    {
+      "english": "I forgive you, but I need time.",
+      "portuguese": "Eu te perdôo, mas preciso de tempo.",
+      "transliteration": "Eu te perdoo, mas preciso de TEM-po.",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-05T21:56:29.328983"
+    },
+    {
+      "english": "I can let go of the grudge.",
+      "portuguese": "Eu consigo soltar essa mágoa.",
+      "transliteration": "Eu CON-so sol-TAR essa MA-goa.",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-05T21:56:29.328983"
+    },
+    {
+      "english": "Let’s repair things, step by step.",
+      "portuguese": "Vamos consertar as coisas, passo a passo.",
+      "transliteration": "Va-mos con-SER-tar as COi-sas, pas-so a PAS-so.",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-05T21:56:29.328983"
+    },
+    {
+      "english": "I’m not excusing what happened.",
+      "portuguese": "Eu não estou passando pano pelo que aconteceu.",
+      "transliteration": "Eu não es-TOU pas-SAN-do PA-no pe-lo que aCON-te-ceu.",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-05T21:56:29.328983"
+    },
+    {
+      "english": "I choose forgiveness, even if it stings.",
+      "portuguese": "Eu escolho perdoar, mesmo que doa.",
+      "transliteration": "Eu es-COL-ho per-do-ar, mes-mo que do-A.",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-05T21:56:29.328983"
+    },
+    {
+      "english": "I hear you, and I release control.",
+      "portuguese": "Eu te ouço, e solto a necessidade de controlar.",
+      "transliteration": "Eu te OU-ço, e SOL-to a ne-ces-siDA-de de con-TRO-lar.",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-05T21:56:29.328983"
+    },
+    {
+      "english": "Can we speak kindly, no sarcasm?",
+      "portuguese": "Podemos falar com carinho, sem sarcasmo?",
+      "transliteration": "Po-de-mos fa-LAR com car-IN-ho, sem sar-AS-mo?",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-05T21:56:29.328983"
+    },
+    {
+      "english": "Let’s go for a brisk walk.",
+      "portuguese": "Vamos caminhar rápido, só para destravar.",
+      "transliteration": "vAMUS kaMINYAR raPidu, so paARa desTRaVAR",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-05T21:56:29.328983"
+    },
+    {
+      "english": "I’m tracking my steps today.",
+      "portuguese": "Hoje vou contar meus passos de verdade.",
+      "transliteration": "oZH I vou Kon TAR meUS paSSOS di vEADZH i",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-05T21:56:29.328983"
+    },
+    {
+      "english": "What’s your favorite pre-workout snack?",
+      "portuguese": "Qual é seu lanche favorito antes do treino?",
+      "transliteration": "QUAL e SEU LANSH i faVOri tu AN tis du TReINU",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-05T21:56:29.328983"
+    },
+    {
+      "english": "I train with good posture always.",
+      "portuguese": "Eu treino com postura boa, sem desculpas.",
+      "transliteration": "eu TReINU kom POS tu ra BO a, sem desKUlpAS",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-05T21:56:29.328983"
+    },
+    {
+      "english": "Pause, then set your pace.",
+      "portuguese": "Para um instante e define seu ritmo.",
+      "transliteration": "PAAra um INS tAn te e DE fi neU RIT mu",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-05T21:56:29.328983"
+    },
+    {
+      "english": "Today I’m doing intervals, not steady.",
+      "portuguese": "Hoje vou fazer intervalos, não só ritmo constante.",
+      "transliteration": "oZH i vou fa ZE eN tER va lus, nãU so RIT mu konsTAN ti",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-05T21:56:29.328983"
+    },
+    {
+      "english": "My warm-up includes light jogging.",
+      "portuguese": "Meu aquecimento tem trote leve primeiro.",
+      "transliteration": "MEU a que SI men tu teM TRO ti LE vi pri ME i ru",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-05T21:56:29.328983"
+    },
+    {
+      "english": "My doctor prescribed this, how do I start?",
+      "portuguese": "Meu médico prescreveu isso, como eu começo?",
+      "transliteration": "mEiU mEdiku preskreveu iSSu, kOmU eu KOmESO",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-05T21:56:29.328983"
+    },
+    {
+      "english": "I need to speak to a pharmacist.",
+      "portuguese": "Preciso falar com um farmacêutico, por favor.",
+      "transliteration": "prezisu fAlaR kOm un farmaSEutiku, por faVOR",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-05T21:56:29.328983"
+    },
+    {
+      "english": "Can you check if it interacts with mine?",
+      "portuguese": "Você pode verificar interações com meus outros remédios?",
+      "transliteration": "voSe pode verificAR inteRaSoes kOm meUs OUtruRemeDios",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-05T21:56:29.328983"
+    },
+    {
+      "english": "Is there a cheaper alternative available?",
+      "portuguese": "Existe uma alternativa mais barata?",
+      "transliteration": "eXiste uma alTeRnAtiva MAis baRATa",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-05T21:56:29.328983"
+    },
+    {
+      "english": "I forgot, should I take it now?",
+      "portuguese": "Esqueci, devo tomar agora?",
+      "transliteration": "esKEsi, deVO toMAR AgoRA",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-05T21:56:29.328983"
+    },
+    {
+      "english": "What if I miss a dose?",
+      "portuguese": "O que acontece se eu perder uma dose?",
+      "transliteration": "o que aKOnteSe se eu peRDEr umA DOze",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-05T21:56:29.328983"
+    },
+    {
+      "english": "Do I need to taper off gradually?",
+      "portuguese": "Preciso reduzir aos poucos ou posso parar já?",
+      "transliteration": "prezisu reduZIR aOS pOUkus ou poso paRAR Ja",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-05T21:56:29.328983"
+    },
+    {
+      "english": "Choose progress over perfect timing",
+      "portuguese": "Escolha progresso em vez de perfeição no tempo.",
+      "transliteration": "eScolha PRO-GRES-so em VEZ de per-FEI-ção no TEM-po.",
+      "category": "Success",
+      "generated_at": "2026-12-05T21:56:29.328983"
+    },
+    {
+      "english": "Take the next step, not the leap",
+      "portuguese": "Dê o próximo passo, não o salto.",
+      "transliteration": "De o PROx-i-mo PAS-so, não o SAL-to.",
+      "category": "Success",
+      "generated_at": "2026-12-05T21:56:29.328983"
+    },
+    {
+      "english": "I keep moving when it gets hard",
+      "portuguese": "Eu continuo, mesmo quando fica difícil.",
+      "transliteration": "eu con-TI-nu-o, mes-mo quan-do FI-ca DI-fí-cil.",
+      "category": "Success",
+      "generated_at": "2026-12-05T21:56:29.328983"
+    },
+    {
+      "english": "Say no, and your yes grows",
+      "portuguese": "Diga não, e o seu sim cresce.",
+      "transliteration": "DI-ga NÃO, e o seu SIM creSCE.",
+      "category": "Success",
+      "generated_at": "2026-12-05T21:56:29.328983"
+    },
+    {
+      "english": "Treat setbacks as training, not failure",
+      "portuguese": "Trate os revezes como treino, não como fracasso.",
+      "transliteration": "tra-te os re-ve-zes co-mo TRei-no, não co-mo FRA-ca-so.",
+      "category": "Success",
+      "generated_at": "2026-12-05T21:56:29.328983"
+    },
+    {
+      "english": "Protect your goals with daily rituals",
+      "portuguese": "Proteja suas metas com rituais diários.",
+      "transliteration": "pro-te-ja su-as ME-tas com RI-tuais di-A-rios.",
+      "category": "Success",
+      "generated_at": "2026-12-05T21:56:29.328983"
+    },
+    {
+      "english": "Ask what matters, then do that",
+      "portuguese": "Pergunte o que importa, e faça isso.",
+      "transliteration": "per-GUN-te o que im-POR-ta, e FA-ça is-so.",
+      "category": "Success",
+      "generated_at": "2026-12-05T21:56:29.328983"
+    },
+    {
+      "english": "Felicity, in small breaths, right now.",
+      "portuguese": "Felicidade nas pequenas respirações, agora.",
+      "transliteration": "FELICIDADE nas pequenas respiRAÇÕES, aGOra.",
+      "category": "Happiness",
+      "generated_at": "2026-12-05T21:56:29.328983"
+    },
+    {
+      "english": "I walk out, and my mood follows.",
+      "portuguese": "Eu saio para caminhar, e meu humor acompanha.",
+      "transliteration": "Eu SAIO para caMINHAR, e meu HUmor aCOMPANHA.",
+      "category": "Happiness",
+      "generated_at": "2026-12-05T21:56:29.328983"
+    },
+    {
+      "english": "Sun on my face feels like home.",
+      "portuguese": "O sol no meu rosto parece casa.",
+      "transliteration": "O sol no meu ROSto paRECE CAsa.",
+      "category": "Happiness",
+      "generated_at": "2026-12-05T21:56:29.328983"
+    },
+    {
+      "english": "I put my phone down, I breathe.",
+      "portuguese": "Eu deixo o celular de lado, eu respiro.",
+      "transliteration": "Eu deiXO o ceLULAR de LAdo, eu resPIro.",
+      "category": "Happiness",
+      "generated_at": "2026-12-05T21:56:29.328983"
+    },
+    {
+      "english": "A tidy desk makes space for joy.",
+      "portuguese": "Uma mesa organizada abre espaço para a felicidade.",
+      "transliteration": "Uma meSA orGANIzada aBRE esPAço paRA a feLICIDADE.",
+      "category": "Happiness",
+      "generated_at": "2026-12-05T21:56:29.328983"
+    },
+    {
+      "english": "I call someone just to say hi.",
+      "portuguese": "Eu ligo para alguém só para dizer oi.",
+      "transliteration": "Eu LIgo paRA alGUÉM só paRA diZER oI.",
+      "category": "Happiness",
+      "generated_at": "2026-12-05T21:56:29.328983"
+    },
+    {
+      "english": "I let compliments land, and I smile.",
+      "portuguese": "Eu deixo os elogios entrarem, e eu sorrio.",
+      "transliteration": "Eu deiXO os eLOGios enTRArem, e eu sorRIO.",
+      "category": "Happiness",
+      "generated_at": "2026-12-05T21:56:29.328983"
+    },
+    {
+      "english": "What a gorgeous morning, isn’t it?",
+      "portuguese": "Que bom dia lindo, não é?",
+      "transliteration": "Que BOM dia LINDO, NAO e?",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-05T21:56:29.328983"
+    },
+    {
+      "english": "The sun is warm on my face.",
+      "portuguese": "O sol está quente no meu rosto.",
+      "transliteration": "O sol ESTÁ quenTE no MEU ROS-to.",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-05T21:56:29.328983"
+    },
+    {
+      "english": "Clouds are rolling in, right now.",
+      "portuguese": "As nuvens estão chegando agora.",
+      "transliteration": "As NUVENS estao CHEganDO aGO-ra.",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-05T21:56:29.328983"
+    },
+    {
+      "english": "Do you think it will snow?",
+      "portuguese": "Você acha que vai nevar?",
+      "transliteration": "VO-cê aCHA que vai NE-var?",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-05T21:56:29.328983"
+    },
+    {
+      "english": "That sunset color is unreal tonight.",
+      "portuguese": "A cor desse pôr do sol está incrível hoje à noite.",
+      "transliteration": "A COR des-se POR do SOL es-tá inCRÍ-vel HO-je à NÓ-i-te.",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-05T21:56:29.328983"
+    },
+    {
+      "english": "I’m craving fresh air after work.",
+      "portuguese": "Estou com vontade de ar fresco depois do trabalho.",
+      "transliteration": "EsTOU com vonTA-de de ar FRES-co dePOIS do TRA-ba-lho.",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-05T21:56:29.328983"
+    },
+    {
+      "english": "That thunder was loud, wow.",
+      "portuguese": "Esse trovão foi alto, nossa.",
+      "transliteration": "Es-se tro-vÃO foi AL-to, NOS-sa.",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-05T21:56:29.328983"
     }
   ],
-  "last_updated": "2026-12-04T22:02:50.210183"
+  "last_updated": "2026-12-05T21:56:29.328983"
 }
