@@ -27015,7 +27015,399 @@
       "transliteration": "Es-se tro-vÃO foi AL-to, NOS-sa.",
       "category": "Weather & Small Talk",
       "generated_at": "2026-12-05T21:56:29.328983"
+    },
+    {
+      "english": "I’m bringing a dessert for sharing.",
+      "portuguese": "Eu vou trazer uma sobremesa pra partilhar.",
+      "transliteration": "eu VOU TRaZer uma SOBremesa pra parthiLhar",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-06T21:55:46.652658"
+    },
+    {
+      "english": "Who’s ready to hit the dance floor?",
+      "portuguese": "Quem tá pronto pra ir dançar?",
+      "transliteration": "QUEM ta PRONto pra ir danÇAR",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-06T21:55:46.652658"
+    },
+    {
+      "english": "Let’s make a quick toast together.",
+      "portuguese": "Vamos brindar juntos, rapidinho.",
+      "transliteration": "vaMOS BRINdar JUNtos, raPIDinho",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-06T21:55:46.652658"
+    },
+    {
+      "english": "I can grab ice and napkins now.",
+      "portuguese": "Eu pego gelo e guardanapos já.",
+      "transliteration": "eu peGO GElo e guarDAnaPOS já",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-06T21:55:46.652658"
+    },
+    {
+      "english": "Play something we all know, please.",
+      "portuguese": "Coloca uma música que todo mundo conhece, por favor.",
+      "transliteration": "COLoCA uma MÚsiCA que TOdo munDO CONHEce, por faVOR",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-06T21:55:46.652658"
+    },
+    {
+      "english": "This party needs more music, right?",
+      "portuguese": "Essa festa tá pedindo mais música, né?",
+      "transliteration": "esSA fesTA ta peDINdo mais MÚsiCA, né",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-06T21:55:46.652658"
+    },
+    {
+      "english": "I’ll run point on the grill tonight.",
+      "portuguese": "Eu fico responsável pela churrasqueira hoje.",
+      "transliteration": "eu FIco resPONsáVEL peLa CHURrasQUEira HOje",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-06T21:55:46.652658"
+    },
+    {
+      "english": "Today, I choose kindness first.",
+      "portuguese": "Hoje, eu escolho a bondade em primeiro lugar.",
+      "transliteration": "HOje, eu escolho a BONdade em PRIMEiro luGAR.",
+      "category": "Positive Life",
+      "generated_at": "2026-12-06T21:55:46.652658"
+    },
+    {
+      "english": "I celebrate effort, not just outcomes.",
+      "portuguese": "Eu celebro o esforço, não só o resultado.",
+      "transliteration": "Eu CElebro o ESforço, não SO o reSUltado.",
+      "category": "Positive Life",
+      "generated_at": "2026-12-06T21:55:46.652658"
+    },
+    {
+      "english": "My mind can be gentle with me.",
+      "portuguese": "Minha mente pode ser gentil comigo.",
+      "transliteration": "MiNha MENte POde ser JEntl comiGO.",
+      "category": "Positive Life",
+      "generated_at": "2026-12-06T21:55:46.652658"
+    },
+    {
+      "english": "I turn pressure into focused action.",
+      "portuguese": "Eu transformo a pressão em ação focada.",
+      "transliteration": "Eu transFORmo a PRESsão em Ação FOcada.",
+      "category": "Positive Life",
+      "generated_at": "2026-12-06T21:55:46.652658"
+    },
+    {
+      "english": "I ask for help, and it’s okay.",
+      "portuguese": "Eu peço ajuda, e está tudo bem.",
+      "transliteration": "Eu PEço ajuDA, e esTA tuDO bem.",
+      "category": "Positive Life",
+      "generated_at": "2026-12-06T21:55:46.652658"
+    },
+    {
+      "english": "Small steps count, even on busy days.",
+      "portuguese": "Passos pequenos contam, até nos dias corridos.",
+      "transliteration": "PASsos peQUEnos conTam, ATe nos DIas corRIdos.",
+      "category": "Positive Life",
+      "generated_at": "2026-12-06T21:55:46.652658"
+    },
+    {
+      "english": "I speak to myself like a friend.",
+      "portuguese": "Eu falo comigo como falaria com um amigo.",
+      "transliteration": "Eu FAlo comiGO comO faLAria com um aMIgo.",
+      "category": "Positive Life",
+      "generated_at": "2026-12-06T21:55:46.652658"
+    },
+    {
+      "english": "I agree, that feels right.",
+      "portuguese": "Concordo, isso parece certo.",
+      "transliteration": "con-cor-do, IS-so pa-re-ce CER-to.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-06T21:55:46.652658"
+    },
+    {
+      "english": "Yes, I’ll back that decision.",
+      "portuguese": "Sim, eu apoio essa decisão.",
+      "transliteration": "sim, eu a-po-io ES-sa de-ci-SÃO.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-06T21:55:46.652658"
+    },
+    {
+      "english": "I think that’s the best call.",
+      "portuguese": "Acho que essa é a melhor escolha.",
+      "transliteration": "a-CHO que ES-sa é a ME-lhor es-co-LHA.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-06T21:55:46.652658"
+    },
+    {
+      "english": "I hear you, but I disagree.",
+      "portuguese": "Entendi, mas discordo.",
+      "transliteration": "en-TEN-di, mas dis-cor-DO.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-06T21:55:46.652658"
+    },
+    {
+      "english": "That’s a stretch for me.",
+      "portuguese": "Isso não me convence.",
+      "transliteration": "IS-so não me con-VEN-ce.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-06T21:55:46.652658"
+    },
+    {
+      "english": "I get it, and I’m convinced.",
+      "portuguese": "Entendi, e agora concordo totalmente.",
+      "transliteration": "en-TEN-di, e a-go-ra con-cor-do to-TAL-men-te.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-06T21:55:46.652658"
+    },
+    {
+      "english": "Sounds fair to me, honestly.",
+      "portuguese": "Acho justo, sinceramente.",
+      "transliteration": "a-CHO jus-to, sin-ce-ra-MEN-te.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-06T21:55:46.652658"
+    },
+    {
+      "english": "That greeting feels welcoming and real.",
+      "portuguese": "Esse cumprimento parece acolhedor e genuíno.",
+      "transliteration": "ESse cumPRImen TO pa RECE aCOL he dOR e geNÚÍno",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-06T21:55:46.652658"
+    },
+    {
+      "english": "Do you keep this custom year-round?",
+      "portuguese": "Vocês mantêm esse costume o ano todo?",
+      "transliteration": "voCÊS maN TÊM es se COS tu me o a NO TO DO",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-06T21:55:46.652658"
+    },
+    {
+      "english": "I’m curious about the meaning of handshakes.",
+      "portuguese": "Tenho curiosidade sobre o significado dos apertos de mão.",
+      "transliteration": "te nHO cuRIO si DA de soBRE o SIG ni fi ca DO dOS apER tos de MÃO",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-06T21:55:46.652658"
+    },
+    {
+      "english": "Mind if I join the singing part?",
+      "portuguese": "Posso participar da parte em que cantam?",
+      "transliteration": "POS so par ti CI par da PAR te em que can TAM",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-06T21:55:46.652658"
+    },
+    {
+      "english": "I’ll wait for the cue, no rush.",
+      "portuguese": "Vou esperar o sinal, sem pressa.",
+      "transliteration": "vou es PE rar o SI nal, sem PRES sa",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-06T21:55:46.652658"
+    },
+    {
+      "english": "Let me help, even with small chores.",
+      "portuguese": "Posso ajudar, mesmo com tarefas simples.",
+      "transliteration": "POS so a JU dar, mes mo com ta RE fas SIM ples",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-06T21:55:46.652658"
+    },
+    {
+      "english": "This meal ritual feels like family.",
+      "portuguese": "Esse rito da refeição parece coisa de família.",
+      "transliteration": "es se RItO da re FEi CAO pa RE ce COi sa de fa MÍ lia",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-06T21:55:46.652658"
+    },
+    {
+      "english": "Tell me what happened, step by step.",
+      "portuguese": "Diga o que aconteceu, passo a passo.",
+      "transliteration": "Diga o qUe acontECeu, passo a passo.",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-06T21:55:46.652658"
+    },
+    {
+      "english": "How long has this been going on?",
+      "portuguese": "Há quanto tempo isso está acontecendo?",
+      "transliteration": "Ah qUanto tEMpo issO esTÁ aconTECendo?",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-06T21:55:46.652658"
+    },
+    {
+      "english": "Any blue lips or fingertips?",
+      "portuguese": "Os lábios ou os dedos ficam arroxeados?",
+      "transliteration": "Os LAbios ou os deDOS ficam arroxeA dos?",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-06T21:55:46.652658"
+    },
+    {
+      "english": "Do you feel sudden severe weakness?",
+      "portuguese": "Você sentiu fraqueza súbita e forte?",
+      "transliteration": "VoCê senTIU FRAqueza SUbita e FORte?",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-06T21:55:46.652658"
+    },
+    {
+      "english": "Is your face drooping or numb?",
+      "portuguese": "Seu rosto está caindo de um lado ou dormindo?",
+      "transliteration": "Seu ROsto esTÁ cainDo de um LAdo ou dorMINDO?",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-06T21:55:46.652658"
+    },
+    {
+      "english": "Can you raise both arms equally?",
+      "portuguese": "Você consegue levantar os dois braços ao mesmo tempo?",
+      "transliteration": "VoCê CONsegue levanTar os doiS braÇos ao mesmO temPO?",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-06T21:55:46.652658"
+    },
+    {
+      "english": "What are you allergic to, specifically?",
+      "portuguese": "A quais remédios ou alimentos você é alérgico?",
+      "transliteration": "A qUais reMÉdios ou aliMENtos voCê é aLÉrgico?",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-06T21:55:46.652658"
+    },
+    {
+      "english": "I’ll try, even if I’m nervous",
+      "portuguese": "Vou tentar, mesmo se eu estiver nervoso",
+      "transliteration": "vou teNTAR, MESmo se eu esTIver nerVOso",
+      "category": "Perseverance",
+      "generated_at": "2026-12-06T21:55:46.652658"
+    },
+    {
+      "english": "I don’t wait for motivation",
+      "portuguese": "Eu não espero a motivação, eu começo",
+      "transliteration": "eu não esPEro a moTIvaçao, eu coMEço",
+      "category": "Perseverance",
+      "generated_at": "2026-12-06T21:55:46.652658"
+    },
+    {
+      "english": "I keep going, no dramatic comeback",
+      "portuguese": "Eu continuo, sem drama, um passo após o outro",
+      "transliteration": "eu conTIno, sem DRaMA, um PASso Apos o OUtro",
+      "category": "Perseverance",
+      "generated_at": "2026-12-06T21:55:46.652658"
+    },
+    {
+      "english": "Small wins, then I keep building",
+      "portuguese": "Vitórias pequenas primeiro, depois eu continuo",
+      "transliteration": "VItóRias peQUEnas PRImeiro, dePOIS eu conTInuo",
+      "category": "Perseverance",
+      "generated_at": "2026-12-06T21:55:46.652658"
+    },
+    {
+      "english": "I finish what I started, today",
+      "portuguese": "Eu termino o que comecei, hoje",
+      "transliteration": "eu TERmiNO o que coMEcei, HOje",
+      "category": "Perseverance",
+      "generated_at": "2026-12-06T21:55:46.652658"
+    },
+    {
+      "english": "If it’s hard, I stay with it",
+      "portuguese": "Se está difícil, eu fico com isso",
+      "transliteration": "se esTA DIfícil, eu fiCO com isSO",
+      "category": "Perseverance",
+      "generated_at": "2026-12-06T21:55:46.652658"
+    },
+    {
+      "english": "I set a timer and go",
+      "portuguese": "Eu coloco um timer e vou",
+      "transliteration": "eu COloCO um TImer e vou",
+      "category": "Perseverance",
+      "generated_at": "2026-12-06T21:55:46.652658"
+    },
+    {
+      "english": "I make room for weird thoughts",
+      "portuguese": "Eu abro espaço para ideias esquisitas",
+      "transliteration": "Eu ABRO es-pA-co pa-ra i-dei-as es-qui-si-tas",
+      "category": "Creativity",
+      "generated_at": "2026-12-06T21:55:46.652658"
+    },
+    {
+      "english": "Quick doodles unlock my imagination",
+      "portuguese": "Rabiscos rápidos destravam minha imaginação",
+      "transliteration": "Ra-bis-cos RA-pi-dos des-trA-vam mi-nha i-ma-gi-na-çã-o",
+      "category": "Creativity",
+      "generated_at": "2026-12-06T21:55:46.652658"
+    },
+    {
+      "english": "Talk to strangers for fresh angles",
+      "portuguese": "Converse com estranhos, pegue novas perspectivas",
+      "transliteration": "Con-ver-se com es-tra-nhos, pe-guE NO-vas per-spec-ti-vas",
+      "category": "Creativity",
+      "generated_at": "2026-12-06T21:55:46.652658"
+    },
+    {
+      "english": "I remix old ideas, differently today",
+      "portuguese": "Eu remix o antigo, de um jeito novo",
+      "transliteration": "Eu re-MIX o AN-ti-go, de um JEi-to NO-vo",
+      "category": "Creativity",
+      "generated_at": "2026-12-06T21:55:46.652658"
+    },
+    {
+      "english": "Turn questions into creative fuel",
+      "portuguese": "Transforme perguntas em combustível criativo",
+      "transliteration": "Trans-for-me per-gun-tas em com-bus-tí-vel cri-a-ti-vo",
+      "category": "Creativity",
+      "generated_at": "2026-12-06T21:55:46.652658"
+    },
+    {
+      "english": "Choose one constraint and run with it",
+      "portuguese": "Escolha uma restrição e siga em frente",
+      "transliteration": "Es-co-lha u-ma res-tri-ção e SI-ga em fren-te",
+      "category": "Creativity",
+      "generated_at": "2026-12-06T21:55:46.652658"
+    },
+    {
+      "english": "Change one detail, watch the magic",
+      "portuguese": "Mude um detalhe, e a ideia ganha vida",
+      "transliteration": "MU-de um de-taLHE, e a i-dei-a ga-nha vi-da",
+      "category": "Creativity",
+      "generated_at": "2026-12-06T21:55:46.652658"
+    },
+    {
+      "english": "Can we talk scope and budget?",
+      "portuguese": "Podemos falar de escopo e orçamento?",
+      "transliteration": "PO-demos FA-lar de ES-co-po e or-ça-MEN-to?",
+      "category": "Work & Office",
+      "generated_at": "2026-12-06T21:55:46.652658"
+    },
+    {
+      "english": "I need the Wi-Fi credentials.",
+      "portuguese": "Preciso das credenciais do Wi-Fi.",
+      "transliteration": "pre-CI-so das cre-den-cI-ais do wi-FI",
+      "category": "Work & Office",
+      "generated_at": "2026-12-06T21:55:46.652658"
+    },
+    {
+      "english": "Where do I find the template?",
+      "portuguese": "Onde encontro o modelo?",
+      "transliteration": "on-de EN-con-tro o MO-de-lo?",
+      "category": "Work & Office",
+      "generated_at": "2026-12-06T21:55:46.652658"
+    },
+    {
+      "english": "I’ll post the agenda in chat.",
+      "portuguese": "Vou publicar a pauta no chat.",
+      "transliteration": "vou pu-bli-car a PAU-ta no chat.",
+      "category": "Work & Office",
+      "generated_at": "2026-12-06T21:55:46.652658"
+    },
+    {
+      "english": "Let’s confirm roles before we start.",
+      "portuguese": "Vamos confirmar as funções antes de começar.",
+      "transliteration": "va-mos con-FIR-mar as FUN-ções an-tes de co-me-ÇAR.",
+      "category": "Work & Office",
+      "generated_at": "2026-12-06T21:55:46.652658"
+    },
+    {
+      "english": "What’s the fastest path to approval?",
+      "portuguese": "Qual é o caminho mais rápido para aprovar?",
+      "transliteration": "qual é o ca-MI-nho mais RÁ-pi-do pa-ra a-pro-var?",
+      "category": "Work & Office",
+      "generated_at": "2026-12-06T21:55:46.652658"
+    },
+    {
+      "english": "Please note, I’m remote today.",
+      "portuguese": "Só para constar, estou remoto hoje.",
+      "transliteration": "SÓ pa-ra cons-tar, es-tou re-MO-to HO-je.",
+      "category": "Work & Office",
+      "generated_at": "2026-12-06T21:55:46.652658"
     }
   ],
-  "last_updated": "2026-12-05T21:56:29.328983"
+  "last_updated": "2026-12-06T21:55:46.652658"
 }
