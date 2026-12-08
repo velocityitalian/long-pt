@@ -27407,7 +27407,399 @@
       "transliteration": "SÓ pa-ra cons-tar, es-tou re-MO-to HO-je.",
       "category": "Work & Office",
       "generated_at": "2026-12-06T21:55:46.652658"
+    },
+    {
+      "english": "I really appreciate your time today.",
+      "portuguese": "Eu realmente agradeço o seu tempo hoje.",
+      "transliteration": "Uei REALmen te aGRADEço o SEU tem po HO-je",
+      "category": "Gratitude",
+      "generated_at": "2026-12-08T03:36:04.273815"
+    },
+    {
+      "english": "Thank you for making it click for me.",
+      "portuguese": "Obrigado por fazer isso fazer sentido pra mim.",
+      "transliteration": "obri-GA-do por FA-zer IS-so fa-ZER SEN-ti-do pra mim",
+      "category": "Gratitude",
+      "generated_at": "2026-12-08T03:36:04.273815"
+    },
+    {
+      "english": "Thanks for the clear step-by-step guidance.",
+      "portuguese": "Obrigada pelas orientações passo a passo, bem claras.",
+      "transliteration": "o-bri-GA-da pe-las o-rieN-ta-ções PAS-so a PAS-so, bem CLAR-as",
+      "category": "Gratitude",
+      "generated_at": "2026-12-08T03:36:04.273815"
+    },
+    {
+      "english": "I’m grateful you kept me on track.",
+      "portuguese": "Sou grato por você ter me mantido no caminho.",
+      "transliteration": "sou GRA-to por VOCE ter me MAN-ti-do no CA-mi-nho",
+      "category": "Gratitude",
+      "generated_at": "2026-12-08T03:36:04.273815"
+    },
+    {
+      "english": "Thank you for responding so thoughtfully.",
+      "portuguese": "Obrigado por responder com tanto cuidado.",
+      "transliteration": "obri-GA-do por re-Spon-der com TAN-to cui-DA-do",
+      "category": "Gratitude",
+      "generated_at": "2026-12-08T03:36:04.273815"
+    },
+    {
+      "english": "Your encouragement helped me breathe easy.",
+      "portuguese": "O seu incentivo me fez respirar mais leve.",
+      "transliteration": "o SEU in-CEN-ti-vo me FEZ res-pi-RAR mais LE-ve",
+      "category": "Gratitude",
+      "generated_at": "2026-12-08T03:36:04.273815"
+    },
+    {
+      "english": "Thank you for sharing your experience.",
+      "portuguese": "Obrigado por compartilhar a sua experiência.",
+      "transliteration": "obri-GA-do por com-paRTI-lhar a su- a E-xpe-ri-EN-si-a",
+      "category": "Gratitude",
+      "generated_at": "2026-12-08T03:36:04.273815"
+    },
+    {
+      "english": "I plan one win for tomorrow",
+      "portuguese": "Eu planejo uma vitória para amanhã.",
+      "transliteration": "U planEjo uma VIToria para AMANhã.",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-08T03:36:04.273815"
+    },
+    {
+      "english": "I practice patience in one hard moment",
+      "portuguese": "Eu pratico paciência em um momento difícil.",
+      "transliteration": "U PRA tico pacIÊncia em um MOmen to dÍficiL.",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-08T03:36:04.273815"
+    },
+    {
+      "english": "I choose progress over perfection today",
+      "portuguese": "Eu escolho progresso em vez de perfeição hoje.",
+      "transliteration": "U esCOlho proGRESso em vez de perFeiÇÃo HOje.",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-08T03:36:04.273815"
+    },
+    {
+      "english": "I ask, what matters most right now?",
+      "portuguese": "Eu me pergunto o que importa mais agora.",
+      "transliteration": "U me perGUNto o que imPORta mais aGORA.",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-08T03:36:04.273815"
+    },
+    {
+      "english": "I tidy my desk, then my mind",
+      "portuguese": "Eu arrumo minha mesa, e minha mente respira.",
+      "transliteration": "U aRRu mo miNha meSA, e miNha MENte resPIra.",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-08T03:36:04.273815"
+    },
+    {
+      "english": "I speak slower, breathe, and soften",
+      "portuguese": "Eu falo mais devagar, respiro e suavizo.",
+      "transliteration": "U faLO mais devaGAR, resPIro e suaviZO.",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-08T03:36:04.273815"
+    },
+    {
+      "english": "I turn off one distraction completely",
+      "portuguese": "Eu desligo uma distração por completo.",
+      "transliteration": "U deSLIgo uma disTRaÇÃo por comPLE to.",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-08T03:36:04.273815"
+    },
+    {
+      "english": "Do you have rooms on the ground floor?",
+      "portuguese": "O senhor tem quartos no rés do chão, por favor?",
+      "transliteration": "O SENHOR tem QUARTOS no RÉS DO CHÃO, por FAVOR?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-08T03:36:04.273815"
+    },
+    {
+      "english": "What’s the Wi-Fi speed like here?",
+      "portuguese": "Como é a velocidade do Wi-Fi aqui?",
+      "transliteration": "como é a VELOCidade do WI-FI aqui?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-08T03:36:04.273815"
+    },
+    {
+      "english": "Can I check in early today?",
+      "portuguese": "Posso fazer check-in mais cedo hoje, por favor?",
+      "transliteration": "POSso faZER CHECK-in mais CEdO HOje, por FAVOR?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-08T03:36:04.273815"
+    },
+    {
+      "english": "Is there 24-hour reception here?",
+      "portuguese": "A receção é 24 horas, por favor?",
+      "transliteration": "a reCEÇÃO é VINte e QUATRO HOras, por FAVOR?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-08T03:36:04.273815"
+    },
+    {
+      "english": "Do you have laundry service?",
+      "portuguese": "Vocês fazem serviço de lavandaria?",
+      "transliteration": "VOcês FAzem SERviço de laVANdaria?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-08T03:36:04.273815"
+    },
+    {
+      "english": "Can I get an extra pillow, please?",
+      "portuguese": "Pode ser mais uma almofada, por favor?",
+      "transliteration": "PODE ser mais uma alMOFada, por FAVOR?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-08T03:36:04.273815"
+    },
+    {
+      "english": "Is breakfast served until 10 today?",
+      "portuguese": "O pequeno-almoço é servido até às 10 hoje?",
+      "transliteration": "o PEQUENO-alMOÇO é SERvido ATÉ às DEZ HOje?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-08T03:36:04.273815"
+    },
+    {
+      "english": "I love your presence, it steadies me",
+      "portuguese": "Eu amo a tua presença, ela me acalma",
+      "transliteration": "Eu amo a TUA PRESENça, ela me acalma",
+      "category": "Love",
+      "generated_at": "2026-12-08T03:36:04.273815"
+    },
+    {
+      "english": "Come closer, I want to hold you",
+      "portuguese": "Vem mais perto, eu quero te abraçar",
+      "transliteration": "Vem mais PERTo, eu quero TE aBRaçar",
+      "category": "Love",
+      "generated_at": "2026-12-08T03:36:04.273815"
+    },
+    {
+      "english": "Your effort makes love feel real",
+      "portuguese": "O teu esforço faz o amor parecer real",
+      "transliteration": "O teu ESforço faz o aMOR paREcer REal",
+      "category": "Love",
+      "generated_at": "2026-12-08T03:36:04.273815"
+    },
+    {
+      "english": "I’m here, even when life is messy",
+      "portuguese": "Estou aqui, mesmo quando a vida bagunça tudo",
+      "transliteration": "esTOU aQUI, MESmo quanDO a VIda baGUNça TUdo",
+      "category": "Love",
+      "generated_at": "2026-12-08T03:36:04.273815"
+    },
+    {
+      "english": "I want us to keep growing",
+      "portuguese": "Quero que a gente continue crescendo",
+      "transliteration": "QUEro que a genTE conTInue CEScenDO",
+      "category": "Love",
+      "generated_at": "2026-12-08T03:36:04.273815"
+    },
+    {
+      "english": "Let me make you tea tonight",
+      "portuguese": "Deixa eu fazer um chá pra você hoje",
+      "transliteration": "DeIXa eu FAzer um CHÁ pra voCÊ hoJE",
+      "category": "Love",
+      "generated_at": "2026-12-08T03:36:04.273815"
+    },
+    {
+      "english": "I choose you with my patience",
+      "portuguese": "Eu escolho você com paciência",
+      "transliteration": "Eu esCOlho voCÊ com paCIênCIA",
+      "category": "Love",
+      "generated_at": "2026-12-08T03:36:04.273815"
+    },
+    {
+      "english": "I speak, even with a shaky start.",
+      "portuguese": "Eu falo, mesmo com um começo tremido.",
+      "transliteration": "eu FALO, MESmo com um coMEÇO TREMido.",
+      "category": "Confidence",
+      "generated_at": "2026-12-08T03:36:04.273815"
+    },
+    {
+      "english": "I can handle awkward pauses.",
+      "portuguese": "Eu aguento os silêncios meio estranhos.",
+      "transliteration": "eu aGUENto os SIêncios MEio EStranhos.",
+      "category": "Confidence",
+      "generated_at": "2026-12-08T03:36:04.273815"
+    },
+    {
+      "english": "I choose honesty over impressing people.",
+      "portuguese": "Eu escolho a verdade em vez de impressionar.",
+      "transliteration": "eu esCOlho a VERdade EM vez de imPRESsionar.",
+      "category": "Confidence",
+      "generated_at": "2026-12-08T03:36:04.273815"
+    },
+    {
+      "english": "My opinion is allowed to exist.",
+      "portuguese": "Minha opinião pode existir, sim.",
+      "transliteration": "mi nha oPInião POde eXIStir, sim.",
+      "category": "Confidence",
+      "generated_at": "2026-12-08T03:36:04.273815"
+    },
+    {
+      "english": "I ask follow-up questions, confidently.",
+      "portuguese": "Eu faço perguntas de acompanhamento com confiança.",
+      "transliteration": "eu FAÇO PERguntas de aCONpa nhAmento com conFIANça.",
+      "category": "Confidence",
+      "generated_at": "2026-12-08T03:36:04.273815"
+    },
+    {
+      "english": "I accept feedback and stay steady.",
+      "portuguese": "Eu recebo feedback e continuo firme.",
+      "transliteration": "eu reCEbo FEedbak e conTINuo FIRme.",
+      "category": "Confidence",
+      "generated_at": "2026-12-08T03:36:04.273815"
+    },
+    {
+      "english": "I trust myself to figure it out.",
+      "portuguese": "Eu confio em mim para descobrir.",
+      "transliteration": "eu conFIO em mim pa ra desCOBRIR.",
+      "category": "Confidence",
+      "generated_at": "2026-12-08T03:36:04.273815"
+    },
+    {
+      "english": "What happens if my balance is low?",
+      "portuguese": "O que acontece se o meu saldo for baixo?",
+      "transliteration": "O que aCON-tece se o meu SAL-do for BAi-xo?",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-08T03:36:04.273815"
+    },
+    {
+      "english": "Do you offer a credit card?",
+      "portuguese": "Vocês oferecem cartão de crédito?",
+      "transliteration": "VO-cês o-FER-em CAR-tão de CRE-dito?",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-08T03:36:04.273815"
+    },
+    {
+      "english": "How do I check my account balance?",
+      "portuguese": "Como verifico o saldo da minha conta?",
+      "transliteration": "COMO ve-ri-FI-co o SAL-do da mi-nha CON-ta?",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-08T03:36:04.273815"
+    },
+    {
+      "english": "Can I change my account address?",
+      "portuguese": "Posso alterar o endereço da minha conta?",
+      "transliteration": "POS-so al-ter-ar o en-DER-eço da mi-nha CON-ta?",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-08T03:36:04.273815"
+    },
+    {
+      "english": "I want to set up auto-savings.",
+      "portuguese": "Quero configurar uma poupança automática.",
+      "transliteration": "QUE-ro con-fiGU-RAR uma pou-PAN-ça au-to-MA-ti-ca.",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-08T03:36:04.273815"
+    },
+    {
+      "english": "Is there a limit on card payments?",
+      "portuguese": "Existe um limite para pagamentos com cartão?",
+      "transliteration": "EKS-te um LI-mi-te pa-ra pa-ga-MEN-tos com CAR-tão?",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-08T03:36:04.273815"
+    },
+    {
+      "english": "I was charged twice, please help.",
+      "portuguese": "Fizeram duas cobranças, por favor, pode ajudar?",
+      "transliteration": "FI-ze-ram DU-as co-bra-NÇAS, por fa-VOR, po-de aJU-dar?",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-08T03:36:04.273815"
+    },
+    {
+      "english": "I brew coffee, then I breathe.",
+      "portuguese": "Eu faço café, depois eu respiro.",
+      "transliteration": "Eu FAÇO ca-fé, de-poIS eu resPI-ro.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-08T03:36:04.273815"
+    },
+    {
+      "english": "I set my intentions for the day.",
+      "portuguese": "Eu defino a intenção para o meu dia.",
+      "transliteration": "Eu deFI-no a inTEN-ção pa-ra o MEU di-a.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-08T03:36:04.273815"
+    },
+    {
+      "english": "I grab water and a fruit snack.",
+      "portuguese": "Eu pego água e uma fruta rápida.",
+      "transliteration": "Eu PE-go Á-gu-a e u-MA fru-ta RÁ-pi-da.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-08T03:36:04.273815"
+    },
+    {
+      "english": "I review tomorrow before I sleep.",
+      "portuguese": "Eu olho o amanhã antes de dormir.",
+      "transliteration": "Eu oLHO o a-MA-nhã an-tes de dor-MIR.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-08T03:36:04.273815"
+    },
+    {
+      "english": "I take a break for fresh air.",
+      "portuguese": "Eu paro um pouco, só para ar fresco.",
+      "transliteration": "Eu PA-ro um pou-co, SÓ pa-ra ar FRES-co.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-08T03:36:04.273815"
+    },
+    {
+      "english": "I refill my car, it helps.",
+      "portuguese": "Eu abasteço o carro, assim fica mais leve.",
+      "transliteration": "Eu a-BAS-te-ço o car-ro, as-SIM fi-ca mais LE-ve.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-08T03:36:04.273815"
+    },
+    {
+      "english": "I stretch my wrists, slowly.",
+      "portuguese": "Eu estico os punhos, bem devagar.",
+      "transliteration": "Eu ES-ti-co os PUN-hos, bem de-va-GAR.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-08T03:36:04.273815"
+    },
+    {
+      "english": "Can you speak now, please?",
+      "portuguese": "Pode falar agora, por favor?",
+      "transliteration": "PODE falar AGORA, por FAvor?",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-08T03:36:04.273815"
+    },
+    {
+      "english": "Thanks, I’ll call you in an hour.",
+      "portuguese": "Obrigado, eu ligo para você em uma hora.",
+      "transliteration": "OBriGADO, eu LIgo para VOcê em uma HOra.",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-08T03:36:04.273815"
+    },
+    {
+      "english": "What number should I dial?",
+      "portuguese": "Qual número devo ligar?",
+      "transliteration": "QUAL NÚmeRO deVO LIgar?",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-08T03:36:04.273815"
+    },
+    {
+      "english": "I’m trying to reach you again.",
+      "portuguese": "Estou tentando falar com você de novo.",
+      "transliteration": "esTOU tenTANdo faLAR com VOcê de NOvo.",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-08T03:36:04.273815"
+    },
+    {
+      "english": "Please text me when you land.",
+      "portuguese": "Me mande uma mensagem quando você chegar.",
+      "transliteration": "me MANde uma menSAGEM quanDO VOcê cheGAR.",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-08T03:36:04.273815"
+    },
+    {
+      "english": "Could you email me the details?",
+      "portuguese": "Você pode me enviar os detalhes por e-mail?",
+      "transliteration": "VOcê pode me enVIAR os deTALhes por e-MAIL?",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-08T03:36:04.273815"
+    },
+    {
+      "english": "I sent a message, please check.",
+      "portuguese": "Eu enviei uma mensagem, por favor verifique.",
+      "transliteration": "eu enVIEI uma menSAGEM, por FAvor verIfiQUE.",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-08T03:36:04.273815"
     }
   ],
-  "last_updated": "2026-12-06T21:55:46.652658"
+  "last_updated": "2026-12-08T03:36:04.273815"
 }
