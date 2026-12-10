@@ -28191,7 +28191,399 @@
       "transliteration": "SOLte a TES ta, sinTA eLA mais LI sa",
       "category": "Mindfulness",
       "generated_at": "2026-12-09T00:44:36.348518"
+    },
+    {
+      "english": "I wait, but I keep moving.",
+      "portuguese": "Eu espero, mas continuo em movimento.",
+      "transliteration": "Eu ESPERO, mas CONTINUO em MOVIMENTO.",
+      "category": "Patience",
+      "generated_at": "2026-12-10T05:05:09.331649"
+    },
+    {
+      "english": "It’s hard, so I breathe first.",
+      "portuguese": "É difícil, então eu respiro primeiro.",
+      "transliteration": "E DI FICIL, enTAU eu resPIRO PRIMei ro.",
+      "category": "Patience",
+      "generated_at": "2026-12-10T05:05:09.331649"
+    },
+    {
+      "english": "Slow is fine, I’m learning.",
+      "portuguese": "Devagar está tudo bem, eu estou aprendendo.",
+      "transliteration": "DeVAGar esTA tudo BEM, eu esTOU aPRENDENdo.",
+      "category": "Patience",
+      "generated_at": "2026-12-10T05:05:09.331649"
+    },
+    {
+      "english": "I can pause without losing momentum.",
+      "portuguese": "Eu posso pausar sem perder o ritmo.",
+      "transliteration": "Eu POSso pauSAR sem perDER o RITmo.",
+      "category": "Patience",
+      "generated_at": "2026-12-10T05:05:09.331649"
+    },
+    {
+      "english": "I ask for time, not shortcuts.",
+      "portuguese": "Eu peço tempo, não atalhos.",
+      "transliteration": "Eu PEÇO TEMpo, não aTA los.",
+      "category": "Patience",
+      "generated_at": "2026-12-10T05:05:09.331649"
+    },
+    {
+      "english": "Let the day unfold, I’m listening.",
+      "portuguese": "Deixa o dia acontecer, eu estou atento.",
+      "transliteration": "DeIxa o DIA aCONteCER, eu esTOU aTEN to.",
+      "category": "Patience",
+      "generated_at": "2026-12-10T05:05:09.331649"
+    },
+    {
+      "english": "I don’t push the process, I support it.",
+      "portuguese": "Eu não empurro o processo, eu sustento.",
+      "transliteration": "Eu não emPURro o PRO ces so, eu SUSten to.",
+      "category": "Patience",
+      "generated_at": "2026-12-10T05:05:09.331649"
+    },
+    {
+      "english": "I m home, do you need anything?",
+      "portuguese": "Estou em casa, você precisa de alguma coisa?",
+      "transliteration": "ESTOU em CASA, você PRECISA de ALGUÉM coISA?",
+      "category": "Family & Home",
+      "generated_at": "2026-12-10T05:05:09.331649"
+    },
+    {
+      "english": "Dad, can you fix the door latch?",
+      "portuguese": "Pai, você pode consertar a trava da porta?",
+      "transliteration": "PAI, você PODE consertar a TRAVA da PORTA?",
+      "category": "Family & Home",
+      "generated_at": "2026-12-10T05:05:09.331649"
+    },
+    {
+      "english": "Let s save space in the fridge.",
+      "portuguese": "Vamos economizar espaço na geladeira.",
+      "transliteration": "Vamos ecoNOMIZAR ESpaço na GEleiRA",
+      "category": "Family & Home",
+      "generated_at": "2026-12-10T05:05:09.331649"
+    },
+    {
+      "english": "We ll have family breakfast on weekends.",
+      "portuguese": "A gente faz café da manhã em família nos fins de semana.",
+      "transliteration": "A GENTE faz CAFÉ da maNHÃ em faMÍLIA nos FINS de SEmaNA",
+      "category": "Family & Home",
+      "generated_at": "2026-12-10T05:05:09.331649"
+    },
+    {
+      "english": "Can you show me your photo albums?",
+      "portuguese": "Você pode me mostrar seus álbuns de fotos?",
+      "transliteration": "Você PODE me mosTRAR seus ÁLbums de FOTOS?",
+      "category": "Family & Home",
+      "generated_at": "2026-12-10T05:05:09.331649"
+    },
+    {
+      "english": "I ll do laundry when the timer ends.",
+      "portuguese": "Eu lavo a roupa quando o timer apitar.",
+      "transliteration": "eu laVO a rouPA quanDO o TImer aPItar",
+      "category": "Family & Home",
+      "generated_at": "2026-12-10T05:05:09.331649"
+    },
+    {
+      "english": "Mom, I put the shoes by the door.",
+      "portuguese": "Mãe, eu deixei os sapatos perto da porta.",
+      "transliteration": "MAE, eu deIxei os saPATos PERto da PORta",
+      "category": "Family & Home",
+      "generated_at": "2026-12-10T05:05:09.331649"
+    },
+    {
+      "english": "You remembered my favorite snack.",
+      "portuguese": "Você se lembrou do meu lanche favorito.",
+      "transliteration": "VO-ce se lem-brou do meu LAN-che FA-vo-ri-to",
+      "category": "Kindness",
+      "generated_at": "2026-12-10T05:05:09.331649"
+    },
+    {
+      "english": "That note warmed me up.",
+      "portuguese": "Aquele bilhete me aqueceu o coração.",
+      "transliteration": "a-quE-le bi-LHE-te me a-QUE-ceu o co-ra-CÃO",
+      "category": "Kindness",
+      "generated_at": "2026-12-10T05:05:09.331649"
+    },
+    {
+      "english": "I felt safe with your words.",
+      "portuguese": "Eu me senti em segurança com suas palavras.",
+      "transliteration": "eu me sen-ti em se-gu-RAN-ça com su-as PA-la-vras",
+      "category": "Kindness",
+      "generated_at": "2026-12-10T05:05:09.331649"
+    },
+    {
+      "english": "Thanks for sharing your time with me.",
+      "portuguese": "Obrigada por compartilhar seu tempo comigo.",
+      "transliteration": "o-BRI-ga-da por com-paRTI-lhar seu TEM-po comi-go",
+      "category": "Kindness",
+      "generated_at": "2026-12-10T05:05:09.331649"
+    },
+    {
+      "english": "You handled that for me, smoothly.",
+      "portuguese": "Você resolveu isso por mim, com calma.",
+      "transliteration": "VO-ce re-sol-veu is-so por mim, com CAL-ma",
+      "category": "Kindness",
+      "generated_at": "2026-12-10T05:05:09.331649"
+    },
+    {
+      "english": "I love how you check details.",
+      "portuguese": "Gosto de como você confere os detalhes.",
+      "transliteration": "GOS-to de co-mo VO-ce con-FE-re os de-taLHEs",
+      "category": "Kindness",
+      "generated_at": "2026-12-10T05:05:09.331649"
+    },
+    {
+      "english": "You made room for my worries.",
+      "portuguese": "Você abriu espaço para minhas preocupações.",
+      "transliteration": "VO-ce a-BRI-u es-pa-ço pa-ra mi-nhas pre-o-cu-pa-ÇÕES",
+      "category": "Kindness",
+      "generated_at": "2026-12-10T05:05:09.331649"
+    },
+    {
+      "english": "I made a rough timeline.",
+      "portuguese": "Eu fiz um cronograma provisório.",
+      "transliteration": "i Fiz um kro-NO-grA-ma PRO-vi-so-ryu.",
+      "category": "Making Plans",
+      "generated_at": "2026-12-10T05:05:09.331649"
+    },
+    {
+      "english": "Let’s lock it in, yes or no?",
+      "portuguese": "Vamos definir isso de vez, sim ou não?",
+      "transliteration": "va-MOS de-fi-NIR i-sso de VEZ, sim ou NÃo?",
+      "category": "Making Plans",
+      "generated_at": "2026-12-10T05:05:09.331649"
+    },
+    {
+      "english": "What’s our budget for this?",
+      "portuguese": "Qual é o nosso orçamento para isso?",
+      "transliteration": "QUAL É o nos-so OR-ça-men-to pa-ra i-so?",
+      "category": "Making Plans",
+      "generated_at": "2026-12-10T05:05:09.331649"
+    },
+    {
+      "english": "Do we need tickets in advance?",
+      "portuguese": "Precisamos comprar os ingressos antes?",
+      "transliteration": "pre-ci-SA-mos COM-prar os in-GRES-sos AN-tes?",
+      "category": "Making Plans",
+      "generated_at": "2026-12-10T05:05:09.331649"
+    },
+    {
+      "english": "I’ll look up parking options.",
+      "portuguese": "Eu vou ver as opções de estacionamento.",
+      "transliteration": "eU vou ver as O-pçÕ-es de es-tA-ci-o-na-MEN-to.",
+      "category": "Making Plans",
+      "generated_at": "2026-12-10T05:05:09.331649"
+    },
+    {
+      "english": "Should we bring anything extra?",
+      "portuguese": "Você acha que precisamos levar algo a mais?",
+      "transliteration": "vo-cê a-cha que pre-ci-SA-mos le-var AL-gu-m as?",
+      "category": "Making Plans",
+      "generated_at": "2026-12-10T05:05:09.331649"
+    },
+    {
+      "english": "I can drive if you prefer.",
+      "portuguese": "Eu posso dirigir, se você preferir.",
+      "transliteration": "eU PO-so di-RI-jir, se vo-cê pre-fE-rir.",
+      "category": "Making Plans",
+      "generated_at": "2026-12-10T05:05:09.331649"
+    },
+    {
+      "english": "What payment methods do you take?",
+      "portuguese": "Quais métodos de pagamento vocês aceitam?",
+      "transliteration": "Quais MÊTODOS de pagamENto vocês aCEITAM?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-10T05:05:09.331649"
+    },
+    {
+      "english": "Do you have coupons today?",
+      "portuguese": "Vocês têm algum cupão hoje?",
+      "transliteration": "VoCÊS TÊM alGUM cuPÃO HOJE?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-10T05:05:09.331649"
+    },
+    {
+      "english": "Can I get a price list?",
+      "portuguese": "Posso ver uma lista de preços?",
+      "transliteration": "POSso ver uma LISta de PREços?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-10T05:05:09.331649"
+    },
+    {
+      "english": "Is there a loyalty card here?",
+      "portuguese": "Vocês têm cartão de fidelidade?",
+      "transliteration": "VoCÊS TÊM carTÃO de fiDElidade?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-10T05:05:09.331649"
+    },
+    {
+      "english": "How much is it per hour?",
+      "portuguese": "Quanto custa por hora?",
+      "transliteration": "QUANto cusTA por HOra?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-10T05:05:09.331649"
+    },
+    {
+      "english": "Is this price for one item?",
+      "portuguese": "Este preço é para um produto?",
+      "transliteration": "ESte PREço é paRA um proDUTO?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-10T05:05:09.331649"
+    },
+    {
+      "english": "Can I see the sizes you offer?",
+      "portuguese": "Pode me mostrar os tamanhos disponíveis?",
+      "transliteration": "POde me mosTRAR os taMANhos disPOníveis?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-10T05:05:09.331649"
+    },
+    {
+      "english": "I run errands, then coffee break.",
+      "portuguese": "Faço recados e paro para um café.",
+      "transliteration": "FAÇO re-CADOS e pa-ro pra um CA-FÉ.",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-10T05:05:09.331649"
+    },
+    {
+      "english": "I watch sunrise from the balcony.",
+      "portuguese": "Assistir ao nascer do sol na varanda me acalma.",
+      "transliteration": "As-SIS-tir ao NA-ser do SOL na va-RAN-da me a-CAL-ma.",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-10T05:05:09.331649"
+    },
+    {
+      "english": "I play with clay on weekends.",
+      "portuguese": "Nos fins de semana, mexo com argila e faço pequenas peças.",
+      "transliteration": "Nos fins de se-MA-na, ME-xo com ar-GI-la e FA-ço pe-QUE-nas PE-ças.",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-10T05:05:09.331649"
+    },
+    {
+      "english": "I join friends for board games.",
+      "portuguese": "Faço uma noite de jogos de tabuleiro com amigos.",
+      "transliteration": "FA-ço u-ma NOI-te de JO-gos de ta-BU-lei-ro com A-mi-gos.",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-10T05:05:09.331649"
+    },
+    {
+      "english": "I try a new café every month.",
+      "portuguese": "Todo mês eu escolho um café diferente para ir.",
+      "transliteration": "TO-do MÊS eu eSCO-lho um CA-fé di-FE-ren-te pra IR.",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-10T05:05:09.331649"
+    },
+    {
+      "english": "I organize my desk, slowly.",
+      "portuguese": "Organizo minha mesa com calma, sem pressa.",
+      "transliteration": "OR-ga-ni-zo mi-nha ME-sa com CAL-ma, sem PRES-sa.",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-10T05:05:09.331649"
+    },
+    {
+      "english": "I practice spoken Portuguese with strangers.",
+      "portuguese": "Treino português falado conversando com pessoas novas.",
+      "transliteration": "TREi-no por-tu-GUÊS fa-la-do con-ver-SAN-do com pes-SO-as NO-vas.",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-10T05:05:09.331649"
+    },
+    {
+      "english": "Thanks for being my steady friend",
+      "portuguese": "Obrigado por ser meu amigo constante.",
+      "transliteration": "obrigado por ser meu amigo CONSTAnte.",
+      "category": "Friendship",
+      "generated_at": "2026-12-10T05:05:09.331649"
+    },
+    {
+      "english": "You text, and my mood lifts",
+      "portuguese": "Você manda mensagem, e meu humor melhora.",
+      "transliteration": "VOCE manda MENsagem, e meu HUMor meLHORA.",
+      "category": "Friendship",
+      "generated_at": "2026-12-10T05:05:09.331649"
+    },
+    {
+      "english": "I feel seen when you show up",
+      "portuguese": "Eu me sinto visto quando você aparece.",
+      "transliteration": "eu me sinTO VISto quanDO voce aPAREce.",
+      "category": "Friendship",
+      "generated_at": "2026-12-10T05:05:09.331649"
+    },
+    {
+      "english": "We do life, not just plans",
+      "portuguese": "A gente vive junto, não só faz planos.",
+      "transliteration": "a genTE VIve JUNto, nao so faz PLA-nos.",
+      "category": "Friendship",
+      "generated_at": "2026-12-10T05:05:09.331649"
+    },
+    {
+      "english": "You make me braver, quietly",
+      "portuguese": "Você me deixa mais corajoso, sem alarde.",
+      "transliteration": "VOCE me deiXA mais coRAjoso, sem aLARde.",
+      "category": "Friendship",
+      "generated_at": "2026-12-10T05:05:09.331649"
+    },
+    {
+      "english": "We can talk about anything",
+      "portuguese": "A gente consegue conversar sobre tudo.",
+      "transliteration": "a genTE conSGUIte conVERsar soBRE tuDO.",
+      "category": "Friendship",
+      "generated_at": "2026-12-10T05:05:09.331649"
+    },
+    {
+      "english": "Your calls mean more than you know",
+      "portuguese": "Suas ligações significam mais do que você imagina.",
+      "transliteration": "suas liGAcoes signiFIcam mais do que voce iMAgiNA.",
+      "category": "Friendship",
+      "generated_at": "2026-12-10T05:05:09.331649"
+    },
+    {
+      "english": "I feel scared, and I go.",
+      "portuguese": "Sinto medo, e vou assim mesmo.",
+      "transliteration": "Sinto MEDO, e vou ASSIM mesmo.",
+      "category": "Courage",
+      "generated_at": "2026-12-10T05:05:09.331649"
+    },
+    {
+      "english": "I will say the truth gently.",
+      "portuguese": "Vou dizer a verdade com gentileza.",
+      "transliteration": "Vou dizer a VERDADe com genTIleza.",
+      "category": "Courage",
+      "generated_at": "2026-12-10T05:05:09.331649"
+    },
+    {
+      "english": "My heart races, I stay present.",
+      "portuguese": "Meu coração dispara, eu fico aqui.",
+      "transliteration": "Meu coRAÇÃo DISA, eu FICO aQUI.",
+      "category": "Courage",
+      "generated_at": "2026-12-10T05:05:09.331649"
+    },
+    {
+      "english": "I can start small, then continue.",
+      "portuguese": "Começo pequeno, e sigo em frente.",
+      "transliteration": "COMeço PEQUeno, e SIGo em FRENte.",
+      "category": "Courage",
+      "generated_at": "2026-12-10T05:05:09.331649"
+    },
+    {
+      "english": "I choose calm over panic right now.",
+      "portuguese": "Eu escolho a calma em vez do pânico agora.",
+      "transliteration": "Eu escoLHO a CALma em VEZ do PÂNico aGOra.",
+      "category": "Courage",
+      "generated_at": "2026-12-10T05:05:09.331649"
+    },
+    {
+      "english": "I’ll make the call, then breathe.",
+      "portuguese": "Eu ligo agora, e depois respiro.",
+      "transliteration": "Eu LIgo aGOra, e dePOIS resPIro.",
+      "category": "Courage",
+      "generated_at": "2026-12-10T05:05:09.331649"
+    },
+    {
+      "english": "I won’t wait for confidence.",
+      "portuguese": "Não vou esperar confiança para começar.",
+      "transliteration": "Não vou esPErar conFIANça paRA coMEçar.",
+      "category": "Courage",
+      "generated_at": "2026-12-10T05:05:09.331649"
     }
   ],
-  "last_updated": "2026-12-09T00:44:36.348518"
+  "last_updated": "2026-12-10T05:05:09.331649"
 }
