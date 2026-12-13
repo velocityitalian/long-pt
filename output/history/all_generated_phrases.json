@@ -29367,7 +29367,399 @@
       "transliteration": "ES-sas NÚ-vens CLAR-as pa-re-cem i-no- FEN-sivas",
       "category": "Weather & Small Talk",
       "generated_at": "2026-12-12T07:07:11.813006"
+    },
+    {
+      "english": "Happiness starts with my next choice",
+      "portuguese": "A felicidade começa com a minha próxima escolha",
+      "transliteration": "a feliCIDADE comEÇa com a miNHA PRÓXIMA esCOLha",
+      "category": "Happiness",
+      "generated_at": "2026-12-13T05:40:14.451924"
+    },
+    {
+      "english": "I notice beauty in ordinary places",
+      "portuguese": "Eu percebo a beleza nos lugares comuns",
+      "transliteration": "eu perCEbo a beLEza nos luGAres coMUNS",
+      "category": "Happiness",
+      "generated_at": "2026-12-13T05:40:14.451924"
+    },
+    {
+      "english": "I let progress beat perfection today",
+      "portuguese": "Eu deixo o progresso vencer a perfeição hoje",
+      "transliteration": "eu deiXO o PROgresso venCER a perfeiÇÃo HOJE",
+      "category": "Happiness",
+      "generated_at": "2026-12-13T05:40:14.451924"
+    },
+    {
+      "english": "My body deserves gentleness today",
+      "portuguese": "O meu corpo merece gentileza hoje",
+      "transliteration": "o meu corPO MEreCE genTIleza HOJE",
+      "category": "Happiness",
+      "generated_at": "2026-12-13T05:40:14.451924"
+    },
+    {
+      "english": "I step outside, just to reset",
+      "portuguese": "Eu saio lá fora só para me resetar",
+      "transliteration": "eu SAio LÁ foRA SÓ paRA me reSEtar",
+      "category": "Happiness",
+      "generated_at": "2026-12-13T05:40:14.451924"
+    },
+    {
+      "english": "I drink in fresh air and calm",
+      "portuguese": "Eu respiro ar fresco e sinto calma",
+      "transliteration": "eu resPIro ar FRESco e SINto CALma",
+      "category": "Happiness",
+      "generated_at": "2026-12-13T05:40:14.451924"
+    },
+    {
+      "english": "Kind words to myself, always",
+      "portuguese": "Palavras gentis para mim, sempre",
+      "transliteration": "PAlaVRAS genTIS paRA mim SEMpre",
+      "category": "Happiness",
+      "generated_at": "2026-12-13T05:40:14.451924"
+    },
+    {
+      "english": "I won’t keep bringing it up.",
+      "portuguese": "Eu não vou continuar puxando isso.",
+      "transliteration": "Eu não vou conTINuar puXANdo isSO.",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-13T05:40:14.451924"
+    },
+    {
+      "english": "Let’s forgive, then talk solutions.",
+      "portuguese": "Vamos perdoar, e depois falar em soluções.",
+      "transliteration": "VaMOS perDOAR, e dePOIS faLAR em soLUçõES.",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-13T05:40:14.451924"
+    },
+    {
+      "english": "I’m choosing peace, starting now.",
+      "portuguese": "Estou escolhendo paz, a partir de agora.",
+      "transliteration": "esTOU escoLHENdo paz, a PARtir de aGOra.",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-13T05:40:14.451924"
+    },
+    {
+      "english": "I accept your effort, not perfection.",
+      "portuguese": "Eu aceito o seu esforço, não a perfeição.",
+      "transliteration": "Eu aCEIto o seu ESforço, não a perfeiÇÃO.",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-13T05:40:14.451924"
+    },
+    {
+      "english": "I forgive you, but I remember.",
+      "portuguese": "Eu te perdoo, mas eu me lembro.",
+      "transliteration": "Eu te PERDOO, mas eu me LEMbro.",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-13T05:40:14.451924"
+    },
+    {
+      "english": "I’m ready to reset, no drama.",
+      "portuguese": "Eu estou pronto para recomeçar, sem drama.",
+      "transliteration": "Eu esTOU pronTO pra recomeÇAR, sem DRaMA.",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-13T05:40:14.451924"
+    },
+    {
+      "english": "I won’t punish you with distance.",
+      "portuguese": "Eu não vou te punir com distância.",
+      "transliteration": "Eu não vou te puNIR com DIStâncIA.",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-13T05:40:14.451924"
+    },
+    {
+      "english": "I’m with you on that, truly.",
+      "portuguese": "Eu concordo com você nisso, de verdade.",
+      "transliteration": "Eu conCORDO com VOcê NISso, de VERdade.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-13T05:40:14.451924"
+    },
+    {
+      "english": "You might be right, for sure.",
+      "portuguese": "Você pode estar certo, com certeza.",
+      "transliteration": "VoCÊ poDE esTAR CERto, com CERteza.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-13T05:40:14.451924"
+    },
+    {
+      "english": "I agree, but let’s refine details.",
+      "portuguese": "Concordo, mas vamos refinar os detalhes.",
+      "transliteration": "conCORdo, mas vaMOS reFINar os deTAIhes.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-13T05:40:14.451924"
+    },
+    {
+      "english": "That’s a solid point, honestly.",
+      "portuguese": "Esse é um ponto bem sólido, de verdade.",
+      "transliteration": "ESse é um PONto bem SÓlido, de VERdade.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-13T05:40:14.451924"
+    },
+    {
+      "english": "I like it, I just disagree slightly.",
+      "portuguese": "Eu gosto da ideia, só discordo um pouco.",
+      "transliteration": "Eu GOSto da IDeia, só disCORdo um POUco.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-13T05:40:14.451924"
+    },
+    {
+      "english": "I’m not convinced at all, sorry.",
+      "portuguese": "Não estou convencido, de jeito nenhum, desculpa.",
+      "transliteration": "Não esTÓu conVEnCIdo, de JEIto NEhum, desCUlpa.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-13T05:40:14.451924"
+    },
+    {
+      "english": "I see your point, yet I’m unsure.",
+      "portuguese": "Entendo o seu ponto, mas ainda tenho dúvidas.",
+      "transliteration": "enTEnDO o seu PONto, mas AI da teNho DÚvidas.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-13T05:40:14.451924"
+    },
+    {
+      "english": "May I learn your welcome phrase?",
+      "portuguese": "Posso aprender a sua frase de boas-vindas?",
+      "transliteration": "Posso APRENder a SUa FRAse de BOas-VINdas?",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-13T05:40:14.451924"
+    },
+    {
+      "english": "What dish is always on this table?",
+      "portuguese": "Qual prato é sempre servido nesta mesa?",
+      "transliteration": "Qual PRaTO é semPRE serVIDO nesTA meSA?",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-13T05:40:14.451924"
+    },
+    {
+      "english": "Is there a dance people join?",
+      "portuguese": "Tem alguma dança em que as pessoas participam?",
+      "transliteration": "Tem alGUMA DANça em QUE as PESsoas PARtiCIPam?",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-13T05:40:14.451924"
+    },
+    {
+      "english": "I love how you share leftovers here.",
+      "portuguese": "Gosto da forma como vocês repartem as sobras.",
+      "transliteration": "GOSto da FORma como voCÊS rePARTem as SObras.",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-13T05:40:14.451924"
+    },
+    {
+      "english": "Before eating, do you say anything?",
+      "portuguese": "Antes de comer, vocês dizem alguma coisa?",
+      "transliteration": "ANtes de COMer, voCÊS diZem alGuma COiSA?",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-13T05:40:14.451924"
+    },
+    {
+      "english": "Who keeps this tradition alive in your family?",
+      "portuguese": "Quem mantém essa tradição viva na sua família?",
+      "transliteration": "Quem manTÉM esSA traDIção VIva na SUa faMÍlia?",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-13T05:40:14.451924"
+    },
+    {
+      "english": "Can I take part, just a little?",
+      "portuguese": "Posso participar, só um pouquinho?",
+      "transliteration": "Posso parTIcipAR, só um pouQUINho?",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-13T05:40:14.451924"
+    },
+    {
+      "english": "I practice, even when it's boring.",
+      "portuguese": "Eu pratico, mesmo quando está entediante.",
+      "transliteration": "Eu PRA-TI-co, mes-mo quan-do ES-TÁ en-ten-DIAN-te.",
+      "category": "Perseverance",
+      "generated_at": "2026-12-13T05:40:14.451924"
+    },
+    {
+      "english": "I keep going, no extra drama.",
+      "portuguese": "Eu continuo, sem drama extra.",
+      "transliteration": "Eu con-TI-NuO, sem DRÁ-ma EX-tra.",
+      "category": "Perseverance",
+      "generated_at": "2026-12-13T05:40:14.451924"
+    },
+    {
+      "english": "I return to it, same day.",
+      "portuguese": "Eu volto para isso, no mesmo dia.",
+      "transliteration": "Eu VOL-to pa-ra is-so, no MES-mo DI-a.",
+      "category": "Perseverance",
+      "generated_at": "2026-12-13T05:40:14.451924"
+    },
+    {
+      "english": "Hard moment, soft voice, steady work.",
+      "portuguese": "Momento difícil, voz calma, trabalho constante.",
+      "transliteration": "MO-men-to DÍ-fi-cil, VOZ cal-ma, tra-BAL-ho cons-TAN-te.",
+      "category": "Perseverance",
+      "generated_at": "2026-12-13T05:40:14.451924"
+    },
+    {
+      "english": "I refuse to quit mid-process.",
+      "portuguese": "Eu não aceito desistir no meio do processo.",
+      "transliteration": "Eu não a-cei-to deSIS-tir no MEI-o do pro-CES-so.",
+      "category": "Perseverance",
+      "generated_at": "2026-12-13T05:40:14.451924"
+    },
+    {
+      "english": "I make progress by doing it anyway.",
+      "portuguese": "Eu avanço fazendo mesmo assim.",
+      "transliteration": "Eu a-VAN-ço fa-ZEN-do mes-mo AS-sim.",
+      "category": "Perseverance",
+      "generated_at": "2026-12-13T05:40:14.451924"
+    },
+    {
+      "english": "When I stumble, I reset fast.",
+      "portuguese": "Quando eu tropeço, eu reseto rápido.",
+      "transliteration": "Quan-do eu TRO-pe-ço, eu RE-se-to RÁ-pi-do.",
+      "category": "Perseverance",
+      "generated_at": "2026-12-13T05:40:14.451924"
+    },
+    {
+      "english": "Make a tiny experiment, right now",
+      "portuguese": "Faz um experimento pequenino, agora mesmo.",
+      "transliteration": "Faz um exPERimento peQUeNINO, aGOra mesMO.",
+      "category": "Creativity",
+      "generated_at": "2026-12-13T05:40:14.451924"
+    },
+    {
+      "english": "Create with your hands first",
+      "portuguese": "Crie primeiro com as mãos, sem pensar demais.",
+      "transliteration": "CRIE priMEIro com as MÃOS, sem penSAR deMAIS.",
+      "category": "Creativity",
+      "generated_at": "2026-12-13T05:40:14.451924"
+    },
+    {
+      "english": "Try voice notes for raw ideas",
+      "portuguese": "Grave notas de voz e deixe as ideias fluírem.",
+      "transliteration": "GRAve NOtas de VOZ e deIXE as iDEias flUÍrem.",
+      "category": "Creativity",
+      "generated_at": "2026-12-13T05:40:14.451924"
+    },
+    {
+      "english": "Use a timer, chase the first spark",
+      "portuguese": "Com um timer, corra atrás do primeiro brilho.",
+      "transliteration": "Com um tiMER, corRA aTRAZ do priMEIro briLHO.",
+      "category": "Creativity",
+      "generated_at": "2026-12-13T05:40:14.451924"
+    },
+    {
+      "english": "Turn a feeling into a color",
+      "portuguese": "Transforme um sentimento em uma cor, hoje.",
+      "transliteration": "TRANSforME um senTImenTO em uma COR, HOje.",
+      "category": "Creativity",
+      "generated_at": "2026-12-13T05:40:14.451924"
+    },
+    {
+      "english": "Sketch from memory, then compare",
+      "portuguese": "Desenhe de memória, depois compare com a realidade.",
+      "transliteration": "deSENHE de MÉmoria, dePOIS comPARE com a reAliDADe.",
+      "category": "Creativity",
+      "generated_at": "2026-12-13T05:40:14.451924"
+    },
+    {
+      "english": "Ask why it works, then remix",
+      "portuguese": "Pergunte por que funciona, e depois faça outra versão.",
+      "transliteration": "perGUNTE por QUE FUNciONA, e dePOIS FAça OUtra verSÃO.",
+      "category": "Creativity",
+      "generated_at": "2026-12-13T05:40:14.451924"
+    },
+    {
+      "english": "My name is here, I’m calling.",
+      "portuguese": "Meu nome é, estou ligando agora.",
+      "transliteration": "Meu nome é, estou LIGANdo aGORA.",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-13T05:40:14.451924"
+    },
+    {
+      "english": "Are you safe right now, please?",
+      "portuguese": "Você está em segurança agora, por favor?",
+      "transliteration": "Voce esta em seGURANca aGORA, POR faVor?",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-13T05:40:14.451924"
+    },
+    {
+      "english": "Call 192 and put me on.",
+      "portuguese": "Ligue 192 e deixe esta ligação aberta.",
+      "transliteration": "LIgue 192 e deXE esTA lIGAção aBERTA.",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-13T05:40:14.451924"
+    },
+    {
+      "english": "Tell me your address, quickly.",
+      "portuguese": "Me diga seu endereço, rápido.",
+      "transliteration": "Me diGA seu ENdeReço, RÁpiDO.",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-13T05:40:14.451924"
+    },
+    {
+      "english": "What country or city are you in?",
+      "portuguese": "Em que cidade ou país você está?",
+      "transliteration": "Em que CIdaDe ou PAÍS voCe esTA?",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-13T05:40:14.451924"
+    },
+    {
+      "english": "Do you have asthma or COPD?",
+      "portuguese": "Você tem asma ou DPOC?",
+      "transliteration": "Voce TEM ASma ou DPOC?",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-13T05:40:14.451924"
+    },
+    {
+      "english": "When did you last eat or drink?",
+      "portuguese": "Quando foi a última vez que você comeu ou bebeu?",
+      "transliteration": "QuanDO foi a ULTIMA vez que voCe COmeu ou beBEU?",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-13T05:40:14.451924"
+    },
+    {
+      "english": "I water what I want to grow.",
+      "portuguese": "Eu cuido do que eu quero que cresça.",
+      "transliteration": "Eu cuido do que eu QUERO que CRESÇA.",
+      "category": "Positive Life",
+      "generated_at": "2026-12-13T05:40:14.451924"
+    },
+    {
+      "english": "Make space for good news today.",
+      "portuguese": "Abre espaço para uma boa notícia hoje.",
+      "transliteration": "A-BRE ES-paço pa-ra uMA BOA noTÍ-cia HO-je.",
+      "category": "Positive Life",
+      "generated_at": "2026-12-13T05:40:14.451924"
+    },
+    {
+      "english": "I choose honest words, kindly.",
+      "portuguese": "Eu escolho palavras honestas, com gentileza.",
+      "transliteration": "Eu eSCO-lho PA-la-vras oNÊ-stas, com gen-TI-LE-za.",
+      "category": "Positive Life",
+      "generated_at": "2026-12-13T05:40:14.451924"
+    },
+    {
+      "english": "Small habits, big positive ripple.",
+      "portuguese": "Pequenos hábitos, grandes ondas positivas.",
+      "transliteration": "PE-que-nos HÁ-bi-tos, GRAN-des on-DAS po-SI-ti-vas.",
+      "category": "Positive Life",
+      "generated_at": "2026-12-13T05:40:14.451924"
+    },
+    {
+      "english": "I let progress be my proof.",
+      "portuguese": "Eu deixo o progresso ser minha prova.",
+      "transliteration": "Eu dei-xo o pro-GRÊ- so ser mi-nha PRO-va.",
+      "category": "Positive Life",
+      "generated_at": "2026-12-13T05:40:14.451924"
+    },
+    {
+      "english": "I celebrate my effort, quietly.",
+      "portuguese": "Eu celebro meu esforço, em silêncio.",
+      "transliteration": "Eu CE-le-bro meu ES-for-ço, em SIÊn-cio.",
+      "category": "Positive Life",
+      "generated_at": "2026-12-13T05:40:14.451924"
+    },
+    {
+      "english": "Tonight, I release what I can't fix.",
+      "portuguese": "Esta noite, eu solto o que não posso consertar.",
+      "transliteration": "Es-ta NOI-te, eu SOL-to o que não pos-so CON-ser-tar.",
+      "category": "Positive Life",
+      "generated_at": "2026-12-13T05:40:14.451924"
     }
   ],
-  "last_updated": "2026-12-12T07:07:11.813006"
+  "last_updated": "2026-12-13T05:40:14.451924"
 }
