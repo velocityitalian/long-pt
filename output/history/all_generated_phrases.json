@@ -29759,7 +29759,399 @@
       "transliteration": "Es-ta NOI-te, eu SOL-to o que não pos-so CON-ser-tar.",
       "category": "Positive Life",
       "generated_at": "2026-12-13T05:40:14.451924"
+    },
+    {
+      "english": "Thank you for hosting us tonight",
+      "portuguese": "Obrigado por nos receber esta noite",
+      "transliteration": "obRI-ga-do por nos re-CE-ber es-ta NOi-te",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-14T05:08:16.047385"
+    },
+    {
+      "english": "I brought a big bag of ice",
+      "portuguese": "Eu trouxe um saco grande de gelo",
+      "transliteration": "eu TRou-xe um sa-co GRAN-de de GE-lu",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-14T05:08:16.047385"
+    },
+    {
+      "english": "Where is the restroom, please?",
+      "portuguese": "Onde fica o banheiro, por favor?",
+      "transliteration": "ON-de FI-ca o ba-NHEi-ro, por FA-voR",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-14T05:08:16.047385"
+    },
+    {
+      "english": "Let s start with a toast to us",
+      "portuguese": "Vamos brindar por nós, já agora",
+      "transliteration": "VA-mos BRIN-dar por NÓS, já A-go-ra",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-14T05:08:16.047385"
+    },
+    {
+      "english": "Pass the platter, I m starving",
+      "portuguese": "Passa o prato, estou com fome",
+      "transliteration": "PAS-sa o PRA-to, es-TÓU com FO-me",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-14T05:08:16.047385"
+    },
+    {
+      "english": "Do you want cake first or later?",
+      "portuguese": "Você prefere bolo primeiro ou depois?",
+      "transliteration": "voCÊ pre-FE-re BO-lo PRI-mei-ro ou de-poIS",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-14T05:08:16.047385"
+    },
+    {
+      "english": "I m going to take photos now",
+      "portuguese": "Vou tirar fotos agora",
+      "transliteration": "vou TI-rar FO-tos A-go-ra",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-14T05:08:16.047385"
+    },
+    {
+      "english": "I just joined, where do I start?",
+      "portuguese": "Acabei de entrar, por onde eu começo?",
+      "transliteration": "AcaBEI de ENtrar, por ONde eu COMEco?",
+      "category": "Work & Office",
+      "generated_at": "2026-12-14T05:08:16.047385"
+    },
+    {
+      "english": "Can you confirm the meeting location?",
+      "portuguese": "Você pode confirmar o local da reunião?",
+      "transliteration": "VoCÊ pode conFIRmar o loCAL da reuNIÃO?",
+      "category": "Work & Office",
+      "generated_at": "2026-12-14T05:08:16.047385"
+    },
+    {
+      "english": "I need clear priorities for today.",
+      "portuguese": "Eu preciso de prioridades claras para hoje.",
+      "transliteration": "Eu PREciSO de prioRIdaDES claRAS paRA HOje.",
+      "category": "Work & Office",
+      "generated_at": "2026-12-14T05:08:16.047385"
+    },
+    {
+      "english": "What does success look like here?",
+      "portuguese": "Como você define o sucesso neste trabalho?",
+      "transliteration": "COmo voCÊ deFINE o SUCESso NESte TRAbaLho?",
+      "category": "Work & Office",
+      "generated_at": "2026-12-14T05:08:16.047385"
+    },
+    {
+      "english": "Let’s decide owners for each deliverable.",
+      "portuguese": "Vamos definir responsáveis por cada entrega.",
+      "transliteration": "VaMOS deFINIR resPOnsáVEIS por CAda enTREga.",
+      "category": "Work & Office",
+      "generated_at": "2026-12-14T05:08:16.047385"
+    },
+    {
+      "english": "I want to avoid last-minute surprises.",
+      "portuguese": "Eu quero evitar surpresas de última hora.",
+      "transliteration": "Eu QUEro eVItar surPREsas de ÚLtiMA hoRA.",
+      "category": "Work & Office",
+      "generated_at": "2026-12-14T05:08:16.047385"
+    },
+    {
+      "english": "Can we review risks before execution?",
+      "portuguese": "Podemos revisar os riscos antes de executar?",
+      "transliteration": "POdeMOS reVISar os RIScos ANtes de exEcuTAR?",
+      "category": "Work & Office",
+      "generated_at": "2026-12-14T05:08:16.047385"
+    },
+    {
+      "english": "How do I get to my room?",
+      "portuguese": "Como eu chego ao meu quarto?",
+      "transliteration": "KO-mo EU cheh-go ao MEU KHAU-to",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-14T05:08:16.047385"
+    },
+    {
+      "english": "Is there a minibar in the room?",
+      "portuguese": "Tem frigobar no quarto?",
+      "transliteration": "TEM free-go-bar no KHAU-to",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-14T05:08:16.047385"
+    },
+    {
+      "english": "Can I pay by card at check-in?",
+      "portuguese": "Posso pagar com cartão no check-in?",
+      "transliteration": "PO-so pa-GAR com kar-TÃO no chek-IN",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-14T05:08:16.047385"
+    },
+    {
+      "english": "What time does breakfast start here?",
+      "portuguese": "A que horas começa o café da manhã?",
+      "transliteration": "a KUE o-rahs keh-SEH- za o KAFÉ da ma-NHÃ",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-14T05:08:16.047385"
+    },
+    {
+      "english": "Do you have gluten-free breakfast options?",
+      "portuguese": "Vocês têm opções sem glúten no café da manhã?",
+      "transliteration": "VO-sêhns TÊM o-PÇÕ-es sem GLÚ-ten no ka-FÉ da ma-NHÃ",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-14T05:08:16.047385"
+    },
+    {
+      "english": "Can I get a late breakfast box?",
+      "portuguese": "Dá para preparar um lanche para mais tarde?",
+      "transliteration": "DAH pa-ra pre-pa-AR um LAN-che pa-ra mais TAR-de",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-14T05:08:16.047385"
+    },
+    {
+      "english": "Where is the reception desk located?",
+      "portuguese": "Onde fica a recepção?",
+      "transliteration": "ON-de FEE-ka a reh-sehp-ÇÃO",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-14T05:08:16.047385"
+    },
+    {
+      "english": "Can I pay with my phone?",
+      "portuguese": "Posso pagar com o meu telemóvel?",
+      "transliteration": "Posso pagar com o meu teleMÓVEL?",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-14T05:08:16.047385"
+    },
+    {
+      "english": "Do you have a business account?",
+      "portuguese": "Vocês têm conta empresarial?",
+      "transliteration": "voCÊS tÊm CONta emPReSarial?",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-14T05:08:16.047385"
+    },
+    {
+      "english": "How do I add a beneficiary?",
+      "portuguese": "Como adiciono um beneficiário?",
+      "transliteration": "Como adiCIONo um beneficiÁrio?",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-14T05:08:16.047385"
+    },
+    {
+      "english": "What is your transfer reference?",
+      "portuguese": "Qual é a referência da transferência?",
+      "transliteration": "Qual é a REFErencia da transFERÊncia?",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-14T05:08:16.047385"
+    },
+    {
+      "english": "Can you see my transaction history?",
+      "portuguese": "Vocês conseguem ver o meu histórico de transações?",
+      "transliteration": "VoCÊS conseGUiem ver o meu HISTÓrico de TRANSaçÕes?",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-14T05:08:16.047385"
+    },
+    {
+      "english": "I need proof of funds today.",
+      "portuguese": "Preciso de comprovativo de fundos hoje.",
+      "transliteration": "PreCIso de comPROvaTIvo de FUNdos HOje.",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-14T05:08:16.047385"
+    },
+    {
+      "english": "Is there a limit for mobile payments?",
+      "portuguese": "Existe limite para pagamentos por telemóvel?",
+      "transliteration": "ExisTe LImite para paGamenTOS por teleMÓVEL?",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-14T05:08:16.047385"
+    },
+    {
+      "english": "I clean my inbox without guilt.",
+      "portuguese": "Eu organizo meu e-mail sem culpa.",
+      "transliteration": "Eu ORGanizo meu ee-MAIL sem CULpa.",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-14T05:08:16.047385"
+    },
+    {
+      "english": "I finish the call, then rest.",
+      "portuguese": "Termino a ligação e depois descanso.",
+      "transliteration": "TERmiNO a LIgaçao e dePOIS desCANso.",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-14T05:08:16.047385"
+    },
+    {
+      "english": "I ask for feedback, kindly and fast.",
+      "portuguese": "Eu peço feedback, com gentileza e rápido.",
+      "transliteration": "Eu PEço FEEDback, com genTIleza e RÁpiDO.",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-14T05:08:16.047385"
+    },
+    {
+      "english": "I choose one boundary for this hour.",
+      "portuguese": "Eu escolho um limite para esta hora.",
+      "transliteration": "Eu esCOLho um LImiTe para esTA hoRA.",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-14T05:08:16.047385"
+    },
+    {
+      "english": "I name my emotion, no drama.",
+      "portuguese": "Eu dou nome ao que sinto, sem drama.",
+      "transliteration": "Eu DAU NOme ao que SINto, sem DRaMA.",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-14T05:08:16.047385"
+    },
+    {
+      "english": "I slow down before a hard message.",
+      "portuguese": "Eu desacelero antes de mandar uma mensagem difícil.",
+      "transliteration": "Eu deSAceLERo anTES de manDAR uma MENsaGem DÍfiCIL.",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-14T05:08:16.047385"
+    },
+    {
+      "english": "I practice a calm restart, right away.",
+      "portuguese": "Eu pratico um recomeço calmo, na hora.",
+      "transliteration": "Eu PRAtiCO um recoMEço CALmo, na HOra.",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-14T05:08:16.047385"
+    },
+    {
+      "english": "Thank you for noticing the details.",
+      "portuguese": "Obrigado por notar os detalhes.",
+      "transliteration": "OBRiGado por noTAR os deTALHES.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-14T05:08:16.047385"
+    },
+    {
+      "english": "I’m grateful you checked the facts.",
+      "portuguese": "Sou grato por você ter checado os fatos.",
+      "transliteration": "sou GRAto por VOCE ter CHEcaDO os FAtoS.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-14T05:08:16.047385"
+    },
+    {
+      "english": "Thanks for giving me calm momentum.",
+      "portuguese": "Obrigado por me dar um empurrão tranquilo.",
+      "transliteration": "OBRiGado por me dar um emPurrão TRAnquiLO.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-14T05:08:16.047385"
+    },
+    {
+      "english": "I appreciate how you made it easier.",
+      "portuguese": "Eu agradeço como você deixou tudo mais fácil.",
+      "transliteration": "eu aGRAceço coMO VOCE deiXou TUdo mais FAciL.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-14T05:08:16.047385"
+    },
+    {
+      "english": "Thank you for your steady honesty.",
+      "portuguese": "Obrigado pela sua honestidade firme.",
+      "transliteration": "OBRiGado peLA suA oNEStiDAde FIRme.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-14T05:08:16.047385"
+    },
+    {
+      "english": "You made me feel safe to try.",
+      "portuguese": "Você me fez sentir seguro para tentar.",
+      "transliteration": "VOCE me fez senTIR seGUro paRA tenTAR.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-14T05:08:16.047385"
+    },
+    {
+      "english": "Thanks for the quick, kind reassurance.",
+      "portuguese": "Obrigado pelo conforto rápido e gentil.",
+      "transliteration": "OBRiGado peLO conFORto RÁpiDO e genTIL.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-14T05:08:16.047385"
+    },
+    {
+      "english": "Sorry, can you hear me now?",
+      "portuguese": "Desculpe, você me ouve agora?",
+      "transliteration": "Desculpe, voCê me OUVE agora?",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-14T05:08:16.047385"
+    },
+    {
+      "english": "I missed your call, calling back.",
+      "portuguese": "Perdi sua chamada, estou ligando de volta.",
+      "transliteration": "PERdi sua CHAMada, ESTOU ligando de VOLta.",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-14T05:08:16.047385"
+    },
+    {
+      "english": "Let me check, one moment please.",
+      "portuguese": "Deixa eu verificar, um instante, por favor.",
+      "transliteration": "Deixa eu veRIFicar, um INS tante, por FAvor.",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-14T05:08:16.047385"
+    },
+    {
+      "english": "I’ll call you after lunch.",
+      "portuguese": "Eu ligo para você depois do almoço.",
+      "transliteration": "Eu LIGO para voCê dePOIS do ALMOço.",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-14T05:08:16.047385"
+    },
+    {
+      "english": "Is this number still correct?",
+      "portuguese": "Esse número ainda está correto?",
+      "transliteration": "ESse NUMero ainDA esTA corREto?",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-14T05:08:16.047385"
+    },
+    {
+      "english": "I’m outside the building, wait.",
+      "portuguese": "Estou do lado de fora do prédio, espera.",
+      "transliteration": "EStou do laDO de FOra do PRÉdio, ESpera.",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-14T05:08:16.047385"
+    },
+    {
+      "english": "Please leave a short voicemail.",
+      "portuguese": "Por favor, deixe um recado de voz.",
+      "transliteration": "Por FAvor, deixe um reCAdo de VOZ.",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-14T05:08:16.047385"
+    },
+    {
+      "english": "I can be nervous and still do it.",
+      "portuguese": "Eu posso estar nervoso e mesmo assim fazer.",
+      "transliteration": "Eu posso estar nervoso e MESMO assim FAZER.",
+      "category": "Confidence",
+      "generated_at": "2026-12-14T05:08:16.047385"
+    },
+    {
+      "english": "I trust myself, one step at a time.",
+      "portuguese": "Eu confio em mim, um passo de cada vez.",
+      "transliteration": "Eu CONFIO em mim, um PASSO de CADA vez.",
+      "category": "Confidence",
+      "generated_at": "2026-12-14T05:08:16.047385"
+    },
+    {
+      "english": "I say it simply, and I mean it.",
+      "portuguese": "Eu digo de forma simples, e eu quero dizer.",
+      "transliteration": "Eu DIGO de FORMA SIMPLES, e eu QUERO dizer.",
+      "category": "Confidence",
+      "generated_at": "2026-12-14T05:08:16.047385"
+    },
+    {
+      "english": "I take my time, no rush.",
+      "portuguese": "Eu levo meu tempo, sem pressa.",
+      "transliteration": "Eu LEVO meu TEMPO, sem PREssa.",
+      "category": "Confidence",
+      "generated_at": "2026-12-14T05:08:16.047385"
+    },
+    {
+      "english": "My confidence grows when I practice.",
+      "portuguese": "Minha confiança cresce quando eu pratico.",
+      "transliteration": "Mi nha conFIANça CRESCE quanDO eu PRA tico.",
+      "category": "Confidence",
+      "generated_at": "2026-12-14T05:08:16.047385"
+    },
+    {
+      "english": "I allow my voice to sound human.",
+      "portuguese": "Eu permito que minha voz soe humana.",
+      "transliteration": "Eu perMITo que mi nha VOZ soe HUmaNA.",
+      "category": "Confidence",
+      "generated_at": "2026-12-14T05:08:16.047385"
+    },
+    {
+      "english": "I choose honesty, even if it’s awkward.",
+      "portuguese": "Eu escolho a honestidade, mesmo sendo estranho.",
+      "transliteration": "Eu esCOlho a hoNESTidade, MESmo sendo esTRANho.",
+      "category": "Confidence",
+      "generated_at": "2026-12-14T05:08:16.047385"
     }
   ],
-  "last_updated": "2026-12-13T05:40:14.451924"
+  "last_updated": "2026-12-14T05:08:16.047385"
 }
