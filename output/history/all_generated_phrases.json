@@ -32503,7 +32503,399 @@
       "transliteration": "Eu di-go NÃO com gen-ti-LE-za, mas eu QUE-ro di-ZER sim a mim.",
       "category": "Self Improvement",
       "generated_at": "2026-12-18T22:52:05.339778"
+    },
+    {
+      "english": "Do you offer a fee-free account?",
+      "portuguese": "Vocês oferecem uma conta sem taxas?",
+      "transliteration": "voSESh oFERecem uma CONta sem TAxas",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-19T18:29:37.916570"
+    },
+    {
+      "english": "Can I increase my card limit?",
+      "portuguese": "Posso aumentar o limite do meu cartão?",
+      "transliteration": "POSso auMENtar o LImiTE do meu KARtao",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-19T18:29:37.916570"
+    },
+    {
+      "english": "Where can I download receipts?",
+      "portuguese": "Onde posso descarregar os comprovativos?",
+      "transliteration": "ONde posso deskarREgar os KOMproVA tivos",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-19T18:29:37.916570"
+    },
+    {
+      "english": "Can you set up bill payments?",
+      "portuguese": "Dá para configurar pagamentos de contas?",
+      "transliteration": "da pa ra konfiguRAR paGaMENtos de konTAS",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-19T18:29:37.916570"
+    },
+    {
+      "english": "How do I send money to cash pickup?",
+      "portuguese": "Como envio dinheiro para levantamento em dinheiro?",
+      "transliteration": "KOmo enVIO diHEIro pa ra levanTAmen to em diHEIro",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-19T18:29:37.916570"
+    },
+    {
+      "english": "Is there a limit for cash deposits?",
+      "portuguese": "Existe um limite para depósitos em numerário?",
+      "transliteration": "eKSis te um LImiTE pa ra dePOsi tos em numeRÁrio",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-19T18:29:37.916570"
+    },
+    {
+      "english": "Can I change my overdraft repayment?",
+      "portuguese": "Posso alterar as condições do meu descoberto?",
+      "transliteration": "POSso alteRAR as konDIsoes do meu deskoBErto",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-19T18:29:37.916570"
+    },
+    {
+      "english": "I trust my timing, not fear.",
+      "portuguese": "Eu confio no meu tempo, não no medo.",
+      "transliteration": "Eu confio no meu TEM-po, não no ME-do.",
+      "category": "Confidence",
+      "generated_at": "2026-12-19T18:29:37.916570"
+    },
+    {
+      "english": "I can be direct and kind.",
+      "portuguese": "Posso ser direto e gentil.",
+      "transliteration": "POS-so ser DI-re-to e GEN-til.",
+      "category": "Confidence",
+      "generated_at": "2026-12-19T18:29:37.916570"
+    },
+    {
+      "english": "I handle surprises without losing calm.",
+      "portuguese": "Eu lido com imprevistos sem perder a calma.",
+      "transliteration": "Eu LI-do com im-pre-VIS-tos sem per-DER a CAL-ma.",
+      "category": "Confidence",
+      "generated_at": "2026-12-19T18:29:37.916570"
+    },
+    {
+      "english": "I make decisions, then move forward.",
+      "portuguese": "Eu decido e sigo em frente.",
+      "transliteration": "Eu de-CI-do e si-go em FREN-te.",
+      "category": "Confidence",
+      "generated_at": "2026-12-19T18:29:37.916570"
+    },
+    {
+      "english": "I ask for help without shame.",
+      "portuguese": "Eu peço ajuda sem vergonha.",
+      "transliteration": "Eu PE-ço aJU-da sem VER-go-nha.",
+      "category": "Confidence",
+      "generated_at": "2026-12-19T18:29:37.916570"
+    },
+    {
+      "english": "I speak with steady, simple confidence.",
+      "portuguese": "Eu falo com confiança calma e simples.",
+      "transliteration": "Eu FA-lo com con-FIAN-ça cal-ma e SIM-ples.",
+      "category": "Confidence",
+      "generated_at": "2026-12-19T18:29:37.916570"
+    },
+    {
+      "english": "It’s okay to change my mind.",
+      "portuguese": "Está tudo bem em mudar de ideia.",
+      "transliteration": "Es-tá TU-do bem em mu-DAR de i-DEI-a.",
+      "category": "Confidence",
+      "generated_at": "2026-12-19T18:29:37.916570"
+    },
+    {
+      "english": "I check emails after I wake up",
+      "portuguese": "Eu verifico os e-mails depois de acordar",
+      "transliteration": "Eu verifico os EMAILS depois de acordar",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-19T18:29:37.916570"
+    },
+    {
+      "english": "I start the day with gratitude",
+      "portuguese": "Eu começo o dia com gratidão",
+      "transliteration": "Eu comEço o dia com GRATIDÃO",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-19T18:29:37.916570"
+    },
+    {
+      "english": "I take a few slow breaths now",
+      "portuguese": "Eu dou algumas respirações lentas agora",
+      "transliteration": "Eu dou ALGUMAS respiraÇÕES lenTAS aGORA",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-19T18:29:37.916570"
+    },
+    {
+      "english": "I make tea and pause by the window",
+      "portuguese": "Eu faço chá e paro perto da janela",
+      "transliteration": "Eu FAço chá e paRA perto da JAneLA",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-19T18:29:37.916570"
+    },
+    {
+      "english": "I pack my lunch before it gets busy",
+      "portuguese": "Eu arrumo meu almoço antes de ficar corrido",
+      "transliteration": "Eu arRUmo meu aLÇO antes de fiCAR corRIDO",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-19T18:29:37.916570"
+    },
+    {
+      "english": "I put my keys in the same spot",
+      "portuguese": "Eu coloco as chaves no mesmo lugar",
+      "transliteration": "Eu COloCO as CHAves no MESmo luGAR",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-19T18:29:37.916570"
+    },
+    {
+      "english": "I grab a book for the commute",
+      "portuguese": "Eu pego um livro para o caminho",
+      "transliteration": "Eu peGO um LIvro paRA o caMINho",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-19T18:29:37.916570"
+    },
+    {
+      "english": "Be brave, then be kind too.",
+      "portuguese": "Seja corajoso, e seja gentil também.",
+      "transliteration": "Seja CO ra jo so, e seja GEN til tam bém.",
+      "category": "Wisdom",
+      "generated_at": "2026-12-19T18:29:37.916570"
+    },
+    {
+      "english": "Learn the difference between doubt and fear.",
+      "portuguese": "Aprenda a diferenca entre duvida e medo.",
+      "transliteration": "A PREN da a di fe ren ça EN tre DU vi da e ME do.",
+      "category": "Wisdom",
+      "generated_at": "2026-12-19T18:29:37.916570"
+    },
+    {
+      "english": "Your values should drive your choices.",
+      "portuguese": "Seus valores devem guiar suas escolhas.",
+      "transliteration": "SE us va lo res de vem GUI ar su as es co lhas.",
+      "category": "Wisdom",
+      "generated_at": "2026-12-19T18:29:37.916570"
+    },
+    {
+      "english": "Ask for clarity before you commit.",
+      "portuguese": "Peça clareza antes de se comprometer.",
+      "transliteration": "PE ça cla re za an tes de se com pro me ter.",
+      "category": "Wisdom",
+      "generated_at": "2026-12-19T18:29:37.916570"
+    },
+    {
+      "english": "Stop arguing with facts in your head.",
+      "portuguese": "Pare de discutir com os fatos na sua cabeça.",
+      "transliteration": "Pa re de dis cu tir com os FA tos na su a ca be ça.",
+      "category": "Wisdom",
+      "generated_at": "2026-12-19T18:29:37.916570"
+    },
+    {
+      "english": "Hope is a practice, not a mood.",
+      "portuguese": "Esperanca e pratica, nao apenas um humor.",
+      "transliteration": "es pe ran ça e PRA ti ca, nao a pe nas um HU mor.",
+      "category": "Wisdom",
+      "generated_at": "2026-12-19T18:29:37.916570"
+    },
+    {
+      "english": "Repair trust slowly, with consistent care.",
+      "portuguese": "Reconstrua a confianca aos poucos, com cuidado constante.",
+      "transliteration": "re cons TRUA a con FI an ça aos PO u cos, com cui DA do cons TAN te.",
+      "category": "Wisdom",
+      "generated_at": "2026-12-19T18:29:37.916570"
+    },
+    {
+      "english": "I love your mind, too.",
+      "portuguese": "Eu amo a tua mente também.",
+      "transliteration": "Eu amo a tua MENTE taMBÉM.",
+      "category": "Love",
+      "generated_at": "2026-12-19T18:29:37.916570"
+    },
+    {
+      "english": "Let's talk, no walls, please.",
+      "portuguese": "Vamos conversar, sem muros, por favor.",
+      "transliteration": "Vamos conVERSAR, sem MUros, por FAvor.",
+      "category": "Love",
+      "generated_at": "2026-12-19T18:29:37.916570"
+    },
+    {
+      "english": "I want your laugh in my day.",
+      "portuguese": "Quero tua risada no meu dia.",
+      "transliteration": "QUEro tua rISAda no meu DIA.",
+      "category": "Love",
+      "generated_at": "2026-12-19T18:29:37.916570"
+    },
+    {
+      "english": "You feel like home to me.",
+      "portuguese": "Tu te sentes como casa pra mim.",
+      "transliteration": "Tu te SENtes coMO CA sa pra MIM.",
+      "category": "Love",
+      "generated_at": "2026-12-19T18:29:37.916570"
+    },
+    {
+      "english": "I trust you with my worries.",
+      "portuguese": "Eu confio em ti com minhas preocupações.",
+      "transliteration": "Eu conFIO em TI com miNHAS preoCUpações.",
+      "category": "Love",
+      "generated_at": "2026-12-19T18:29:37.916570"
+    },
+    {
+      "english": "Your care shows, and it matters.",
+      "portuguese": "O teu cuidado aparece, e importa.",
+      "transliteration": "O teu cuiDAdo apaREce, e IMporta.",
+      "category": "Love",
+      "generated_at": "2026-12-19T18:29:37.916570"
+    },
+    {
+      "english": "When you text, I breathe easier.",
+      "portuguese": "Quando você manda mensagem, eu respiro mais leve.",
+      "transliteration": "QuanDO voCÊ manDA menSAGEM, eu RESpiro mais LEve.",
+      "category": "Love",
+      "generated_at": "2026-12-19T18:29:37.916570"
+    },
+    {
+      "english": "Feel your shoulders dropping, slowly.",
+      "portuguese": "Sinta os ombros baixando, devagar.",
+      "transliteration": "SinTA os OMbros baiXANdo, deVAgar.",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-19T18:29:37.916570"
+    },
+    {
+      "english": "Soften your grip on your phone.",
+      "portuguese": "Ameigue a pegada do celular na mão.",
+      "transliteration": "AmeiGUE a PEgaDa do ceLUlar na MÃO.",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-19T18:29:37.916570"
+    },
+    {
+      "english": "Relax your forehead, let it be.",
+      "portuguese": "Solte a testa, deixe como está.",
+      "transliteration": "SOLte a TES ta, deIxe coMO esTÁ.",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-19T18:29:37.916570"
+    },
+    {
+      "english": "Notice your breath, through the nose.",
+      "portuguese": "Observe a respiração pelo nariz.",
+      "transliteration": "OBserVE a resPIraÇÃo peLO naRIZ.",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-19T18:29:37.916570"
+    },
+    {
+      "english": "Count three slow exhales right now.",
+      "portuguese": "Conte três expirações lentas agora.",
+      "transliteration": "CONte TRÊS exPiRAções lenTAS aGOra.",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-19T18:29:37.916570"
+    },
+    {
+      "english": "Notice how your eyes feel today.",
+      "portuguese": "Perceba como seus olhos estão hoje.",
+      "transliteration": "perCEba coMO seUS oLhos esTÃO hoJE.",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-19T18:29:37.916570"
+    },
+    {
+      "english": "Let your jaw loosen, with every breath.",
+      "portuguese": "Deixe a mandíbula soltar, a cada respiração.",
+      "transliteration": "deiXE a manDÍBUla solTAR, a CAda resPIraÇÃo.",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-19T18:29:37.916570"
+    },
+    {
+      "english": "I forgive myself, right now.",
+      "portuguese": "Eu me perdôo agora mesmo.",
+      "transliteration": "eu me perdoo AGOra MESmo",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-19T18:29:37.916570"
+    },
+    {
+      "english": "Inhale calm, exhale tension.",
+      "portuguese": "Inspiro calma, expiro tensão.",
+      "transliteration": "inSPIro CALma, exPIro TENsao",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-19T18:29:37.916570"
+    },
+    {
+      "english": "I let worries fade like clouds.",
+      "portuguese": "Eu deixo as preocupações irem embora.",
+      "transliteration": "eu deiXO as preoCUPaçoes irem emBOra",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-19T18:29:37.916570"
+    },
+    {
+      "english": "My breath is my safe place.",
+      "portuguese": "Meu fôlego é meu lugar seguro.",
+      "transliteration": "meu FOlego e MEU luGAR SEguRO",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-19T18:29:37.916570"
+    },
+    {
+      "english": "I unclutter my mind, softly.",
+      "portuguese": "Eu afasto o excesso na mente.",
+      "transliteration": "eu aFASTo o EXcesSo na MENte",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-19T18:29:37.916570"
+    },
+    {
+      "english": "I choose steady, not perfect.",
+      "portuguese": "Eu escolho constância, não perfeição.",
+      "transliteration": "eu esCHOlho CONstanCIA, nao perFEiçao",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-19T18:29:37.916570"
+    },
+    {
+      "english": "I speak gently, even inside.",
+      "portuguese": "Eu falo comigo com gentileza.",
+      "transliteration": "eu faLO conSIGo com genTIleza",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-19T18:29:37.916570"
+    },
+    {
+      "english": "My purpose is to tell the truth, calmly.",
+      "portuguese": "Meu propósito é dizer a verdade, com calma.",
+      "transliteration": "Meu pro-PÓs-to é di-ZER a VER-da-de, com CAL-ma.",
+      "category": "Purpose",
+      "generated_at": "2026-12-19T18:29:37.916570"
+    },
+    {
+      "english": "I show up, even when it’s hard.",
+      "portuguese": "Eu apareço, mesmo quando é difícil.",
+      "transliteration": "Eu a-Pa-re-ço, mes-mo quan-do é di-FÍ-cil.",
+      "category": "Purpose",
+      "generated_at": "2026-12-19T18:29:37.916570"
+    },
+    {
+      "english": "I let my values guide my choices.",
+      "portuguese": "Eu deixo os meus valores guiarem minhas escolhas.",
+      "transliteration": "Eu deI-xo os meus va-LO-res guI-a-rem mi-nhas es-co-LHAS.",
+      "category": "Purpose",
+      "generated_at": "2026-12-19T18:29:37.916570"
+    },
+    {
+      "english": "I protect my peace with kind limits.",
+      "portuguese": "Eu protejo minha paz com limites gentis.",
+      "transliteration": "Eu pro-te-jo mi-nha PAZ com LI-mi-tes GEN-tis.",
+      "category": "Purpose",
+      "generated_at": "2026-12-19T18:29:37.916570"
+    },
+    {
+      "english": "I choose patience when things slow down.",
+      "portuguese": "Eu escolho paciência quando as coisas desaceleram.",
+      "transliteration": "Eu es-colho pa-ciÊN-cia quan-do as COI-sas de-sa-ce-LE-ram.",
+      "category": "Purpose",
+      "generated_at": "2026-12-19T18:29:37.916570"
+    },
+    {
+      "english": "I do one meaningful task right now.",
+      "portuguese": "Eu faço uma tarefa significativa agora mesmo.",
+      "transliteration": "Eu FA-ço u-ma TA-re-fa sig-ni-fi-CA-ti-va a-go-ra MES-mo.",
+      "category": "Purpose",
+      "generated_at": "2026-12-19T18:29:37.916570"
+    },
+    {
+      "english": "I practice gratitude, not just productivity.",
+      "portuguese": "Eu pratico gratidão, não só produtividade.",
+      "transliteration": "Eu PRA-ti-co gra-tiDÃ̃-o, não só pro-du-ti-vi-DA-de.",
+      "category": "Purpose",
+      "generated_at": "2026-12-19T18:29:37.916570"
     }
   ],
-  "last_updated": "2026-12-18T22:52:05.339778"
+  "last_updated": "2026-12-19T18:29:37.916570"
 }
