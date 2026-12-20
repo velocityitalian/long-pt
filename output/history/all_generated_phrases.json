@@ -32895,7 +32895,399 @@
       "transliteration": "Eu PRA-ti-co gra-tiDÃ̃-o, não só pro-du-ti-vi-DA-de.",
       "category": "Purpose",
       "generated_at": "2026-12-19T18:29:37.916570"
+    },
+    {
+      "english": "Is there a stop near the hotel?",
+      "portuguese": "Tem uma parada perto do hotel?",
+      "transliteration": "TEM oo-ma pah-RAH-dah PEHR-too doh OH-tel",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-20T18:26:02.534137"
+    },
+    {
+      "english": "Which street should I follow?",
+      "portuguese": "Qual rua eu devo seguir?",
+      "transliteration": "KWAL HOO-ah ehh oo ZHEY-voh seh-GIR",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-20T18:26:02.534137"
+    },
+    {
+      "english": "Can I use the metro to get there?",
+      "portuguese": "Dá para ir de metrô até lá?",
+      "transliteration": "DAH pah-rah EER jeh meh-TROH AH-tee LAH",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-20T18:26:02.534137"
+    },
+    {
+      "english": "What exit is best for this place?",
+      "portuguese": "Qual saída é melhor para este lugar?",
+      "transliteration": "KWAL SA-ee-dah eh meh-LOR pah-rah ESS-tee loo-GAR",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-20T18:26:02.534137"
+    },
+    {
+      "english": "Where can I catch the next tram?",
+      "portuguese": "Onde pego o próximo bonde?",
+      "transliteration": "ON-deh PEH-goo oo PROHK-see-moo BON-deh",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-20T18:26:02.534137"
+    },
+    {
+      "english": "Do I cross the bridge here?",
+      "portuguese": "Eu atravesso a ponte aqui?",
+      "transliteration": "oo ah-trah-VESS-o ah POHN-chee AH-kee",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-20T18:26:02.534137"
+    },
+    {
+      "english": "Is there a main bus stop nearby?",
+      "portuguese": "Tem um ponto de ônibus principal por aqui?",
+      "transliteration": "TEM oon PON-too jeh OH-nee-bus preen-see-pahl por AH-kee",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-20T18:26:02.534137"
+    },
+    {
+      "english": "Do you have a vegetarian option?",
+      "portuguese": "Vocês têm alguma opção vegetariana?",
+      "transliteration": "VoCÊs TÊM alGUMA OPÇãO veGeTAriA NA?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-20T18:26:02.534137"
+    },
+    {
+      "english": "I’d like it mild, please.",
+      "portuguese": "Eu gostaria que fosse mais suave, por favor.",
+      "transliteration": "Eu gosTAriA que fosse mais SUA VE, por faVOR.",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-20T18:26:02.534137"
+    },
+    {
+      "english": "What’s your most popular dish?",
+      "portuguese": "Qual é o prato mais pedido aqui?",
+      "transliteration": "Qual É o PRA TO mais PEdiDO aQUI?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-20T18:26:02.534137"
+    },
+    {
+      "english": "Could I see the dessert menu?",
+      "portuguese": "Podemos ver o menu de sobremesas?",
+      "transliteration": "PoDEnOS ver o ME NÚ de soBReME sas?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-20T18:26:02.534137"
+    },
+    {
+      "english": "Do you have a shrimp dish?",
+      "portuguese": "Tem algum prato com camarão?",
+      "transliteration": "TEM alGUM PRA TO com caMA rãO?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-20T18:26:02.534137"
+    },
+    {
+      "english": "Can I get that without onions?",
+      "portuguese": "Pode ser sem cebola, por favor?",
+      "transliteration": "Po de ser SEM ceBOla, por faVOR?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-20T18:26:02.534137"
+    },
+    {
+      "english": "Is the bread served warm?",
+      "portuguese": "O pão vem quentinho?",
+      "transliteration": "O PÃO vem quenTI NHO?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-20T18:26:02.534137"
+    },
+    {
+      "english": "Thanks for laughing with me.",
+      "portuguese": "Obrigado por rir comigo.",
+      "transliteration": "Obrigado por rir comigo.",
+      "category": "Friendship",
+      "generated_at": "2026-12-20T18:26:02.534137"
+    },
+    {
+      "english": "I appreciate your honest check-ins.",
+      "portuguese": "Eu aprecio suas respostas sinceras.",
+      "transliteration": "Eu aprecio suas respostas sinceras.",
+      "category": "Friendship",
+      "generated_at": "2026-12-20T18:26:02.534137"
+    },
+    {
+      "english": "We don't need to talk all day.",
+      "portuguese": "A gente não precisa falar o dia todo.",
+      "transliteration": "A gente nao precisa falar o dia todo.",
+      "category": "Friendship",
+      "generated_at": "2026-12-20T18:26:02.534137"
+    },
+    {
+      "english": "You remember what matters to me.",
+      "portuguese": "Você lembra do que é importante pra mim.",
+      "transliteration": "Voce lembra do que e importante pra mim.",
+      "category": "Friendship",
+      "generated_at": "2026-12-20T18:26:02.534137"
+    },
+    {
+      "english": "You call me out, kindly.",
+      "portuguese": "Você me confronta, com carinho.",
+      "transliteration": "Voce me confronta, com carinho.",
+      "category": "Friendship",
+      "generated_at": "2026-12-20T18:26:02.534137"
+    },
+    {
+      "english": "Your support shows up quietly.",
+      "portuguese": "Seu apoio aparece, discretamente.",
+      "transliteration": "Seu apoio aparece, discretamente.",
+      "category": "Friendship",
+      "generated_at": "2026-12-20T18:26:02.534137"
+    },
+    {
+      "english": "You help me see another angle.",
+      "portuguese": "Você me ajuda a ver outro ponto.",
+      "transliteration": "Voce me ajuda a ver outro ponto.",
+      "category": "Friendship",
+      "generated_at": "2026-12-20T18:26:02.534137"
+    },
+    {
+      "english": "I m broke, can you spot me?",
+      "portuguese": "Tô sem grana, você me adianta?",
+      "transliteration": "Toh sem GRANA, vose me aDIANta?",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-20T18:26:02.534137"
+    },
+    {
+      "english": "That s chaotic, like for real.",
+      "portuguese": "Tá um CAOS, sério.",
+      "transliteration": "Ta um KAOS, SÉrio.",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-20T18:26:02.534137"
+    },
+    {
+      "english": "I m just chilling, no stress.",
+      "portuguese": "Tô só de boa, sem pressão.",
+      "transliteration": "Toh soh de BOA, sem PRESsao.",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-20T18:26:02.534137"
+    },
+    {
+      "english": "Don t be shady, tell me.",
+      "portuguese": "Para de ser DISCRETO demais, fala logo.",
+      "transliteration": "PaRA de ser DISKREtu doMAIS, FAla LOgo.",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-20T18:26:02.534137"
+    },
+    {
+      "english": "Let s grab a drink after work.",
+      "portuguese": "Bora pegar uma cerveja depois do trabalho?",
+      "transliteration": "BOra peGAR uma SERveja dePOIS do TRAbaLho?",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-20T18:26:02.534137"
+    },
+    {
+      "english": "You re good, I like your vibe.",
+      "portuguese": "Você é nota dez, curti demais.",
+      "transliteration": "Voce ê NÔta DEZ, CURti deMAIS.",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-20T18:26:02.534137"
+    },
+    {
+      "english": "I totally forgot, my bad again.",
+      "portuguese": "Eu esqueci, foi mal de novo.",
+      "transliteration": "Eu esKECI, foi MAL de NOvo.",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-20T18:26:02.534137"
+    },
+    {
+      "english": "I can handle a small risk.",
+      "portuguese": "Eu consigo lidar com um risco pequeno.",
+      "transliteration": "eu CONsigo liDAR com um RISCO PEQUENO",
+      "category": "Courage",
+      "generated_at": "2026-12-20T18:26:02.534137"
+    },
+    {
+      "english": "Today, I do it with care.",
+      "portuguese": "Hoje eu faço isso com cuidado, sem fugir.",
+      "transliteration": "hoJE eu FAÇO ISso com cuiDAdo, sem FUGIR",
+      "category": "Courage",
+      "generated_at": "2026-12-20T18:26:02.534137"
+    },
+    {
+      "english": "I’ll show up, no big speech.",
+      "portuguese": "Eu apareço, sem precisar de um discurso grande.",
+      "transliteration": "eu aPAReço, sem preCIsar de um disCURso GRANde",
+      "category": "Courage",
+      "generated_at": "2026-12-20T18:26:02.534137"
+    },
+    {
+      "english": "If I shake, I still answer.",
+      "portuguese": "Se eu tremer, eu ainda respondo.",
+      "transliteration": "se eu TREmer, eu ainDA resPONdo",
+      "category": "Courage",
+      "generated_at": "2026-12-20T18:26:02.534137"
+    },
+    {
+      "english": "I pause, then I choose forward.",
+      "portuguese": "Eu faço uma pausa, então escolho seguir em frente.",
+      "transliteration": "eu faÇO uma pauSA, enTAo esCOLho SEguir em FRENte",
+      "category": "Courage",
+      "generated_at": "2026-12-20T18:26:02.534137"
+    },
+    {
+      "english": "I won’t let fear drive.",
+      "portuguese": "Eu não deixo o medo dirigir.",
+      "transliteration": "eu não deiXO o MEdo diRIGir",
+      "category": "Courage",
+      "generated_at": "2026-12-20T18:26:02.534137"
+    },
+    {
+      "english": "I try again, differently this time.",
+      "portuguese": "Eu tento de novo, de um jeito diferente desta vez.",
+      "transliteration": "eu TENto de NOvo, de um JEIto diFERente desTA vez",
+      "category": "Courage",
+      "generated_at": "2026-12-20T18:26:02.534137"
+    },
+    {
+      "english": "I feel peaceful after that workout",
+      "portuguese": "Eu sinto paz depois daquele treino.",
+      "transliteration": "Eu sinto PAZ depois daquele TREI-no.",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-20T18:26:02.534137"
+    },
+    {
+      "english": "I’m nervous, but I’m showing up",
+      "portuguese": "Estou nervoso, mas estou aparecendo.",
+      "transliteration": "ES-toU ner-VESO, mas ES-toU a-PARE-cen-do.",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-20T18:26:02.534137"
+    },
+    {
+      "english": "That email made my face burn",
+      "portuguese": "Esse e-mail fez meu rosto queimar.",
+      "transliteration": "Esse EI-mail fez meu ROS-to QUEI-mar.",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-20T18:26:02.534137"
+    },
+    {
+      "english": "I feel proud when I keep promises",
+      "portuguese": "Sinto orgulho quando cumpro minhas promessas.",
+      "transliteration": "SIN-to OR-gu-lho quan-do cum-pro mi-nhas pro-MES-sas.",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-20T18:26:02.534137"
+    },
+    {
+      "english": "Right now, I feel drained and quiet",
+      "portuguese": "Agora, eu estou esgotado e quieto.",
+      "transliteration": "A-go-ra, eu es-TOU es-go-TA-do e QUEI-e-to.",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-20T18:26:02.534137"
+    },
+    {
+      "english": "Your voice calms my racing thoughts",
+      "portuguese": "A sua voz acalma meus pensamentos acelerados.",
+      "transliteration": "A su-a VOZ a-cal-ma meus pen-SA-men-tos a-ce-le-RA-dos.",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-20T18:26:02.534137"
+    },
+    {
+      "english": "I’m excited to start this weekend",
+      "portuguese": "Estou animado para começar este fim de semana.",
+      "transliteration": "ES-toU a-ni-MA-do pa-ra co-come-ÇAR es-te fim de se-MA-na.",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-20T18:26:02.534137"
+    },
+    {
+      "english": "What kinds of bread do you bake?",
+      "portuguese": "Que tipos de pão vocês assam aqui?",
+      "transliteration": "Que TIPOS de PÃO voCÊS asSAM aQUI?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-20T18:26:02.534137"
+    },
+    {
+      "english": "Can I have a side of jam?",
+      "portuguese": "Posso ter um pouco de geleia ao lado?",
+      "transliteration": "PoSSO ter um POuCO de GEleiA ao LAdo?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-20T18:26:02.534137"
+    },
+    {
+      "english": "Do you have oat milk for tea?",
+      "portuguese": "Vocês têm leite de aveia para o chá?",
+      "transliteration": "VOcês TEM leiTE de AveiA paRA o CHÁ?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-20T18:26:02.534137"
+    },
+    {
+      "english": "Could I get a flat white, please?",
+      "portuguese": "Podia me trazer um flat white, por favor?",
+      "transliteration": "POdiA me TRAR um flat WHITE, por faVOR?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-20T18:26:02.534137"
+    },
+    {
+      "english": "What pastries are fresh this morning?",
+      "portuguese": "Quais doces estão frescos esta manhã?",
+      "transliteration": "QUAIS doCES esTÃO freSCOS esTA maNHÃ?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-20T18:26:02.534137"
+    },
+    {
+      "english": "Do you have almond croissants today?",
+      "portuguese": "Vocês têm croissants de amêndoa hoje?",
+      "transliteration": "VOcês TEM croISsants de aMÊNdoa HOJE?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-20T18:26:02.534137"
+    },
+    {
+      "english": "Can I order a cappuccino to go?",
+      "portuguese": "Posso pedir um cappuccino para levar?",
+      "transliteration": "PoSSO peDIR um capPUCciNO paRA leVAR?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-20T18:26:02.534137"
+    },
+    {
+      "english": "Can I call you after dinner?",
+      "portuguese": "Posso te ligar depois do jantar?",
+      "transliteration": "Posso te LIGAR depois do JANTAR?",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-20T18:26:02.534137"
+    },
+    {
+      "english": "You smell amazing, honestly.",
+      "portuguese": "Você está cheirando incrível, de verdade.",
+      "transliteration": "Voce esta CHEIRANDO inCRIVEL, de VERDADE.",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-20T18:26:02.534137"
+    },
+    {
+      "english": "Let’s grab gelato and talk.",
+      "portuguese": "Vamos pegar um gelato e conversar.",
+      "transliteration": "Vamos peGAR um geLAto e conVERSAR.",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-20T18:26:02.534137"
+    },
+    {
+      "english": "I love how you listen to me.",
+      "portuguese": "Eu amo como você me ouve de verdade.",
+      "transliteration": "Eu aMO como VOCE me OUve de VERDADE.",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-20T18:26:02.534137"
+    },
+    {
+      "english": "Stay with me a few more minutes.",
+      "portuguese": "Fica comigo mais alguns minutos.",
+      "transliteration": "FIca coMIGO mais alGUNS MIautos.",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-20T18:26:02.534137"
+    },
+    {
+      "english": "Tell me your most random fun fact.",
+      "portuguese": "Me conta sua curiosidade mais aleatória.",
+      "transliteration": "Me CONta sua cuRIOsiDAde mais aleAtoRIA.",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-20T18:26:02.534137"
+    },
+    {
+      "english": "I keep thinking about our last kiss.",
+      "portuguese": "Eu fico pensando no nosso último beijo.",
+      "transliteration": "Eu fiCO penSANdo no nosSO ULtimo BEIjo.",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-20T18:26:02.534137"
     }
   ],
-  "last_updated": "2026-12-19T18:29:37.916570"
+  "last_updated": "2026-12-20T18:26:02.534137"
 }
