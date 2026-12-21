@@ -33287,7 +33287,399 @@
       "transliteration": "Eu fiCO penSANdo no nosSO ULtimo BEIjo.",
       "category": "Dating & Romance",
       "generated_at": "2026-12-20T18:26:02.534137"
+    },
+    {
+      "english": "Hi, how’s your day going so far?",
+      "portuguese": "Oi, como está o seu dia até agora?",
+      "transliteration": "Oi, como ESTA o seu DIA até AGORA?",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-21T22:07:02.350218"
+    },
+    {
+      "english": "Welcome! What brings you here today?",
+      "portuguese": "Bem-vindo, o que te trouxe aqui hoje?",
+      "transliteration": "Bem-VINdo, o que te TROUXE aqui HOJE?",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-21T22:07:02.350218"
+    },
+    {
+      "english": "I’m new here, can I join in?",
+      "portuguese": "Sou novo aqui, posso me juntar a vocês?",
+      "transliteration": "Sou NOvo aqui, POSso me JUNTAR a voCÊS?",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-21T22:07:02.350218"
+    },
+    {
+      "english": "Do you have a moment to chat?",
+      "portuguese": "Você tem um momento para conversar?",
+      "transliteration": "Você TEM um MOmenTO para conVERsar?",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-21T22:07:02.350218"
+    },
+    {
+      "english": "We should exchange numbers, just in case.",
+      "portuguese": "A gente podia trocar os números, por garantia.",
+      "transliteration": "A GENte POdia troCAR os NÚmeros, por gaRANtia.",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-21T22:07:02.350218"
+    },
+    {
+      "english": "Which part of town do you like?",
+      "portuguese": "Que parte da cidade você mais gosta?",
+      "transliteration": "Que PARte da CIdade você mais GOSTA?",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-21T22:07:02.350218"
+    },
+    {
+      "english": "Is there a good place nearby to eat?",
+      "portuguese": "Tem algum lugar bom por aqui para comer?",
+      "transliteration": "Tem alGUM luGAR bom por AQUI para coMER?",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-21T22:07:02.350218"
+    },
+    {
+      "english": "Thanks for the small, steady support.",
+      "portuguese": "Obrigado pelo apoio pequeno, mas constante.",
+      "transliteration": "OBrigado pelo aPOIO pequeno, mas CONS-tante.",
+      "category": "Kindness",
+      "generated_at": "2026-12-21T22:07:02.350218"
+    },
+    {
+      "english": "You answered so patiently, thank you.",
+      "portuguese": "Você respondeu com tanta paciência, obrigado.",
+      "transliteration": "VoCÊ resPOndeU com TANta paCiÊNcia, oBRIgado.",
+      "category": "Kindness",
+      "generated_at": "2026-12-21T22:07:02.350218"
+    },
+    {
+      "english": "I felt understood, not judged.",
+      "portuguese": "Eu me senti compreendido, não julgado.",
+      "transliteration": "Eu me senTI comPREenDÍdo, não juLGÁdo.",
+      "category": "Kindness",
+      "generated_at": "2026-12-21T22:07:02.350218"
+    },
+    {
+      "english": "Your calm words helped me choose.",
+      "portuguese": "Suas palavras calmas me ajudaram a decidir.",
+      "transliteration": "SUas paLavRAS calMAS me aJUdaRAM a deCI-dir.",
+      "category": "Kindness",
+      "generated_at": "2026-12-21T22:07:02.350218"
+    },
+    {
+      "english": "Thanks for making room for my voice.",
+      "portuguese": "Obrigado por abrir espaço para eu falar.",
+      "transliteration": "oBRIgado por aBRIR ESpaço para eu faLAR.",
+      "category": "Kindness",
+      "generated_at": "2026-12-21T22:07:02.350218"
+    },
+    {
+      "english": "You kept my secret safe, truly.",
+      "portuguese": "Você guardou meu segredo com segurança, de verdade.",
+      "transliteration": "VoCÊ guarDOu meu seGREdo com seGUrança, de VERda-de.",
+      "category": "Kindness",
+      "generated_at": "2026-12-21T22:07:02.350218"
+    },
+    {
+      "english": "That kindness showed up when it counted.",
+      "portuguese": "Essa bondade apareceu quando mais precisei.",
+      "transliteration": "es-sa bonDAde aPAREceu quanDO mais pre-ciSEI.",
+      "category": "Kindness",
+      "generated_at": "2026-12-21T22:07:02.350218"
+    },
+    {
+      "english": "Can you help fold these towels?",
+      "portuguese": "Você pode me ajudar a dobrar essas toalhas?",
+      "transliteration": "Vôse podE me AJUDar a dobrar ESsas TOalhas?",
+      "category": "Family & Home",
+      "generated_at": "2026-12-21T22:07:02.350218"
+    },
+    {
+      "english": "I’ll take out the recycling today.",
+      "portuguese": "Eu vou levar o lixo reciclável hoje.",
+      "transliteration": "Eu vo LEvar o LIxo reciCLÁvel HOje.",
+      "category": "Family & Home",
+      "generated_at": "2026-12-21T22:07:02.350218"
+    },
+    {
+      "english": "Where should I put the keys?",
+      "portuguese": "Onde eu devo deixar as chaves?",
+      "transliteration": "ONde eu DEvo deiXAR as CHAves?",
+      "category": "Family & Home",
+      "generated_at": "2026-12-21T22:07:02.350218"
+    },
+    {
+      "english": "Let’s tidy the kitchen counters.",
+      "portuguese": "Vamos arrumar os balcões da cozinha.",
+      "transliteration": "VaMOS arRUmAR os balCÕes da coZI nha.",
+      "category": "Family & Home",
+      "generated_at": "2026-12-21T22:07:02.350218"
+    },
+    {
+      "english": "Do we have any batteries left?",
+      "portuguese": "A gente ainda tem pilhas sobrando?",
+      "transliteration": "A genTE aiNda tem piLhas soBRANdo?",
+      "category": "Family & Home",
+      "generated_at": "2026-12-21T22:07:02.350218"
+    },
+    {
+      "english": "My dad needs the toolbox.",
+      "portuguese": "O meu pai precisa da caixa de ferramentas.",
+      "transliteration": "O meu pai PREciSA da KAYxa de ferraMENtas.",
+      "category": "Family & Home",
+      "generated_at": "2026-12-21T22:07:02.350218"
+    },
+    {
+      "english": "Can we hang this picture up?",
+      "portuguese": "Podemos pendurar esse quadro na parede?",
+      "transliteration": "PoDEmos penDURar ESse QUADro na pareDE?",
+      "category": "Family & Home",
+      "generated_at": "2026-12-21T22:07:02.350218"
+    },
+    {
+      "english": "What discount is available right now?",
+      "portuguese": "Que desconto está disponível agora mesmo?",
+      "transliteration": "Que deSKOUPto esTA disPOnível aGOra mesmO?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-21T22:07:02.350218"
+    },
+    {
+      "english": "Can I get a cheaper alternative?",
+      "portuguese": "Pode mostrar uma opção mais barata?",
+      "transliteration": "POde mosTRAR uMA opÇAO mais baRATA?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-21T22:07:02.350218"
+    },
+    {
+      "english": "Is there a price for students?",
+      "portuguese": "Há desconto para estudantes?",
+      "transliteration": "A desKÓNto pa ra esTUdanTES?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-21T22:07:02.350218"
+    },
+    {
+      "english": "Do you have a bundle discount?",
+      "portuguese": "Se eu levar mais, fica mais barato?",
+      "transliteration": "Se eU LEvar mais, FIca mais baRATO?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-21T22:07:02.350218"
+    },
+    {
+      "english": "How much does it cost today?",
+      "portuguese": "Quanto custa hoje, por favor?",
+      "transliteration": "QUANto cusTA HOje, por faVOR?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-21T22:07:02.350218"
+    },
+    {
+      "english": "Is the price fixed or flexible?",
+      "portuguese": "O preço é fixo ou dá para negociar?",
+      "transliteration": "O PREÇO é FIXo ou da pa ra neGOciar?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-21T22:07:02.350218"
+    },
+    {
+      "english": "Can I reserve it for later?",
+      "portuguese": "Dá para reservar este produto?",
+      "transliteration": "DA pa ra reZERVAR esTE proDUTU?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-21T22:07:02.350218"
+    },
+    {
+      "english": "Which line goes to my neighborhood?",
+      "portuguese": "Qual linha vai para o meu bairro?",
+      "transliteration": "Qual LINHA vai PARA o MEU BAIRRO?",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-21T22:07:02.350218"
+    },
+    {
+      "english": "How do I change routes here?",
+      "portuguese": "Como eu faço para trocar de rota aqui?",
+      "transliteration": "Como eu FAÇO para TROCAR de ROTA AQUI?",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-21T22:07:02.350218"
+    },
+    {
+      "english": "Is there a real-time board nearby?",
+      "portuguese": "Tem um painel com horários em tempo real por aqui?",
+      "transliteration": "Tem um PAINEL com HORÁRIOS em TEMpo REAL por AQUI?",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-21T22:07:02.350218"
+    },
+    {
+      "english": "What time does the last bus depart?",
+      "portuguese": "A que horas sai o último ônibus?",
+      "transliteration": "A QUE hoRAS SAi o ÚLtiMO ÔNIBUS?",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-21T22:07:02.350218"
+    },
+    {
+      "english": "Is this bus route meant for express stops?",
+      "portuguese": "Esse ônibus faz paradas expressas?",
+      "transliteration": "ESse ÔNIBUS faz PAraDAS exPRESas?",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-21T22:07:02.350218"
+    },
+    {
+      "english": "Does it stop at the central station?",
+      "portuguese": "Ele para na estação central?",
+      "transliteration": "ELe PAra na EStaÇÃO cenTRAL?",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-21T22:07:02.350218"
+    },
+    {
+      "english": "Where is the ticket machine, please?",
+      "portuguese": "Onde fica a máquina de bilhetes, por favor?",
+      "transliteration": "ONde fiCA a MÁquiNA de BIlhetes, por faVOR?",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-21T22:07:02.350218"
+    },
+    {
+      "english": "I brew tea slowly, no rush.",
+      "portuguese": "Eu faço chá devagar, sem pressa.",
+      "transliteration": "Eu fa̧o CH́ devagar, sem PRESSA.",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-21T22:07:02.350218"
+    },
+    {
+      "english": "I try stand-up clips on Friday nights.",
+      "portuguese": "Eu vejo clipes de stand-up na sexta à noite.",
+      "transliteration": "Eu VEjo cliPES de stanDUP na SEXTA a NOIte.",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-21T22:07:02.350218"
+    },
+    {
+      "english": "I bake cookies for neighbors sometimes.",
+      "portuguese": "Eu assO biscoitos para os vizinhos às vezes.",
+      "transliteration": "Eu asSO bisCOitos paRA os viZInhos AS vezes.",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-21T22:07:02.350218"
+    },
+    {
+      "english": "I play guitar softly while cooking.",
+      "portuguese": "Eu toco violão baixinho enquanto cozinho.",
+      "transliteration": "Eu TOco viOLao baIXInho enquanTO COZInho.",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-21T22:07:02.350218"
+    },
+    {
+      "english": "I take photos of street details.",
+      "portuguese": "Eu tiro fotos de detalhes das ruas.",
+      "transliteration": "Eu TIro FOToS de deTALhes das RUas.",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-21T22:07:02.350218"
+    },
+    {
+      "english": "I join a dance class, even if awkward.",
+      "portuguese": "Eu entro numa aula de dança, mesmo que fique meio sem jeito.",
+      "transliteration": "Eu enTRO nuMA auLA de DAN, MESmo que fiQUE MEI sem JEIto.",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-21T22:07:02.350218"
+    },
+    {
+      "english": "I watch birds on my balcony.",
+      "portuguese": "Eu observo pássaros na minha varanda.",
+      "transliteration": "Eu obSERvo PÁssaros na miNha vaRAnDA.",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-21T22:07:02.350218"
+    },
+    {
+      "english": "I stay gentle and still strong.",
+      "portuguese": "Eu fico gentil, e ainda assim forte.",
+      "transliteration": "Eu fico GEN-tel, e ain-da as-sim FOR-te.",
+      "category": "Strength",
+      "generated_at": "2026-12-21T22:07:02.350218"
+    },
+    {
+      "english": "I make room for discomfort.",
+      "portuguese": "Eu dou espaço ao desconforto.",
+      "transliteration": "Eu DAU es-pa-ço ao des-CON-for-to.",
+      "category": "Strength",
+      "generated_at": "2026-12-21T22:07:02.350218"
+    },
+    {
+      "english": "I choose one next step, not panic.",
+      "portuguese": "Eu escolho o próximo passo, não o pânico.",
+      "transliteration": "Eu es-co-LHO o PRÓ-xi-mo PAS-so, NÃO o PÂ-Ni-co.",
+      "category": "Strength",
+      "generated_at": "2026-12-21T22:07:02.350218"
+    },
+    {
+      "english": "I tighten my focus, then breathe.",
+      "portuguese": "Eu foco, aperto a atenção e respiro.",
+      "transliteration": "Eu FO-co, a-PER-to a a-ten-ção e res-Pi-ro.",
+      "category": "Strength",
+      "generated_at": "2026-12-21T22:07:02.350218"
+    },
+    {
+      "english": "I can be tired and effective.",
+      "portuguese": "Eu posso estar cansado e ser eficaz.",
+      "transliteration": "Eu POS-so es-TAR CAN-sa-do e ser e-Fi-CÁZ.",
+      "category": "Strength",
+      "generated_at": "2026-12-21T22:07:02.350218"
+    },
+    {
+      "english": "I let my body lead the pace.",
+      "portuguese": "Eu deixo meu corpo guiar o ritmo.",
+      "transliteration": "Eu deI-xo meu COR-po guiar o RÍT-mo.",
+      "category": "Strength",
+      "generated_at": "2026-12-21T22:07:02.350218"
+    },
+    {
+      "english": "I stop negotiating with my limits.",
+      "portuguese": "Eu paro de negociar com meus limites.",
+      "transliteration": "Eu pa-ro de ne-go-cI-ar com MEUS LI-mi-tes.",
+      "category": "Strength",
+      "generated_at": "2026-12-21T22:07:02.350218"
+    },
+    {
+      "english": "My day brightens with every breath.",
+      "portuguese": "O meu dia clareia a cada respiração.",
+      "transliteration": "O meu dia CLAREIA a caDA resPIraCAo.",
+      "category": "Joy",
+      "generated_at": "2026-12-21T22:07:02.350218"
+    },
+    {
+      "english": "Joy shows up, and I notice.",
+      "portuguese": "A alegria aparece, e eu percebo.",
+      "transliteration": "A aLEGRia aPArece, e eu perCEbo.",
+      "category": "Joy",
+      "generated_at": "2026-12-21T22:07:02.350218"
+    },
+    {
+      "english": "I let myself feel light and free.",
+      "portuguese": "Eu deixo eu mesma sentir-me leve e livre.",
+      "transliteration": "Eu deiXO eu MESma senTIR-me LEVE e LIvre.",
+      "category": "Joy",
+      "generated_at": "2026-12-21T22:07:02.350218"
+    },
+    {
+      "english": "Even ordinary minutes can be sweet.",
+      "portuguese": "Até os minutos comuns podem ser doces.",
+      "transliteration": "Ate os MInuTOS coMUNS poDEM ser DOces.",
+      "category": "Joy",
+      "generated_at": "2026-12-21T22:07:02.350218"
+    },
+    {
+      "english": "I smile first, joy follows.",
+      "portuguese": "Eu sorrio primeiro, a alegria vem depois.",
+      "transliteration": "Eu sorRIO PRImeiRO, a aLEGRia vem dePOIS.",
+      "category": "Joy",
+      "generated_at": "2026-12-21T22:07:02.350218"
+    },
+    {
+      "english": "Your kindness puts a spring in me.",
+      "portuguese": "A tua gentileza me dá vontade de recomeçar.",
+      "transliteration": "A tuA genTIleza me DA vonTAde de reCOmeçar.",
+      "category": "Joy",
+      "generated_at": "2026-12-21T22:07:02.350218"
+    },
+    {
+      "english": "I choose laughter over holding back.",
+      "portuguese": "Eu escolho rir em vez de me conter.",
+      "transliteration": "Eu escoLHO rir EM vez de me CONter.",
+      "category": "Joy",
+      "generated_at": "2026-12-21T22:07:02.350218"
     }
   ],
-  "last_updated": "2026-12-20T18:26:02.534137"
+  "last_updated": "2026-12-21T22:07:02.350218"
 }
