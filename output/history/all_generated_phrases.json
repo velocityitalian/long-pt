@@ -34071,7 +34071,399 @@
       "transliteration": "enVIE a PAlaVRA que VOcê tem MEdo de uSAR.",
       "category": "Motivation",
       "generated_at": "2026-12-22T20:34:25.695493"
+    },
+    {
+      "english": "I breathe until my body agrees",
+      "portuguese": "Eu respiro até o meu corpo concordar",
+      "transliteration": "Eu resPIro ATé o meu CORpo conCORdar",
+      "category": "Balance",
+      "generated_at": "2026-12-23T20:00:15.177490"
+    },
+    {
+      "english": "Feet planted, I make room for calm",
+      "portuguese": "Pés firmes, eu abro espaço para a calma",
+      "transliteration": "Pés FIRmes, eu aBRO ESpaço paRa a CALma",
+      "category": "Balance",
+      "generated_at": "2026-12-23T20:00:15.177490"
+    },
+    {
+      "english": "I pause before I answer, gently",
+      "portuguese": "Eu paro antes de responder, com gentileza",
+      "transliteration": "Eu paRO aNTES de resPONder, com genTIleza",
+      "category": "Balance",
+      "generated_at": "2026-12-23T20:00:15.177490"
+    },
+    {
+      "english": "I balance today with one small choice",
+      "portuguese": "Eu equilibro o dia com uma escolha pequena",
+      "transliteration": "Eu eQUIliBRO o DIa com uma escoLHA peQUeNA",
+      "category": "Balance",
+      "generated_at": "2026-12-23T20:00:15.177490"
+    },
+    {
+      "english": "I let my shoulders drop, right now",
+      "portuguese": "Eu deixo os ombros caírem, agora mesmo",
+      "transliteration": "Eu deiXo os OMbros caiRerem, aGOra mesMO",
+      "category": "Balance",
+      "generated_at": "2026-12-23T20:00:15.177490"
+    },
+    {
+      "english": "Quiet mind, steady hands",
+      "portuguese": "Mente tranquila, mãos firmes",
+      "transliteration": "MENte tranQUIla, Mãos FIRmes",
+      "category": "Balance",
+      "generated_at": "2026-12-23T20:00:15.177490"
+    },
+    {
+      "english": "I trade rush for rhythm",
+      "portuguese": "Eu troco a pressa por ritmo",
+      "transliteration": "Eu TROco a PRESsa por RITmo",
+      "category": "Balance",
+      "generated_at": "2026-12-23T20:00:15.177490"
+    },
+    {
+      "english": "Looks like sunset will be early today",
+      "portuguese": "Parece que o pôr do sol vai ser mais cedo hoje.",
+      "transliteration": "parece que o por do sol vai ser MAIS cedo HOje",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-23T20:00:15.177490"
+    },
+    {
+      "english": "Do you think the sky will clear?",
+      "portuguese": "Você acha que o céu vai abrir?",
+      "transliteration": "voce acha que o CEU vai ABRIR",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-23T20:00:15.177490"
+    },
+    {
+      "english": "My phone says UV is high",
+      "portuguese": "Meu celular diz que o UV está alto.",
+      "transliteration": "meu ceLUlar diz que o UV ESTÁ ALTO",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-23T20:00:15.177490"
+    },
+    {
+      "english": "I feel a breeze by the door",
+      "portuguese": "Sinto uma brisa perto da porta, é leve.",
+      "transliteration": "SINto uma BRISA PERto da PORta, e leVE",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-23T20:00:15.177490"
+    },
+    {
+      "english": "This air feels crisp, actually",
+      "portuguese": "Esse ar está bem fresco, de verdade.",
+      "transliteration": "esSE ar esTÁ bem FRESco, de verDAde",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-23T20:00:15.177490"
+    },
+    {
+      "english": "Is there a front coming through?",
+      "portuguese": "Está chegando alguma frente fria aí?",
+      "transliteration": "esTÁ cheGANdo alGUMA FRENte FRIA aI",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-23T20:00:15.177490"
+    },
+    {
+      "english": "I’m seeing heavy clouds over there",
+      "portuguese": "Estou vendo nuvens bem carregadas por aí.",
+      "transliteration": "esTOU viNdo nuVENS bem carREgaDAS por AI",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-23T20:00:15.177490"
+    },
+    {
+      "english": "I brought homemade lemonade for everyone.",
+      "portuguese": "Eu trouxe limonada caseira para todo mundo.",
+      "transliteration": "Eu TRUXE limonada caseira para TODO mundo.",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-23T20:00:15.177490"
+    },
+    {
+      "english": "Who wants to sing along with me?",
+      "portuguese": "Quem quer cantar junto comigo?",
+      "transliteration": "Quem QUER cantar JUNto coMIGO?",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-23T20:00:15.177490"
+    },
+    {
+      "english": "Can we do a birthday countdown?",
+      "portuguese": "Podemos fazer uma contagem regressiva do aniversário?",
+      "transliteration": "PoDEMOS FAzer uma conTAGem reGRESsiva do aNIVERsario?",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-23T20:00:15.177490"
+    },
+    {
+      "english": "That balloon setup looks amazing!",
+      "portuguese": "Essa decoração com balões ficou incrível!",
+      "transliteration": "ESsa deCORaçao com baloes FIcou inCRIVel!",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-23T20:00:15.177490"
+    },
+    {
+      "english": "I’ll handle the drinks, you relax.",
+      "portuguese": "Eu cuido das bebidas, você relaxa.",
+      "transliteration": "Eu CUIDo das BEbi das, voCÊ reLAXa.",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-23T20:00:15.177490"
+    },
+    {
+      "english": "Let’s light the candles together now.",
+      "portuguese": "Vamos acender as velas juntos agora.",
+      "transliteration": "VAmos aCENDER as VElas JUNtos Ago ra.",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-23T20:00:15.177490"
+    },
+    {
+      "english": "Did you save the good seats for us?",
+      "portuguese": "Você reservou os melhores lugares pra gente?",
+      "transliteration": "VoCÊ reSERvou os MElhores luGAres pra GENte?",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-23T20:00:15.177490"
+    },
+    {
+      "english": "Thank you for trusting me today.",
+      "portuguese": "Obrigado por confiar em mim hoje.",
+      "transliteration": "O-BRI-gah-do por kon-FIAHR em mee HO-jee",
+      "category": "Gratitude",
+      "generated_at": "2026-12-23T20:00:15.177490"
+    },
+    {
+      "english": "I’m grateful you listened all the way.",
+      "portuguese": "Sinto gratidão por você ter me ouvido até o fim.",
+      "transliteration": "SIN-too gra-ti-DÃo por vo-seh tehr mee OH-vee-doh eh-tee oo FIM",
+      "category": "Gratitude",
+      "generated_at": "2026-12-23T20:00:15.177490"
+    },
+    {
+      "english": "Thanks for helping me feel less alone.",
+      "portuguese": "Obrigado por me ajudar a me sentir menos sozinho.",
+      "transliteration": "O-BRI-gah-do por mee a-zoo-DAR a mee sen-teer meh-nos soh-zi-NEH-o",
+      "category": "Gratitude",
+      "generated_at": "2026-12-23T20:00:15.177490"
+    },
+    {
+      "english": "Your patience made everything click.",
+      "portuguese": "A sua paciência fez tudo fazer sentido.",
+      "transliteration": "ah SOO-ah pah-see-EN-sia FEZ TOO-doh fa-zehr SEN-tee-doo",
+      "category": "Gratitude",
+      "generated_at": "2026-12-23T20:00:15.177490"
+    },
+    {
+      "english": "I needed your kindness, really.",
+      "portuguese": "Eu precisava da sua bondade, de verdade.",
+      "transliteration": "eh-oo pre-SEE-sa dah SOO-ah bon-DAH-djee, jee eh-VVEr-dah-dee",
+      "category": "Gratitude",
+      "generated_at": "2026-12-23T20:00:15.177490"
+    },
+    {
+      "english": "Thank you for being in my corner.",
+      "portuguese": "Obrigada por estar do meu lado.",
+      "transliteration": "o-BRI-ga-da por es-TAR do meh-oo LAH-doo",
+      "category": "Gratitude",
+      "generated_at": "2026-12-23T20:00:15.177490"
+    },
+    {
+      "english": "I appreciate your honesty without harshness.",
+      "portuguese": "Agradeço sua honestidade sem dureza.",
+      "transliteration": "ah-grah-SEH-oo soo-ah oh-nes-tee-DAH-jee sem DOO-reh-za",
+      "category": "Gratitude",
+      "generated_at": "2026-12-23T20:00:15.177490"
+    },
+    {
+      "english": "I back myself, even on quiet days.",
+      "portuguese": "Eu confio em mim, mesmo em dias tranquilos.",
+      "transliteration": "eu confiO em mim, MESmo em dias TRANquilos",
+      "category": "Success",
+      "generated_at": "2026-12-23T20:00:15.177490"
+    },
+    {
+      "english": "I finish before I start celebrating.",
+      "portuguese": "Eu termino antes de comemorar.",
+      "transliteration": "eu TERmino antes de coMEMorar",
+      "category": "Success",
+      "generated_at": "2026-12-23T20:00:15.177490"
+    },
+    {
+      "english": "I build confidence through small proofs.",
+      "portuguese": "Eu construo confiança com pequenas provas.",
+      "transliteration": "eu consTRUo conFIanÇa com PEquenas PROvas",
+      "category": "Success",
+      "generated_at": "2026-12-23T20:00:15.177490"
+    },
+    {
+      "english": "I choose clarity, not chaos.",
+      "portuguese": "Eu escolho clareza, não caos.",
+      "transliteration": "eu escoLHO CLAreza, nao CAOs",
+      "category": "Success",
+      "generated_at": "2026-12-23T20:00:15.177490"
+    },
+    {
+      "english": "Every day I improve one thing.",
+      "portuguese": "Todo dia eu melhoro uma coisa.",
+      "transliteration": "toDO dia eu meLHoro uMA COisa",
+      "category": "Success",
+      "generated_at": "2026-12-23T20:00:15.177490"
+    },
+    {
+      "english": "I turn goals into daily habits.",
+      "portuguese": "Eu transformo metas em hábitos diários.",
+      "transliteration": "eu transFORmo MEtas em HAbitos DIArios",
+      "category": "Success",
+      "generated_at": "2026-12-23T20:00:15.177490"
+    },
+    {
+      "english": "I spend time, then invest it.",
+      "portuguese": "Eu uso o tempo, depois invisto.",
+      "transliteration": "eu uSO o TEMpo, dePOIS inVesTo",
+      "category": "Success",
+      "generated_at": "2026-12-23T20:00:15.177490"
+    },
+    {
+      "english": "Let me soften my heart right now.",
+      "portuguese": "Deixa eu amolecer meu coração agora.",
+      "transliteration": "Dei xa eu amoleCER meu CO raçao aGORA.",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-23T20:00:15.177490"
+    },
+    {
+      "english": "No more scorekeeping between us.",
+      "portuguese": "Sem mais contagem de pontos entre nós.",
+      "transliteration": "Sem mais conTAGem de PONtos en tre nós.",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-23T20:00:15.177490"
+    },
+    {
+      "english": "I’m done holding you to that.",
+      "portuguese": "Eu já não vou mais te cobrar isso.",
+      "transliteration": "Eu ja nao vou mais te coBRAR is so.",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-23T20:00:15.177490"
+    },
+    {
+      "english": "Thank you for owning it.",
+      "portuguese": "Obrigado por assumir isso.",
+      "transliteration": "ObriGADO por asSUmir is so.",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-23T20:00:15.177490"
+    },
+    {
+      "english": "I want peace, even if we differ.",
+      "portuguese": "Eu quero paz, mesmo que a gente discorde.",
+      "transliteration": "Eu QUEro PAZ, mes mo que a GENte disCORde.",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-23T20:00:15.177490"
+    },
+    {
+      "english": "I can let the anger pass.",
+      "portuguese": "Eu consigo deixar a raiva passar.",
+      "transliteration": "Eu conSIGO dei xar a RAiva pasSAR.",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-23T20:00:15.177490"
+    },
+    {
+      "english": "Tell me what you need from me.",
+      "portuguese": "Me diz do que você precisa de mim.",
+      "transliteration": "Me diz do QUE vo cê PREci sa de mim.",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-23T20:00:15.177490"
+    },
+    {
+      "english": "What if I play instead of plan?",
+      "portuguese": "E se eu brincar um pouco em vez de planejar?",
+      "transliteration": "E SE eu brincar UM pouquinho em VEZ de PLANEJAR?",
+      "category": "Creativity",
+      "generated_at": "2026-12-23T20:00:15.177490"
+    },
+    {
+      "english": "Start anywhere, even with nonsense.",
+      "portuguese": "Comece em qualquer lugar, até com nonsense.",
+      "transliteration": "COMECE em QUALQUER luGAR, ATÉ com NONSense.",
+      "category": "Creativity",
+      "generated_at": "2026-12-23T20:00:15.177490"
+    },
+    {
+      "english": "Steal a habit, then twist it.",
+      "portuguese": "Eu pego um hábito, depois viro do avesso.",
+      "transliteration": "EU pego um HÁbito, dePOIS VIRO do AVESSO.",
+      "category": "Creativity",
+      "generated_at": "2026-12-23T20:00:15.177490"
+    },
+    {
+      "english": "Tell the story backward, out loud.",
+      "portuguese": "Conta a história ao contrário, em voz alta.",
+      "transliteration": "CONta a HIStoria ao CONTRÁrio, em VOZ ALTA.",
+      "category": "Creativity",
+      "generated_at": "2026-12-23T20:00:15.177490"
+    },
+    {
+      "english": "Turn a commute into a mini script.",
+      "portuguese": "Durante o trajeto, eu escrevo um mini roteiro.",
+      "transliteration": "DUranTE o TRAjeTO, eu esCREvo um miNI ROteiRO.",
+      "category": "Creativity",
+      "generated_at": "2026-12-23T20:00:15.177490"
+    },
+    {
+      "english": "Use one object, many perspectives.",
+      "portuguese": "Com um objeto só, eu tento várias perspectivas.",
+      "transliteration": "com um OBjeTO SÓ, eu TEnTO VÁrias perspeCTIvas.",
+      "category": "Creativity",
+      "generated_at": "2026-12-23T20:00:15.177490"
+    },
+    {
+      "english": "Write to a future version of you.",
+      "portuguese": "Escrevo para a minha versão futura, sem censura.",
+      "transliteration": "esCREvo paRA a miNHA verSÃO fuTÚra, SEM cenSUra.",
+      "category": "Creativity",
+      "generated_at": "2026-12-23T20:00:15.177490"
+    },
+    {
+      "english": "Call me when you finish, please.",
+      "portuguese": "Me liga quando você terminar, por favor.",
+      "transliteration": "Me LIGA quando VOCÊ terminar, por favor.",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-23T20:00:15.177490"
+    },
+    {
+      "english": "I just texted you about the update.",
+      "portuguese": "Acabei de te mandar uma mensagem sobre a atualização.",
+      "transliteration": "aCAbeI de te MANdar uma menSAgem soBRE a aTUAliZAção.",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-23T20:00:15.177490"
+    },
+    {
+      "english": "Is this a good time for a call?",
+      "portuguese": "É uma boa hora para você atender?",
+      "transliteration": "É uma BOA hoRA para voCÊ aTENder?",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-23T20:00:15.177490"
+    },
+    {
+      "english": "Can you call after the meeting ends?",
+      "portuguese": "Você pode me ligar depois que a reunião terminar?",
+      "transliteration": "voCÊ pode me LIGAR dePOIS que a reuNIão terMINar?",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-23T20:00:15.177490"
+    },
+    {
+      "english": "Thanks, I got your call, got it.",
+      "portuguese": "Obrigado, eu recebi sua ligação.",
+      "transliteration": "obriGADO, eu reCEbi sua LIGAÇÃO.",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-23T20:00:15.177490"
+    },
+    {
+      "english": "Could we handle this by text?",
+      "portuguese": "Podemos resolver isso por mensagem?",
+      "transliteration": "POdeMOS reSOLver isSO por MENsagem?",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-23T20:00:15.177490"
+    },
+    {
+      "english": "Please send a quick confirmation.",
+      "portuguese": "Por favor, me mande uma confirmação rápida.",
+      "transliteration": "por faVOR, me MANde uma conFIRmação RÁpiDa.",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-23T20:00:15.177490"
     }
   ],
-  "last_updated": "2026-12-22T20:34:25.695493"
+  "last_updated": "2026-12-23T20:00:15.177490"
 }
