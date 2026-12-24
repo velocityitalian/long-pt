@@ -34463,7 +34463,399 @@
       "transliteration": "por faVOR, me MANde uma conFIRmação RÁpiDa.",
       "category": "Phone Calls & Messages",
       "generated_at": "2026-12-23T20:00:15.177490"
+    },
+    {
+      "english": "Do you clap during the ceremony?",
+      "portuguese": "Vocês batem palmas durante a cerimônia?",
+      "transliteration": "Vo-cês BA-tem pal-mas du-ran-te a se-rimÔ-nia?",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-24T20:01:30.104506"
+    },
+    {
+      "english": "Who leads the prayer, usually?",
+      "portuguese": "Quem costuma liderar a oração?",
+      "transliteration": "Quem COS-tu-ma li-de-RAR a oRA-ção?",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-24T20:01:30.104506"
+    },
+    {
+      "english": "Is there a blessing for children?",
+      "portuguese": "Existe uma benção especial para as crianças?",
+      "transliteration": "E-XIS-te uma ben-Sã O es-pe-CI-al pa-ra as CRI-an-ças?",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-24T20:01:30.104506"
+    },
+    {
+      "english": "What does the first song mean here?",
+      "portuguese": "O que significa a primeira música aqui?",
+      "transliteration": "O que sig-ni-FI-ca a PRI-mei-ra MÚ-si-ca a-QUI?",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-24T20:01:30.104506"
+    },
+    {
+      "english": "May I bring flowers for the altar?",
+      "portuguese": "Posso trazer flores para o altar?",
+      "transliteration": "POS-so tra-ZER FLO-res pa-ra o al-TAR?",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-24T20:01:30.104506"
+    },
+    {
+      "english": "Do you greet by kissing cheeks?",
+      "portuguese": "Aqui vocês se cumprimentam com beijo no rosto?",
+      "transliteration": "A-QUI vo-cês se cum_PRI-men-tam com BEI-jo no ros-to?",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-24T20:01:30.104506"
+    },
+    {
+      "english": "How do you save leftovers for later?",
+      "portuguese": "Vocês guardam as sobras em casa, com algum costume?",
+      "transliteration": "Vo-cês GAR-dam as SO-bras eM ca-sa, com al-gum COS-tu-me?",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-24T20:01:30.104506"
+    },
+    {
+      "english": "I agree, especially with the timing.",
+      "portuguese": "Concordo, especialmente com o timing.",
+      "transliteration": "con-cor-DO, es-pe-ci-al-MEN-te com o TIM-ing",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-24T20:01:30.104506"
+    },
+    {
+      "english": "That doesn’t sit right with me.",
+      "portuguese": "Isso não me convence, sinceramente.",
+      "transliteration": "IS-so nao me con-VEN-se, SIN-ce-ra-men-te",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-24T20:01:30.104506"
+    },
+    {
+      "english": "I’m with you, but not fully.",
+      "portuguese": "Estou contigo, mas não totalmente.",
+      "transliteration": "es-TOU con-TI-go, mas nao to-TAL-men-te",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-24T20:01:30.104506"
+    },
+    {
+      "english": "Okay, I see your logic though.",
+      "portuguese": "Tá bem, entendo a tua lógica.",
+      "transliteration": "ta BEM, en-DO a tu-a LÓ-gi-ca",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-24T20:01:30.104506"
+    },
+    {
+      "english": "I think you might be overreaching.",
+      "portuguese": "Acho que estás a exagerar um pouco.",
+      "transliteration": "a-CHO que es-TAS a exa-GE-rar um POU-co",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-24T20:01:30.104506"
+    },
+    {
+      "english": "Let’s not rush, I disagree.",
+      "portuguese": "Não vamos ter pressa, eu discordo.",
+      "transliteration": "nao va-mos TER pres-sa, eu dis-cor-DO",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-24T20:01:30.104506"
+    },
+    {
+      "english": "I’m not buying that, honestly.",
+      "portuguese": "Não estou a comprar essa ideia, sinceramente.",
+      "transliteration": "nao es-TOU a com-PAR-rar es-sa I-di-a, sin-ce-ra-men-te",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-24T20:01:30.104506"
+    },
+    {
+      "english": "I finish the boring part too.",
+      "portuguese": "Eu também termino a parte chata.",
+      "transliteration": "Eu TAMbém TERmino a PARte CHAta.",
+      "category": "Perseverance",
+      "generated_at": "2026-12-24T20:01:30.104506"
+    },
+    {
+      "english": "I return to my craft, calmly.",
+      "portuguese": "Eu volto para a minha prática, com calma.",
+      "transliteration": "Eu VOLto para a MINha PRÁtica, com CALma.",
+      "category": "Perseverance",
+      "generated_at": "2026-12-24T20:01:30.104506"
+    },
+    {
+      "english": "Even late, I keep the streak.",
+      "portuguese": "Mesmo tarde, eu continuo com a sequência.",
+      "transliteration": "MESmo TARde, eu conTInuo com a seQUÊncia.",
+      "category": "Perseverance",
+      "generated_at": "2026-12-24T20:01:30.104506"
+    },
+    {
+      "english": "I do it badly, then improve.",
+      "portuguese": "Eu faço mesmo mal, depois eu melhoro.",
+      "transliteration": "Eu FAço mesMO MAL, dePOIS eu meLHORo.",
+      "category": "Perseverance",
+      "generated_at": "2026-12-24T20:01:30.104506"
+    },
+    {
+      "english": "One small step beats freezing.",
+      "portuguese": "Um passo pequeno vence a paralisação.",
+      "transliteration": "Um PASso PEqueno VENce a paRALisação.",
+      "category": "Perseverance",
+      "generated_at": "2026-12-24T20:01:30.104506"
+    },
+    {
+      "english": "I stay, even when it is messy.",
+      "portuguese": "Eu fico, mesmo quando está uma bagunça.",
+      "transliteration": "Eu FICO, mesMO quanDO esTÁ uma baGUNça.",
+      "category": "Perseverance",
+      "generated_at": "2026-12-24T20:01:30.104506"
+    },
+    {
+      "english": "I build momentum, not perfect mood.",
+      "portuguese": "Eu construo ritmo, não humor perfeito.",
+      "transliteration": "Eu CONStruO RITmo, não HUMor perFEIto.",
+      "category": "Perseverance",
+      "generated_at": "2026-12-24T20:01:30.104506"
+    },
+    {
+      "english": "Open a window, let light in.",
+      "portuguese": "Abre a janela, deixa a luz entrar.",
+      "transliteration": "Abre a JANela, DEIXa a LUZ enTRAR.",
+      "category": "Positive Life",
+      "generated_at": "2026-12-24T20:01:30.104506"
+    },
+    {
+      "english": "Pick one task and start now.",
+      "portuguese": "Escolhe uma tarefa e começa agora.",
+      "transliteration": "EsCOLhe UMa TArefa e coMEÇA aGOra.",
+      "category": "Positive Life",
+      "generated_at": "2026-12-24T20:01:30.104506"
+    },
+    {
+      "english": "I can be patient with delays.",
+      "portuguese": "Eu posso ser paciente com atrasos.",
+      "transliteration": "Eu POSso ser paCIENte com aTRAzos.",
+      "category": "Positive Life",
+      "generated_at": "2026-12-24T20:01:30.104506"
+    },
+    {
+      "english": "Let your body relax, right now.",
+      "portuguese": "Solta o corpo, agora mesmo.",
+      "transliteration": "SOLta o CORpo, aGOra MESmo.",
+      "category": "Positive Life",
+      "generated_at": "2026-12-24T20:01:30.104506"
+    },
+    {
+      "english": "Celebrate small progress, not perfection.",
+      "portuguese": "Celebra o progresso pequeno, não a perfeição.",
+      "transliteration": "CElebra o proGRESso PEqueNo, não a perFEIção.",
+      "category": "Positive Life",
+      "generated_at": "2026-12-24T20:01:30.104506"
+    },
+    {
+      "english": "Choose one supportive thought today.",
+      "portuguese": "Escolhe um pensamento que te apoie hoje.",
+      "transliteration": "EsCOLhe um penSAmenTO que te aPOIE HOje.",
+      "category": "Positive Life",
+      "generated_at": "2026-12-24T20:01:30.104506"
+    },
+    {
+      "english": "Call someone, share the lighter moment.",
+      "portuguese": "Ligue para alguém, compartilhe um momento mais leve.",
+      "transliteration": "LIGue paRA alGUÉM, comPARTI LHE um MOmenTO mais LEve.",
+      "category": "Positive Life",
+      "generated_at": "2026-12-24T20:01:30.104506"
+    },
+    {
+      "english": "I need a good warm-up.",
+      "portuguese": "Eu preciso de um bom aquecimento.",
+      "transliteration": "Eu preciSO de um BOM aquecIMENTO.",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-24T20:01:30.104506"
+    },
+    {
+      "english": "Let me hydrate between sets.",
+      "portuguese": "Deixa eu me hidratar entre as séries.",
+      "transliteration": "DEIxa eu me hiDRAtar ENtre as SÉries.",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-24T20:01:30.104506"
+    },
+    {
+      "english": "Track your heart rate today.",
+      "portuguese": "Acompanhe sua frequência cardíaca hoje.",
+      "transliteration": "AcoMPAnhe SUa freQUEncia carDIAca HOje.",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-24T20:01:30.104506"
+    },
+    {
+      "english": "Breathing slow, shoulders relaxed.",
+      "portuguese": "Respiração lenta, ombros relaxados.",
+      "transliteration": "RespiRAção LENta, OMbros reLAXados.",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-24T20:01:30.104506"
+    },
+    {
+      "english": "I’m switching to lighter resistance.",
+      "portuguese": "Estou trocando para uma resistência mais leve.",
+      "transliteration": "EStou TROcanDO pa ra uma re SIStên cia MAIS LEve.",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-24T20:01:30.104506"
+    },
+    {
+      "english": "Today I train for endurance.",
+      "portuguese": "Hoje eu treino para a resistência.",
+      "transliteration": "HOje eu TREIno pa ra a re SIStên cia.",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-24T20:01:30.104506"
+    },
+    {
+      "english": "Finish with a five-minute cooldown.",
+      "portuguese": "Termine com um desaquecimento de cinco minutos.",
+      "transliteration": "TerMIne com um desAqueCImento de CINco MI nutos.",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-24T20:01:30.104506"
+    },
+    {
+      "english": "Can you share the latest update?",
+      "portuguese": "Pode me enviar a atualização mais recente?",
+      "transliteration": "POde me ENviar a atuALizaçao mais reCENte?",
+      "category": "Work & Office",
+      "generated_at": "2026-12-24T20:01:30.104506"
+    },
+    {
+      "english": "I have a question about the process.",
+      "portuguese": "Tenho uma dúvida sobre o processo, pode ajudar?",
+      "transliteration": "teNho uma DÚvida soBRE o PROcesso, POde ajuDAR?",
+      "category": "Work & Office",
+      "generated_at": "2026-12-24T20:01:30.104506"
+    },
+    {
+      "english": "Let’s fix this before it escalates.",
+      "portuguese": "Vamos resolver isso antes de escalar, por favor.",
+      "transliteration": "vaMOS reSOLver isTO anTES de esCAlar, por faVOR.",
+      "category": "Work & Office",
+      "generated_at": "2026-12-24T20:01:30.104506"
+    },
+    {
+      "english": "Who will review and approve this?",
+      "portuguese": "Quem vai revisar e aprovar isso?",
+      "transliteration": "QUem vai reVIzir e aPROvar isSO?",
+      "category": "Work & Office",
+      "generated_at": "2026-12-24T20:01:30.104506"
+    },
+    {
+      "english": "Could we move this to tomorrow?",
+      "portuguese": "Você pode mover isso para amanhã?",
+      "transliteration": "VOcê poDE moVER isSO paRA aMAhã?",
+      "category": "Work & Office",
+      "generated_at": "2026-12-24T20:01:30.104506"
+    },
+    {
+      "english": "I’m ready, go ahead.",
+      "portuguese": "Estou pronto, pode começar.",
+      "transliteration": "esTOU PROnto, poDE coMEçar.",
+      "category": "Work & Office",
+      "generated_at": "2026-12-24T20:01:30.104506"
+    },
+    {
+      "english": "Please confirm the action items.",
+      "portuguese": "Por favor, confirme as ações do plano, ok?",
+      "transliteration": "por faVOR, conFIRme as AÇões do plaNO, ok?",
+      "category": "Work & Office",
+      "generated_at": "2026-12-24T20:01:30.104506"
+    },
+    {
+      "english": "Do you have accessible rooms?",
+      "portuguese": "Vocês têm quartos acessíveis?",
+      "transliteration": "voh-SEZ TEM quar-tis a-SES-sí-veis?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-24T20:01:30.104506"
+    },
+    {
+      "english": "Is there an airport shuttle?",
+      "portuguese": "Há transfer do aeroporto?",
+      "transliteration": "AH trans-fer do a-air-POOR-toh?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-24T20:01:30.104506"
+    },
+    {
+      "english": "Can I book a taxi from here?",
+      "portuguese": "Posso pedir um táxi daqui?",
+      "transliteration": "pos-soh pe-DIR oon TÁK-si DA-qui?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-24T20:01:30.104506"
+    },
+    {
+      "english": "What time is check-in exactly?",
+      "portuguese": "A que horas é o check-in?",
+      "transliteration": "a que O-ras eh oh che-KEEN?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-24T20:01:30.104506"
+    },
+    {
+      "english": "Do you have parking on site?",
+      "portuguese": "Vocês têm estacionamento no local?",
+      "transliteration": "voh-SEZ TEM es-ta-see-o-na-MEN-too no LO-kal?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-24T20:01:30.104506"
+    },
+    {
+      "english": "Is there an extra cost for towels?",
+      "portuguese": "Há custo extra para toalhas?",
+      "transliteration": "AH KUS-too EKS-tra PA-ra toh-AH-lyash?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-24T20:01:30.104506"
+    },
+    {
+      "english": "Can I request allergy-friendly bedding?",
+      "portuguese": "Posso pedir roupa de cama hipoalergênica?",
+      "transliteration": "pos-soh pe-DIR ROO-pah de KA-ma hi-po-a-ler-JE-ni-ka?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-24T20:01:30.104506"
+    },
+    {
+      "english": "I think you might have a fever.",
+      "portuguese": "AchO que você pode estar com febre.",
+      "transliteration": "Acho que vo cê pode estar com FEBRE.",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-24T20:01:30.104506"
+    },
+    {
+      "english": "Can you check your breathing right now?",
+      "portuguese": "Você consegue verificar sua respiração agora?",
+      "transliteration": "Vo cê consegue verificar sua respiraÇÃO aGORA?",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-24T20:01:30.104506"
+    },
+    {
+      "english": "Are you wheezing or making whistling sounds?",
+      "portuguese": "Você está chiando, ou fazendo um assobio ao respirar?",
+      "transliteration": "Vo cê está CHIAnDO, ou fazendo um ASSoBIo ao respiRAR?",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-24T20:01:30.104506"
+    },
+    {
+      "english": "Do you have chest pressure or pain?",
+      "portuguese": "Você sente pressão ou dor no peito?",
+      "transliteration": "Vo cê sente pres SÃO ou dor no PEIto?",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-24T20:01:30.104506"
+    },
+    {
+      "english": "Do you have a known heart problem?",
+      "portuguese": "Você tem algum problema no coração?",
+      "transliteration": "Vo cê tem alGUM proBLEma no coRAção?",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-24T20:01:30.104506"
+    },
+    {
+      "english": "Is there severe back or stomach pain?",
+      "portuguese": "A dor é forte nas costas ou no abdômen?",
+      "transliteration": "A dor é FORte nas COStas ou no abDÔmen?",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-24T20:01:30.104506"
+    },
+    {
+      "english": "Are you having trouble swallowing?",
+      "portuguese": "Você está com dificuldade para engolir?",
+      "transliteration": "Vo cê está com diFICulda de para engoLIR?",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-24T20:01:30.104506"
     }
   ],
-  "last_updated": "2026-12-23T20:00:15.177490"
+  "last_updated": "2026-12-24T20:01:30.104506"
 }
