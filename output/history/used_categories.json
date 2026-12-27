@@ -1539,7 +1539,39 @@
     {
       "category": "Ordering Food & Dining",
       "date": "2026-12-26"
+    },
+    {
+      "category": "Feelings & Emotions",
+      "date": "2026-12-27"
+    },
+    {
+      "category": "Common Native Slang",
+      "date": "2026-12-27"
+    },
+    {
+      "category": "Shopping & Prices",
+      "date": "2026-12-27"
+    },
+    {
+      "category": "Family & Home",
+      "date": "2026-12-27"
+    },
+    {
+      "category": "Joy",
+      "date": "2026-12-27"
+    },
+    {
+      "category": "Kindness",
+      "date": "2026-12-27"
+    },
+    {
+      "category": "Hobbies & Free Time",
+      "date": "2026-12-27"
+    },
+    {
+      "category": "Strength",
+      "date": "2026-12-27"
     }
   ],
-  "last_updated": "2026-12-26T18:54:29.642505"
+  "last_updated": "2026-12-27T18:54:58.195473"
 }

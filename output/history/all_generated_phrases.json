@@ -35639,7 +35639,399 @@
       "transliteration": "O FRANgo é greLHAd o OU friTO?",
       "category": "Ordering Food & Dining",
       "generated_at": "2026-12-26T18:54:29.623042"
+    },
+    {
+      "english": "I feel lonely even in a crowd.",
+      "portuguese": "Sinto-me sozinho mesmo numa multidão.",
+      "transliteration": "Sinto-ME soZINHO mes-mo numa mul-ti-DÃO.",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-27T18:54:58.166709"
+    },
+    {
+      "english": "That smell brings back happy memories.",
+      "portuguese": "Aquele cheiro traz boas memórias de volta.",
+      "transliteration": "A-QUE-le cheI-ro TRAZ BO-as me-MÓ-ri-as de VOL-ta.",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-27T18:54:58.166709"
+    },
+    {
+      "english": "I’m proud of how far I came.",
+      "portuguese": "Tenho orgulho de chegar tão longe.",
+      "transliteration": "te-NHO O-rgu-lho de che-GAR TÃO lonGE.",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-27T18:54:58.166709"
+    },
+    {
+      "english": "I feel guilty for snapping earlier.",
+      "portuguese": "Sinto-me culpado por ter estourado antes.",
+      "transliteration": "SIN-to-me cul-PA-do por ter es-TU-ra-do AN-tes.",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-27T18:54:58.166709"
+    },
+    {
+      "english": "I’m hopeful, even when things stall.",
+      "portuguese": "Ainda tenho esperança, mesmo quando trava.",
+      "transliteration": "AIN-da te-NHO es-per-AN-ça, mes-mo quan-do TRA-va.",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-27T18:54:58.166709"
+    },
+    {
+      "english": "I’m getting impatient with these delays.",
+      "portuguese": "Estou ficando impaciente com esses atrasos.",
+      "transliteration": "es-TOU fi-can-do im-pa-ciEN-te com es-ses a-TRA-zos.",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-27T18:54:58.166709"
+    },
+    {
+      "english": "I feel embarrassed by my own rudeness.",
+      "portuguese": "Fico envergonhado pela minha falta de educação.",
+      "transliteration": "FI-co en-ver-go-NHA-do pe-la mi-nha fal-ta de e-du-CÁ-ção.",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-27T18:54:58.166709"
+    },
+    {
+      "english": "No way, that’s actually true",
+      "portuguese": "NÃo acredito, isso Ã© verdade mesmo",
+      "transliteration": "Nao acredito, isso e VERDADE mesmo",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-27T18:54:58.166709"
+    },
+    {
+      "english": "I’m just saying, chill out",
+      "portuguese": "SÃ³ to falando, relaxa",
+      "transliteration": "So to FALANDO, RELAXA",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-27T18:54:58.166709"
+    },
+    {
+      "english": "You’re so extra, for real",
+      "portuguese": "VocÃª Ã© muito dramÃ¡tico, sÃ©rio",
+      "transliteration": "Voce E MUITO DRAMATICO, SERIO",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-27T18:54:58.166709"
+    },
+    {
+      "english": "That caught me off guard",
+      "portuguese": "Isso me pegou de surpresa",
+      "transliteration": "Isso me PEGOU de surpresa",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-27T18:54:58.166709"
+    },
+    {
+      "english": "I’m gonna regret this later",
+      "portuguese": "Vou me arrepender depois",
+      "transliteration": "Vou me ARREPENDER DEPOIS",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-27T18:54:58.166709"
+    },
+    {
+      "english": "Hold up, wait a minute",
+      "portuguese": "Espera aÃ­, um instante",
+      "transliteration": "ESPERA ai, um INSTANTE",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-27T18:54:58.166709"
+    },
+    {
+      "english": "Let it go, don’t overthink",
+      "portuguese": "Deixa pra lÃ¡, nÃ£o pensa demais",
+      "transliteration": "DEIXA pra la, nao PENSA demais",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-27T18:54:58.166709"
+    },
+    {
+      "english": "Do you have any ongoing promotions?",
+      "portuguese": "Vocês têm alguma promoção em andamento?",
+      "transliteration": "VO-sêZ TÊM alGUMA pro-mo-ção em an-DAMEN-to?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-27T18:54:58.166709"
+    },
+    {
+      "english": "Can I check the total price?",
+      "portuguese": "Posso ver o valor total, por favor?",
+      "transliteration": "POS-so ver o VA-lor TO-tal, por fa-VOR?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-27T18:54:58.166709"
+    },
+    {
+      "english": "Are taxes included in the price?",
+      "portuguese": "O preço já inclui os impostos?",
+      "transliteration": "O PRE-ço já in-CU-i os im-POST-os?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-27T18:54:58.166709"
+    },
+    {
+      "english": "Is this price valid today?",
+      "portuguese": "Este preço vale para hoje?",
+      "transliteration": "ES-te PRE-ço va-le pa-ra HO-je?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-27T18:54:58.166709"
+    },
+    {
+      "english": "Do you price items by weight?",
+      "portuguese": "Vocês fazem preço por peso?",
+      "transliteration": "vo-SÊS fa-zem PRE-ço por PE-so?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-27T18:54:58.166709"
+    },
+    {
+      "english": "Can I get a smaller quantity?",
+      "portuguese": "Posso levar uma quantidade menor?",
+      "transliteration": "POS-so le-var uma quan-ti-DA-de me-NOR?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-27T18:54:58.166709"
+    },
+    {
+      "english": "Does it come with extras or accessories?",
+      "portuguese": "Vem com acessórios ou extras?",
+      "transliteration": "VEM com a-ces-SÓ-ri-os ou EX-tas?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-27T18:54:58.166709"
+    },
+    {
+      "english": "Pass me the baby blanket, please.",
+      "portuguese": "Pode me passar a mantinha do bebê, por favor?",
+      "transliteration": "Pode ME passar a manTINHA do BEBê, por FAvor?",
+      "category": "Family & Home",
+      "generated_at": "2026-12-27T18:54:58.166709"
+    },
+    {
+      "english": "I can smell dinner, finally!",
+      "portuguese": "Eu tô sentindo o cheiro do jantar, finalmente!",
+      "transliteration": "Eu tô senTINdo o CHEiro do JANtar, fiNALmente!",
+      "category": "Family & Home",
+      "generated_at": "2026-12-27T18:54:58.166709"
+    },
+    {
+      "english": "Can you help me set the table?",
+      "portuguese": "Você pode me ajudar a pôr a mesa?",
+      "transliteration": "VoCÊ pode ME ajuDAR a pôr a MEsa?",
+      "category": "Family & Home",
+      "generated_at": "2026-12-27T18:54:58.166709"
+    },
+    {
+      "english": "We need more hangers in the closet.",
+      "portuguese": "A gente precisa de mais cabides no armário.",
+      "transliteration": "A GENte preCIsa de MAIS caBIdes no arMÁrio.",
+      "category": "Family & Home",
+      "generated_at": "2026-12-27T18:54:58.166709"
+    },
+    {
+      "english": "Where is the spare key, exactly?",
+      "portuguese": "Onde fica a chave reserva, exatamente?",
+      "transliteration": "ONde fiCA a CHAve reSERva, eXAtaMente?",
+      "category": "Family & Home",
+      "generated_at": "2026-12-27T18:54:58.166709"
+    },
+    {
+      "english": "Please lock the front door for me.",
+      "portuguese": "Por favor, tranca a porta da frente pra mim.",
+      "transliteration": "Por faVOR, TRANca a porTA da FRENte pra mim.",
+      "category": "Family & Home",
+      "generated_at": "2026-12-27T18:54:58.166709"
+    },
+    {
+      "english": "Grandma is coming by after lunch.",
+      "portuguese": "A vovó vai passar aqui depois do almoço.",
+      "transliteration": "A voVÓ vai PASsar aQUI dePOIS do alMOço.",
+      "category": "Family & Home",
+      "generated_at": "2026-12-27T18:54:58.166709"
+    },
+    {
+      "english": "Joy finds me in ordinary things",
+      "portuguese": "A alegria me encontra nas coisas comuns",
+      "transliteration": "a a-le-gria me en-CON-tra nas COi-sas coMUNs",
+      "category": "Joy",
+      "generated_at": "2026-12-27T18:54:58.166709"
+    },
+    {
+      "english": "I’m letting my heart lighten today",
+      "portuguese": "Estou a deixar o meu coração leve hoje",
+      "transliteration": "es-TOU a deI-xar o meu co-ra-ÇAO LE-ve HO-je",
+      "category": "Joy",
+      "generated_at": "2026-12-27T18:54:58.166709"
+    },
+    {
+      "english": "One bright thought changes my whole day",
+      "portuguese": "Um pensamento brilhante muda o meu dia",
+      "transliteration": "um pen-sa-MEN-to bri-LHAN-te MU-da o meu DIA",
+      "category": "Joy",
+      "generated_at": "2026-12-27T18:54:58.166709"
+    },
+    {
+      "english": "I greet the day with a smile",
+      "portuguese": "Eu cumprimento o dia com um sorriso",
+      "transliteration": "eu cum-PREEN-to o di-a com um soRRi-so",
+      "category": "Joy",
+      "generated_at": "2026-12-27T18:54:58.166709"
+    },
+    {
+      "english": "My joy comes from simple freedom",
+      "portuguese": "A minha alegria vem de uma liberdade simples",
+      "transliteration": "a mi-nha a-le-GRIA vem de u-ma li-BER-da-de SIM-ples",
+      "category": "Joy",
+      "generated_at": "2026-12-27T18:54:58.166709"
+    },
+    {
+      "english": "I laugh, then I feel steady",
+      "portuguese": "Eu rio, e depois fico em paz",
+      "transliteration": "eu RIO, e de-POIS FI-co em PAZ",
+      "category": "Joy",
+      "generated_at": "2026-12-27T18:54:58.166709"
+    },
+    {
+      "english": "Something good is happening right now",
+      "portuguese": "Tem algo bom a acontecer agora",
+      "transliteration": "tem al-go BOM a a-con-te-CER a-GO-ra",
+      "category": "Joy",
+      "generated_at": "2026-12-27T18:54:58.166709"
+    },
+    {
+      "english": "I’m grateful you listened to me.",
+      "portuguese": "Estou grato por você ter me ouvido.",
+      "transliteration": "Estou GRATO por voCÊ ter me OUVIDO.",
+      "category": "Kindness",
+      "generated_at": "2026-12-27T18:54:58.166709"
+    },
+    {
+      "english": "You helped without expecting anything back.",
+      "portuguese": "Você ajudou sem pedir nada em troca.",
+      "transliteration": "VoCÊ ajuDOU sem peDIR NAda em TROca.",
+      "category": "Kindness",
+      "generated_at": "2026-12-27T18:54:58.166709"
+    },
+    {
+      "english": "That reassurance changed my whole day.",
+      "portuguese": "Essa tranquilidade mudou o meu dia.",
+      "transliteration": "ESSa tranQUIliDAde MUdou o MEU DIA.",
+      "category": "Kindness",
+      "generated_at": "2026-12-27T18:54:58.166709"
+    },
+    {
+      "english": "Thanks for calming the tension so fast.",
+      "portuguese": "Obrigada por acalmar a tensão tão rápido.",
+      "transliteration": "OBriGAd a por aCalMAR a TENsão TÃO RÁpiDO.",
+      "category": "Kindness",
+      "generated_at": "2026-12-27T18:54:58.166709"
+    },
+    {
+      "english": "You defended me with such care.",
+      "portuguese": "Você me defendeu com tanto cuidado.",
+      "transliteration": "VoCÊ me deFENdeu com tanTO cuiDAdo.",
+      "category": "Kindness",
+      "generated_at": "2026-12-27T18:54:58.166709"
+    },
+    {
+      "english": "Your patience makes me feel safe.",
+      "portuguese": "A sua paciência me deixa seguro.",
+      "transliteration": "A SUa paCIÊNcia me deiXA seGURO.",
+      "category": "Kindness",
+      "generated_at": "2026-12-27T18:54:58.166709"
+    },
+    {
+      "english": "You noticed what I couldn’t say.",
+      "portuguese": "Você percebeu o que eu não consegui dizer.",
+      "transliteration": "VoCÊ perCEbeu o QUE eu não conSEGUI diZER.",
+      "category": "Kindness",
+      "generated_at": "2026-12-27T18:54:58.166709"
+    },
+    {
+      "english": "I sketch landscapes while waiting for light.",
+      "portuguese": "Eu rascunho paisagens enquanto a luz melhora.",
+      "transliteration": "Eu rAScunho paisagens enQUANto a luz meLHOrra.",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-27T18:54:58.166709"
+    },
+    {
+      "english": "I practice Portuguese with a tutor weekly.",
+      "portuguese": "Eu pratico português com um tutor toda semana.",
+      "transliteration": "Eu praTiCO porTUgUês com um TUtor TODA seMAna.",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-27T18:54:58.166709"
+    },
+    {
+      "english": "I go hiking on Saturdays, no rush.",
+      "portuguese": "Eu vou para a trilha aos sábados, sem pressa.",
+      "transliteration": "Eu vou paRA a TRiha aos sábaDOS, sem PRESsa.",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-27T18:54:58.166709"
+    },
+    {
+      "english": "I try beginner pottery classes downtown.",
+      "portuguese": "Eu faço aulas de cerâmica para iniciantes no centro.",
+      "transliteration": "Eu faÇO auLAS de ceRÂmiCA paRa iniCIANtes no CENtro.",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-27T18:54:58.166709"
+    },
+    {
+      "english": "I cook dinner to a playlist I love.",
+      "portuguese": "Eu cozinho o jantar com a minha playlist favorita.",
+      "transliteration": "Eu coZinHO o JANtar com a miNha plAyiST preFeRiDA.",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-27T18:54:58.166709"
+    },
+    {
+      "english": "I play badminton after work with friends.",
+      "portuguese": "Eu jogo badmínton depois do trabalho com amigos.",
+      "transliteration": "Eu joGO badMÍnton dePOis do traBAlho com aMIGos.",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-27T18:54:58.166709"
+    },
+    {
+      "english": "I volunteer at a shelter on weekends.",
+      "portuguese": "Eu faço voluntariado num abrigo nos fins de semana.",
+      "transliteration": "Eu FAÇO volunTAriADO num aBRiGO nos FINS de seMAna.",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-27T18:54:58.166709"
+    },
+    {
+      "english": "I steady my mind, not my feelings.",
+      "portuguese": "Eu estabilizo minha mente, não meus sentimentos.",
+      "transliteration": "Eu esTIabiLIZo minha MEnte, não meus senTImentos.",
+      "category": "Strength",
+      "generated_at": "2026-12-27T18:54:58.166709"
+    },
+    {
+      "english": "I take the hard route with courage.",
+      "portuguese": "Eu sigo o caminho mais difícil com coragem.",
+      "transliteration": "Eu SIgo o caMINho mais diFÍcil com COuragem.",
+      "category": "Strength",
+      "generated_at": "2026-12-27T18:54:58.166709"
+    },
+    {
+      "english": "I protect my energy without guilt.",
+      "portuguese": "Eu protejo minha energia sem culpa.",
+      "transliteration": "Eu proTEjo minha eNERgia sem CULpa.",
+      "category": "Strength",
+      "generated_at": "2026-12-27T18:54:58.166709"
+    },
+    {
+      "english": "I say no, and it counts.",
+      "portuguese": "Eu digo não, e isso conta.",
+      "transliteration": "Eu DIgo não, e isSO conTA.",
+      "category": "Strength",
+      "generated_at": "2026-12-27T18:54:58.166709"
+    },
+    {
+      "english": "I keep my head up today.",
+      "portuguese": "Eu mantenho a cabeça erguida hoje.",
+      "transliteration": "Eu manTÉMho a caBEça ERguida HOje.",
+      "category": "Strength",
+      "generated_at": "2026-12-27T18:54:58.166709"
+    },
+    {
+      "english": "I move forward, even slowly.",
+      "portuguese": "Eu avanço, mesmo devagar.",
+      "transliteration": "Eu aVanço, MESmo deVAgar.",
+      "category": "Strength",
+      "generated_at": "2026-12-27T18:54:58.166709"
+    },
+    {
+      "english": "I let the moment pass through me.",
+      "portuguese": "Eu deixo este momento passar por mim.",
+      "transliteration": "Eu deiXO esTe MOmento pasSAR por mim.",
+      "category": "Strength",
+      "generated_at": "2026-12-27T18:54:58.166709"
     }
   ],
-  "last_updated": "2026-12-26T18:54:29.623042"
+  "last_updated": "2026-12-27T18:54:58.166709"
 }
