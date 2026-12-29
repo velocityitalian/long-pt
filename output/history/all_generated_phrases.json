@@ -36423,7 +36423,399 @@
       "transliteration": "a ES-peran-ca me lem-bra que PO-so ten-tar com o-n'es-ti-DA-de",
       "category": "Hope",
       "generated_at": "2026-12-28T23:54:04.635077"
+    },
+    {
+      "english": "Text me in Portuguese, right now.",
+      "portuguese": "Manda uma mensagem em português agora mesmo, comigo mesmo.",
+      "transliteration": "ManDA uma menSAgem em porTUGUÊS aGOra MESmo, COmigo MESmo.",
+      "category": "Motivation",
+      "generated_at": "2026-12-29T21:16:15.863627"
+    },
+    {
+      "english": "Treat errors like useful feedback.",
+      "portuguese": "Trate os erros como um feedback útil, não como fracasso.",
+      "transliteration": "TRaTE os ERros coMO um feDBAck ÚTIL, não coMO FRAcaso.",
+      "category": "Motivation",
+      "generated_at": "2026-12-29T21:16:15.863627"
+    },
+    {
+      "english": "Start with a question, not a plan.",
+      "portuguese": "Comece com uma pergunta, não com um plano perfeito.",
+      "transliteration": "COMEce com uma perGUNta, não com um PLAno perFEIto.",
+      "category": "Motivation",
+      "generated_at": "2026-12-29T21:16:15.863627"
+    },
+    {
+      "english": "You learn faster when you ask why.",
+      "portuguese": "Você aprende mais rápido quando pergunta por quê.",
+      "transliteration": "VoCÊ aPRENde mais RÁpiDO quanDO perGUNta por QUÊ.",
+      "category": "Motivation",
+      "generated_at": "2026-12-29T21:16:15.863627"
+    },
+    {
+      "english": "Say one sentence before checking anything.",
+      "portuguese": "Diga uma frase antes de checar qualquer coisa.",
+      "transliteration": "DIga uma FRAse anTES de cheCAR qualQUER COisa.",
+      "category": "Motivation",
+      "generated_at": "2026-12-29T21:16:15.863627"
+    },
+    {
+      "english": "Make it social, invite a quick chat.",
+      "portuguese": "Deixe a prática ser social, convide alguém para conversar um pouco.",
+      "transliteration": "DEixe a PRÁtiCA ser SOciAL, conVIde alGUÉm paRA conVERSAR um pouCO.",
+      "category": "Motivation",
+      "generated_at": "2026-12-29T21:16:15.863627"
+    },
+    {
+      "english": "Keep the streak, even if tiny.",
+      "portuguese": "Mantenha a sequência, mesmo que seja bem pequena.",
+      "transliteration": "manTE nha a seQUÊnCIa, mesMO que seJA bem peQUEna.",
+      "category": "Motivation",
+      "generated_at": "2026-12-29T21:16:15.863627"
+    },
+    {
+      "english": "I need a copy of my prescription",
+      "portuguese": "Preciso de uma cópia da receita, por favor.",
+      "transliteration": "Preciso de uma COPIA da RECEITA, por favor.",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-29T21:16:15.863627"
+    },
+    {
+      "english": "Can you explain side effects in plain terms?",
+      "portuguese": "Você pode me explicar os efeitos colaterais de forma simples?",
+      "transliteration": "Voce pode me expliCAR os EFEITOS COLATERAIS de FORMA SIMples?",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-29T21:16:15.863627"
+    },
+    {
+      "english": "Is it okay to take it at night?",
+      "portuguese": "Posso tomar isso à noite?",
+      "transliteration": "POSso TOmar ISso a NOITE?",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-29T21:16:15.863627"
+    },
+    {
+      "english": "What should I do if I vomit?",
+      "portuguese": "Se eu vomitar, o que devo fazer?",
+      "transliteration": "Se eu voMItar, o que deVO fazer?",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-29T21:16:15.863627"
+    },
+    {
+      "english": "I want to ask about dosage timing",
+      "portuguese": "Quero tirar uma dúvida sobre o horário da dose.",
+      "transliteration": "Quero tiRAR uma DUvida soBRE o HORARIO da DOSE.",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-29T21:16:15.863627"
+    },
+    {
+      "english": "Can a pharmacist answer medication questions?",
+      "portuguese": "Posso tirar dúvidas com o farmacêutico aqui?",
+      "transliteration": "POSso tiRAR DUvidas com o farmaCEUTico aQUI?",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-29T21:16:15.863627"
+    },
+    {
+      "english": "Do I need a consultation for this?",
+      "portuguese": "Preciso de consulta para isso?",
+      "transliteration": "Preciso de CONsulta paRA isSO?",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-29T21:16:15.863627"
+    },
+    {
+      "english": "Weather check, how’s it feeling today?",
+      "portuguese": "Bora fazer um checagem do tempo, como está aí?",
+      "transliteration": "BO-ra fa-zêr um che-CA-gem du TEM-po, KO-mo es-tá a-í?",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-29T21:16:15.863627"
+    },
+    {
+      "english": "Is the rain coming back later?",
+      "portuguese": "A chuva vai voltar mais tarde?",
+      "transliteration": "a CHU-va vai vol-TAR ma-is TAR-de?",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-29T21:16:15.863627"
+    },
+    {
+      "english": "That sky looks bright, finally.",
+      "portuguese": "O céu tá bem claro, finalmente.",
+      "transliteration": "o CÉU tá BEM CLA-ro, fi-nal-MEN-te.",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-29T21:16:15.863627"
+    },
+    {
+      "english": "Do you hear the wind outside?",
+      "portuguese": "Você está ouvindo o vento lá fora?",
+      "transliteration": "VO-cê es-TÁ ou-VIN-do o VEN-to lá FO-ra?",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-29T21:16:15.863627"
+    },
+    {
+      "english": "My hands feel cold all of a sudden.",
+      "portuguese": "Minhas mãos ficaram geladas de repente.",
+      "transliteration": "MI-nhas MÃ-os fi-ca-RAM ge-la-das de REPEN-te.",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-29T21:16:15.863627"
+    },
+    {
+      "english": "The air smells like a storm.",
+      "portuguese": "O ar tá com cheiro de tempestade.",
+      "transliteration": "o ar tá com CHEI-ro de tem-pes-TÁ-de.",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-29T21:16:15.863627"
+    },
+    {
+      "english": "Is it raining lightly right now?",
+      "portuguese": "Tá garoando agora mesmo?",
+      "transliteration": "tá ga-RO-an-do a- GO-ra MES-mo?",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-29T21:16:15.863627"
+    },
+    {
+      "english": "Hi, can I reach you briefly?",
+      "portuguese": "Oi, posso falar com você rapidinho?",
+      "transliteration": "Oi, POSSO falar com VOcê RAPIDINHO?",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-29T21:16:15.863627"
+    },
+    {
+      "english": "Sorry, I missed your call again.",
+      "portuguese": "Desculpe, eu perdi sua chamada de novo.",
+      "transliteration": "Desculpe, eu PERDI sua CHAMADA de NOvo.",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-29T21:16:15.863627"
+    },
+    {
+      "english": "I sent a photo, did you see?",
+      "portuguese": "Enviei uma foto, você viu?",
+      "transliteration": "EENVIEI uma FOTO, voCÊ VIU?",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-29T21:16:15.863627"
+    },
+    {
+      "english": "Can you call me at lunch time?",
+      "portuguese": "Você pode me ligar na hora do almoço?",
+      "transliteration": "VoCÊ pode me LIGAR na HORA do ALMOço?",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-29T21:16:15.863627"
+    },
+    {
+      "english": "I can't talk now, texting is better.",
+      "portuguese": "Não posso falar agora, mensagens são melhor.",
+      "transliteration": "Não POSSO falar AGORA, MENSAGENS são MELHOR.",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-29T21:16:15.863627"
+    },
+    {
+      "english": "Please confirm you received my text.",
+      "portuguese": "Por favor, confirme que você recebeu minha mensagem.",
+      "transliteration": "Por FAvor, conFIRme que voCÊ reCEbeu MINha MENsagem.",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-29T21:16:15.863627"
+    },
+    {
+      "english": "I'm driving, I'll call when parked.",
+      "portuguese": "Estou dirigindo, ligo quando eu estacionar.",
+      "transliteration": "EStou diriGINdo, LIgo quanDO eu esTAcionar.",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-29T21:16:15.863627"
+    },
+    {
+      "english": "Make it real, then repeat.",
+      "portuguese": "Torna real, e repete.",
+      "transliteration": "Torna REAL, e REPETE.",
+      "category": "Success",
+      "generated_at": "2026-12-29T21:16:15.863627"
+    },
+    {
+      "english": "Celebrate effort, even if it’s small.",
+      "portuguese": "Celebre o esforço, mesmo que seja pequeno.",
+      "transliteration": "CELEBRE o ESFORÇO, mesmo que SEJA PEQUENO.",
+      "category": "Success",
+      "generated_at": "2026-12-29T21:16:15.863627"
+    },
+    {
+      "english": "Train your focus like a muscle.",
+      "portuguese": "Treine seu foco como um músculo.",
+      "transliteration": "TREINE seu FOCO como um MÚSCULO.",
+      "category": "Success",
+      "generated_at": "2026-12-29T21:16:15.863627"
+    },
+    {
+      "english": "Start now, not when you feel ready.",
+      "portuguese": "Comece agora, não quando se sentir pronto.",
+      "transliteration": "ComeCE A-AGORA, não quanDO se SENtiR PRONto.",
+      "category": "Success",
+      "generated_at": "2026-12-29T21:16:15.863627"
+    },
+    {
+      "english": "Win the morning, win the day.",
+      "portuguese": "Vença a manhã, vença o dia.",
+      "transliteration": "VENça a MA-nhã, VENça o DIA.",
+      "category": "Success",
+      "generated_at": "2026-12-29T21:16:15.863627"
+    },
+    {
+      "english": "Keep your promises to yourself.",
+      "portuguese": "Cumpra suas promessas com você mesmo.",
+      "transliteration": "CUMPRA suas PROMEssas com voCÊ MESMO.",
+      "category": "Success",
+      "generated_at": "2026-12-29T21:16:15.863627"
+    },
+    {
+      "english": "Turn doubts into questions, then act.",
+      "portuguese": "Transforme dúvidas em perguntas, depois aja.",
+      "transliteration": "TRANSforME DÚvidas em PERgunTAS, dePOIS AJA.",
+      "category": "Success",
+      "generated_at": "2026-12-29T21:16:15.863627"
+    },
+    {
+      "english": "Who picked the playlist, it s perfect",
+      "portuguese": "Quem escolheu essa playlist, está perfeita",
+      "transliteration": "Quem EScoLHEU essa plaYlist, esTa perFeiTa",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-29T21:16:15.863627"
+    },
+    {
+      "english": "Can we switch to party mode",
+      "portuguese": "Podemos mudar para o modo festa",
+      "transliteration": "POde mos muDAR para o MOdo fesTA",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-29T21:16:15.863627"
+    },
+    {
+      "english": "I brought sparkling wine for tonight",
+      "portuguese": "Eu trouxe vinho espumante para hoje",
+      "transliteration": "Eu TROxe viNho esPUMan te paRA HOje",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-29T21:16:15.863627"
+    },
+    {
+      "english": "Let s do a group photo, quick",
+      "portuguese": "Vamos tirar uma foto em grupo, rápida",
+      "transliteration": "VaMOS tiRAR uMA FOto em GRUpo, RÁpi da",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-29T21:16:15.863627"
+    },
+    {
+      "english": "Where should I park, quick question",
+      "portuguese": "Onde posso estacionar, é rapidinho",
+      "transliteration": "Onde POso esTAcioNAR, é raPI di nho",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-29T21:16:15.863627"
+    },
+    {
+      "english": "Someone stole my lighter, seriously",
+      "portuguese": "Sumiu meu isqueiro, sério",
+      "transliteration": "SuMIu meu isqUEi ro, SÉri o",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-29T21:16:15.863627"
+    },
+    {
+      "english": "I m about to cut the cake",
+      "portuguese": "Estou prestes a cortar o bolo",
+      "transliteration": "EsTOU presTes a corTAR o BO lo",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-29T21:16:15.863627"
+    },
+    {
+      "english": "Take one risk, then iterate fast.",
+      "portuguese": "Tome um risco, depois itere rápido.",
+      "transliteration": "Tome um RIsco, dePOIS iTERE RÁpiDo.",
+      "category": "Creativity",
+      "generated_at": "2026-12-29T21:16:15.863627"
+    },
+    {
+      "english": "Finish the draft, worry later.",
+      "portuguese": "Termine o rascunho, preocupe-se depois.",
+      "transliteration": "TERmine o rasCU nho, preoCU pe-se dePOIS.",
+      "category": "Creativity",
+      "generated_at": "2026-12-29T21:16:15.863627"
+    },
+    {
+      "english": "Change the medium, keep the idea.",
+      "portuguese": "Mude o meio, mantenha a ideia.",
+      "transliteration": "MUde o MEIO, manTE Nha a I Eia.",
+      "category": "Creativity",
+      "generated_at": "2026-12-29T21:16:15.863627"
+    },
+    {
+      "english": "Steal a feeling, not a plot.",
+      "portuguese": "Roube a sensação, não a trama.",
+      "transliteration": "ROube a sa sENS ção, não a TRa ma.",
+      "category": "Creativity",
+      "generated_at": "2026-12-29T21:16:15.863627"
+    },
+    {
+      "english": "Describe it like a documentary.",
+      "portuguese": "Descreva como se fosse um documentário.",
+      "transliteration": "De SCre va COmo se fos se um do CU men tá RIO.",
+      "category": "Creativity",
+      "generated_at": "2026-12-29T21:16:15.863627"
+    },
+    {
+      "english": "Write a headline for your idea.",
+      "portuguese": "Crie um título para a sua ideia.",
+      "transliteration": "CRie um TÍtu lo pa ra a SUa i Eia.",
+      "category": "Creativity",
+      "generated_at": "2026-12-29T21:16:15.863627"
+    },
+    {
+      "english": "Reframe it from someone else’s shoes.",
+      "portuguese": "Reenquadre pelo olhar de outra pessoa.",
+      "transliteration": "ReenQUA dre pe lo O Lhar de OUtra PESsoa.",
+      "category": "Creativity",
+      "generated_at": "2026-12-29T21:16:15.863627"
+    },
+    {
+      "english": "Thank you for listening to me.",
+      "portuguese": "Obrigado por me ouvir.",
+      "transliteration": "Obrigado por me OUVIR.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-29T21:16:15.863627"
+    },
+    {
+      "english": "I’m grateful you helped me today.",
+      "portuguese": "Sou grato por você ter me ajudado hoje.",
+      "transliteration": "Sou GRATO por você ter me AJUDADO HOJE.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-29T21:16:15.863627"
+    },
+    {
+      "english": "Thanks for keeping things simple.",
+      "portuguese": "Obrigado por deixar tudo mais simples.",
+      "transliteration": "Obrigado por DEIXAR tu do mais SIMPLES.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-29T21:16:15.863627"
+    },
+    {
+      "english": "Thank you for your gentle tone.",
+      "portuguese": "Obrigado pelo seu tom gentil.",
+      "transliteration": "Obrigado pelo seu tom GENtil.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-29T21:16:15.863627"
+    },
+    {
+      "english": "You made my day feel lighter.",
+      "portuguese": "Você deixou meu dia mais leve.",
+      "transliteration": "VOCÊ deixou meu DIA mais LEVE.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-29T21:16:15.863627"
+    },
+    {
+      "english": "Thanks for showing up for real.",
+      "portuguese": "Obrigado por aparecer de verdade.",
+      "transliteration": "Obrigado por apaRECer de VERdade.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-29T21:16:15.863627"
+    },
+    {
+      "english": "I needed that kindness right now.",
+      "portuguese": "Eu precisava dessa gentileza agora.",
+      "transliteration": "Eu PREciSAva dessa GENtileza A_GOra.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-29T21:16:15.863627"
     }
   ],
-  "last_updated": "2026-12-28T23:54:04.635077"
+  "last_updated": "2026-12-29T21:16:15.863627"
 }
