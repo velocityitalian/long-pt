@@ -36031,7 +36031,399 @@
       "transliteration": "Eu deiXO esTe MOmento pasSAR por mim.",
       "category": "Strength",
       "generated_at": "2026-12-27T18:54:58.166709"
+    },
+    {
+      "english": "Is this bus crowded right now?",
+      "portuguese": "Este autocarro está cheio agora?",
+      "transliteration": "Este autoCARRO esta CHEIO aGORA?",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-28T23:54:04.635077"
+    },
+    {
+      "english": "What’s the fastest way to downtown?",
+      "portuguese": "Qual é o caminho mais rápido para o centro?",
+      "transliteration": "Qual e o caMINHO mais RApiDO para o CENtro?",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-28T23:54:04.635077"
+    },
+    {
+      "english": "Does this line go through the city center?",
+      "portuguese": "Esta linha passa pelo centro da cidade?",
+      "transliteration": "esTA LI nha PASsa pelo cenTRO da ciDAde?",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-28T23:54:04.635077"
+    },
+    {
+      "english": "Where do I find the schedule online?",
+      "portuguese": "Onde vejo os horários online?",
+      "transliteration": "ONde VEjo os ORarios oNLIne?",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-28T23:54:04.635077"
+    },
+    {
+      "english": "Can I use contactless on this route?",
+      "portuguese": "Posso pagar por aproximação aqui?",
+      "transliteration": "POSso paGAR por aPROxiMAção aQUI?",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-28T23:54:04.635077"
+    },
+    {
+      "english": "How often does this bus come?",
+      "portuguese": "Com que frequência passa este autocarro?",
+      "transliteration": "Com que FREQUENcia PASsa es te auTOcarro?",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-28T23:54:04.635077"
+    },
+    {
+      "english": "What’s the stop before this one?",
+      "portuguese": "Qual é a paragem anterior?",
+      "transliteration": "Qual e a paRAGem anTEriOR?",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-28T23:54:04.635077"
+    },
+    {
+      "english": "Hi, how’s your day treating you?",
+      "portuguese": "Oi, como está o seu dia por aí?",
+      "transliteration": "Oi, KOMO ESTA o SEU diA por AI",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-28T23:54:04.635077"
+    },
+    {
+      "english": "Good to see you, how’s it going?",
+      "portuguese": "Que bom te ver, como vai tudo?",
+      "transliteration": "Que BOM te VER, como VAI TU-DO",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-28T23:54:04.635077"
+    },
+    {
+      "english": "Sorry, I think we might have met.",
+      "portuguese": "Desculpa, acho que a gente já se conheceu.",
+      "transliteration": "Des-CUL-pa, A-cho que a GEN-te JA se con-HE-ceu",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-28T23:54:04.635077"
+    },
+    {
+      "english": "I’m waiting for my friend too.",
+      "portuguese": "Estou à espera do meu amigo também.",
+      "transliteration": "ES-toU a ES-pe-ra do meu a-MI-go tam-BÉM",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-28T23:54:04.635077"
+    },
+    {
+      "english": "Can I introduce myself, I’m Ana?",
+      "portuguese": "Posso me apresentar, eu sou a Ana?",
+      "transliteration": "PO-so me a-pre-SEN-tar, eu SOU a A-na",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-28T23:54:04.635077"
+    },
+    {
+      "english": "Where did you get that invitation?",
+      "portuguese": "De onde você conseguiu esse convite?",
+      "transliteration": "De ON-de vo-cê con-seGUIU e-se con-VI-te",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-28T23:54:04.635077"
+    },
+    {
+      "english": "Is this your first time at this?",
+      "portuguese": "É a sua primeira vez aqui?",
+      "transliteration": "E a su-a PRI-mei-ra VEZ A-qui",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-28T23:54:04.635077"
+    },
+    {
+      "english": "I grow by doing it scared, today.",
+      "portuguese": "Eu cresço fazendo mesmo com medo, hoje.",
+      "transliteration": "Eu CRESÇO fazendo MESMO com MEDO, HOJE.",
+      "category": "Growth",
+      "generated_at": "2026-12-28T23:54:04.635077"
+    },
+    {
+      "english": "I reflect, then I choose one change.",
+      "portuguese": "Eu reflito, e depois escolho uma mudança.",
+      "transliteration": "Eu REFLITO, e DEPOIS escolho uma MUDANÇA.",
+      "category": "Growth",
+      "generated_at": "2026-12-28T23:54:04.635077"
+    },
+    {
+      "english": "I say yes to one opportunity.",
+      "portuguese": "Eu digo sim a uma oportunidade.",
+      "transliteration": "Eu DIGO sim a uma OPORTUNIDADE.",
+      "category": "Growth",
+      "generated_at": "2026-12-28T23:54:04.635077"
+    },
+    {
+      "english": "I ask why it matters, then proceed.",
+      "portuguese": "Eu pergunto por que importa, e sigo.",
+      "transliteration": "Eu perGUNTO por QUE imPORta, e SIGO.",
+      "category": "Growth",
+      "generated_at": "2026-12-28T23:54:04.635077"
+    },
+    {
+      "english": "I learn by shipping, not perfecting.",
+      "portuguese": "Eu aprendo ao colocar no mundo, não ao aperfeiçoar.",
+      "transliteration": "Eu APRENDO ao COLOCAR no MUNDO, não ao aPERFEIÇOar.",
+      "category": "Growth",
+      "generated_at": "2026-12-28T23:54:04.635077"
+    },
+    {
+      "english": "I make progress with one difficult task.",
+      "portuguese": "Eu avanço com uma tarefa difícil.",
+      "transliteration": "Eu aVANÇO com uma TARefa DI FÍcil.",
+      "category": "Growth",
+      "generated_at": "2026-12-28T23:54:04.635077"
+    },
+    {
+      "english": "I turn doubt into questions, calmly.",
+      "portuguese": "Eu transformo a dúvida em perguntas, com calma.",
+      "transliteration": "Eu TRANSformo a DÚvida em PERGUNtas, com CALma.",
+      "category": "Growth",
+      "generated_at": "2026-12-28T23:54:04.635077"
+    },
+    {
+      "english": "Let’s choose a backup activity.",
+      "portuguese": "Vamos escolher uma atividade alternativa.",
+      "transliteration": "VA-mos es-co-LHER uMA atIV-i-da-de al-ter-NAT-i-va",
+      "category": "Making Plans",
+      "generated_at": "2026-12-28T23:54:04.635077"
+    },
+    {
+      "english": "I want a plan that flexes.",
+      "portuguese": "Eu queria um plano que seja flexível.",
+      "transliteration": "eU QUER-i-a uM PLA-no que se-ja fle-xi-VEL",
+      "category": "Making Plans",
+      "generated_at": "2026-12-28T23:54:04.635077"
+    },
+    {
+      "english": "What time do we check in?",
+      "portuguese": "Que horas a gente dá entrada?",
+      "transliteration": "que HOR-as a GEN-ti da EN-tra-da",
+      "category": "Making Plans",
+      "generated_at": "2026-12-28T23:54:04.635077"
+    },
+    {
+      "english": "Let’s compare costs before we commit.",
+      "portuguese": "Vamos comparar os custos antes de decidir.",
+      "transliteration": "VA-mos com-pa-RAR os COS-tos an-TEs de de-CI-dir",
+      "category": "Making Plans",
+      "generated_at": "2026-12-28T23:54:04.635077"
+    },
+    {
+      "english": "Do we need a reservation anywhere?",
+      "portuguese": "A gente precisa reservar em algum lugar?",
+      "transliteration": "a GEN-ti PRE-ci-sa re-ser-VAR em al-GUM lu-GAR",
+      "category": "Making Plans",
+      "generated_at": "2026-12-28T23:54:04.635077"
+    },
+    {
+      "english": "I can handle the tickets part.",
+      "portuguese": "Eu me encarrego da parte dos ingressos.",
+      "transliteration": "eU me en-caR-re-go da PAR-te dos in-GRESS-os",
+      "category": "Making Plans",
+      "generated_at": "2026-12-28T23:54:04.635077"
+    },
+    {
+      "english": "Let’s keep it simple and close.",
+      "portuguese": "Vamos manter simples e perto.",
+      "transliteration": "VA-mos maN-TER SIM-ples e PER-to",
+      "category": "Making Plans",
+      "generated_at": "2026-12-28T23:54:04.635077"
+    },
+    {
+      "english": "I trade stress for one gentle action.",
+      "portuguese": "Eu troco o estresse por uma ação gentil.",
+      "transliteration": "Iu TRoCO o esTRESSE por uMA aÇão GENtil.",
+      "category": "Inspiration",
+      "generated_at": "2026-12-28T23:54:04.635077"
+    },
+    {
+      "english": "I pick one doable step, right now.",
+      "portuguese": "Eu escolho um passo possível agora.",
+      "transliteration": "Iu esCOLHO uM PASso posSÍvel aGORA.",
+      "category": "Inspiration",
+      "generated_at": "2026-12-28T23:54:04.635077"
+    },
+    {
+      "english": "I notice what energizes me today.",
+      "portuguese": "Eu percebo o que me dá energia hoje.",
+      "transliteration": "Iu perCEbo o que me DA ENERgia HOje.",
+      "category": "Inspiration",
+      "generated_at": "2026-12-28T23:54:04.635077"
+    },
+    {
+      "english": "One honest sentence clears my head.",
+      "portuguese": "Uma frase sincera limpa minha mente.",
+      "transliteration": "U.ma FRAze sinCERA LIMpa miNHA MENte.",
+      "category": "Inspiration",
+      "generated_at": "2026-12-28T23:54:04.635077"
+    },
+    {
+      "english": "I write, then I thank myself.",
+      "portuguese": "Eu escrevo, depois eu agradeço a mim mesmo.",
+      "transliteration": "Iu EScrevo, dePOIS eu aGRAdeço a mim MESmo.",
+      "category": "Inspiration",
+      "generated_at": "2026-12-28T23:54:04.635077"
+    },
+    {
+      "english": "I borrow courage from a past win.",
+      "portuguese": "Eu empresto coragem de uma vitória passada.",
+      "transliteration": "Iu emPREsto coRAgem de uMA viTÓria pasSAda.",
+      "category": "Inspiration",
+      "generated_at": "2026-12-28T23:54:04.635077"
+    },
+    {
+      "english": "I turn silence into a fresh start.",
+      "portuguese": "Eu transformo o silêncio em um recomeço.",
+      "transliteration": "Iu transFORmo o SÊncio em uM reCOMEço.",
+      "category": "Inspiration",
+      "generated_at": "2026-12-28T23:54:04.635077"
+    },
+    {
+      "english": "I’ll breathe, then choose a reply.",
+      "portuguese": "Eu respiro, e depois escolho a resposta.",
+      "transliteration": "Eu RESpiro, e depois ESCOLho a RESposta.",
+      "category": "Patience",
+      "generated_at": "2026-12-28T23:54:04.635077"
+    },
+    {
+      "english": "I can wait without overthinking.",
+      "portuguese": "Eu consigo esperar sem me atormentar.",
+      "transliteration": "Eu CONsiGO esPERAR sem me aTORmenTAR.",
+      "category": "Patience",
+      "generated_at": "2026-12-28T23:54:04.635077"
+    },
+    {
+      "english": "I don’t answer when I’m tense.",
+      "portuguese": "Eu não respondo quando estou tenso.",
+      "transliteration": "Eu não resPONdo quanDO estou TENso.",
+      "category": "Patience",
+      "generated_at": "2026-12-28T23:54:04.635077"
+    },
+    {
+      "english": "I’ll do it at a steady pace.",
+      "portuguese": "Eu vou fazer isso num ritmo constante.",
+      "transliteration": "Eu vou FAzer isSO num RITmo CONS-tan-te.",
+      "category": "Patience",
+      "generated_at": "2026-12-28T23:54:04.635077"
+    },
+    {
+      "english": "Today, I let things take time.",
+      "portuguese": "Hoje eu deixo as coisas demorarem.",
+      "transliteration": "HOje eu deIxo as COI-sas de-moRArem.",
+      "category": "Patience",
+      "generated_at": "2026-12-28T23:54:04.635077"
+    },
+    {
+      "english": "My progress counts, even quietly.",
+      "portuguese": "Meu avanço conta, mesmo devagarzinho.",
+      "transliteration": "Meu aVANço CONta, MESmo deva-gARZINho.",
+      "category": "Patience",
+      "generated_at": "2026-12-28T23:54:04.635077"
+    },
+    {
+      "english": "I’ll wait, then act with clarity.",
+      "portuguese": "Eu espero e depois ajudo com clareza.",
+      "transliteration": "Eu esPEro e depois aJUdo com CLAR-eza.",
+      "category": "Patience",
+      "generated_at": "2026-12-28T23:54:04.635077"
+    },
+    {
+      "english": "Where is the baggage scale?",
+      "portuguese": "Onde fica a balança de bagagem?",
+      "transliteration": "Onde fica a BALanÇa de baGAGem?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-28T23:54:04.635077"
+    },
+    {
+      "english": "Can I request an aisle seat?",
+      "portuguese": "Posso pedir um lugar no corredor?",
+      "transliteration": "POSso peDIR um LUgar no corREDor?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-28T23:54:04.635077"
+    },
+    {
+      "english": "Is there a quiet room to rest?",
+      "portuguese": "Tem uma sala silenciosa para descansar?",
+      "transliteration": "TEM uma SAla siLENciosa pa ra desCANsar?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-28T23:54:04.635077"
+    },
+    {
+      "english": "Do you have a suitcase repair shop?",
+      "portuguese": "Tem alguma oficina para consertar malas?",
+      "transliteration": "Tem alGuma ofICIna pa ra conSERtar maLAS?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-28T23:54:04.635077"
+    },
+    {
+      "english": "My passport is damaged, what should I do?",
+      "portuguese": "Meu passaporte está danificado, o que faço?",
+      "transliteration": "MEU pasSAporte esTA daNIFiCAdo, o que FAço?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-28T23:54:04.635077"
+    },
+    {
+      "english": "How long is security usually?",
+      "portuguese": "Quanto tempo costuma levar a segurança?",
+      "transliteration": "QuanTO temPO cosTUma leVAR a seGuRANça?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-28T23:54:04.635077"
+    },
+    {
+      "english": "Where can I buy travel adapters?",
+      "portuguese": "Onde posso comprar adaptadores de viagem?",
+      "transliteration": "Onde POso comPRAR aDAPtaDOres de viaGEM?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-28T23:54:04.635077"
+    },
+    {
+      "english": "I breathe hope, then move forward.",
+      "portuguese": "Eu respiro esperança, e sigo em frente.",
+      "transliteration": "eu respiro ES-peran-ca, e sigo em FREN-te",
+      "category": "Hope",
+      "generated_at": "2026-12-28T23:54:04.635077"
+    },
+    {
+      "english": "Hope turns my worry into something useful.",
+      "portuguese": "A esperança transforma minha preocupação em algo útil.",
+      "transliteration": "a ES-peran-ca transFOR-ma mi-nha preo-cu-pa-ção em al-go Ú-til",
+      "category": "Hope",
+      "generated_at": "2026-12-28T23:54:04.635077"
+    },
+    {
+      "english": "I text myself encouragement, in hope.",
+      "portuguese": "Eu me mando uma mensagem de incentivo, com esperança.",
+      "transliteration": "eu me MAN-do uma men-sa-gem de in-CEN-ti-vo, com ES-peran-ca",
+      "category": "Hope",
+      "generated_at": "2026-12-28T23:54:04.635077"
+    },
+    {
+      "english": "Hope says, call that person today.",
+      "portuguese": "A esperança diz, ligue para aquela pessoa hoje.",
+      "transliteration": "a ES-peran-ca diz, liGUE pa-ra a-qu e-la pes-so-a HO-je",
+      "category": "Hope",
+      "generated_at": "2026-12-28T23:54:04.635077"
+    },
+    {
+      "english": "Hope makes room for laughter again.",
+      "portuguese": "A esperança abre espaço para rir de novo.",
+      "transliteration": "a ES-peran-ca a-BRE es-pa-ço pa-ra rir de NO-vo",
+      "category": "Hope",
+      "generated_at": "2026-12-28T23:54:04.635077"
+    },
+    {
+      "english": "I let hope soften the edge of fear.",
+      "portuguese": "Eu deixo a esperança suavizar a ponta do medo.",
+      "transliteration": "eu dei-XO a ES-peran-ca sua-vi-ZAR a pon-ta do ME-do",
+      "category": "Hope",
+      "generated_at": "2026-12-28T23:54:04.635077"
+    },
+    {
+      "english": "Hope reminds me I can try honestly.",
+      "portuguese": "A esperança me lembra que posso tentar com honestidade.",
+      "transliteration": "a ES-peran-ca me lem-bra que PO-so ten-tar com o-n'es-ti-DA-de",
+      "category": "Hope",
+      "generated_at": "2026-12-28T23:54:04.635077"
     }
   ],
-  "last_updated": "2026-12-27T18:54:58.166709"
+  "last_updated": "2026-12-28T23:54:04.635077"
 }
