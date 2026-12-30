@@ -36815,7 +36815,399 @@
       "transliteration": "Eu PREciSAva dessa GENtileza A_GOra.",
       "category": "Gratitude",
       "generated_at": "2026-12-29T21:16:15.863627"
+    },
+    {
+      "english": "I release the urge to retaliate",
+      "portuguese": "Eu solto a vontade de retaliar.",
+      "transliteration": "Eu SOLTO a VONTA de RETALIAR.",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-30T20:49:02.177862"
+    },
+    {
+      "english": "Let s breathe, then try again",
+      "portuguese": "Vamos respirar, e depois tentar de novo.",
+      "transliteration": "VaMOS RESPIrar, e dePOIS TEnTAR de NOVO.",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-30T20:49:02.177862"
+    },
+    {
+      "english": "Thanks for hearing me, I forgive",
+      "portuguese": "Obrigada por me ouvir, eu te perdoo.",
+      "transliteration": "OBRIGada por me OUvir, eu te PERdoo.",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-30T20:49:02.177862"
+    },
+    {
+      "english": "I m ready to move forward together",
+      "portuguese": "Estou pronta para seguir em frente, junto.",
+      "transliteration": "EsTOU PRONta para seGUIR em FRENTE, JUNto.",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-30T20:49:02.177862"
+    },
+    {
+      "english": "Forgiveness starts now, no excuses",
+      "portuguese": "O perdão começa agora, sem desculpas.",
+      "transliteration": "O PERdao coMEça aGORA, SEM desCULpas.",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-30T20:49:02.177862"
+    },
+    {
+      "english": "I forgive you, and I ask respect",
+      "portuguese": "Eu te perdoo, e peço respeito.",
+      "transliteration": "Eu te PERdoo, e peÇO reSPEIto.",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-30T20:49:02.177862"
+    },
+    {
+      "english": "I m choosing compassion over the fight",
+      "portuguese": "Eu escolho compaixão em vez da briga.",
+      "transliteration": "Eu esCOLho comPAIxao em VEZ da briGA.",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-30T20:49:02.177862"
+    },
+    {
+      "english": "I slow my mind, not my life.",
+      "portuguese": "Eu desacelero a mente, não a vida.",
+      "transliteration": "eu de-SACE-LO a MEN-te, não a VI-da",
+      "category": "Balance",
+      "generated_at": "2026-12-30T20:49:02.177862"
+    },
+    {
+      "english": "I choose steadiness over speed today.",
+      "portuguese": "Eu escolho constância em vez de pressa hoje.",
+      "transliteration": "eu e-SCO-LHO cons-TÂN-cia em VEZ de PRES-sa HO-je",
+      "category": "Balance",
+      "generated_at": "2026-12-30T20:49:02.177862"
+    },
+    {
+      "english": "My yes is calm, my no is kind.",
+      "portuguese": "Meu sim é calmo, meu não é gentil.",
+      "transliteration": "meu SIM é CAL-mo, meu NÃO é GEN-til",
+      "category": "Balance",
+      "generated_at": "2026-12-30T20:49:02.177862"
+    },
+    {
+      "english": "I soften the urge to multitask.",
+      "portuguese": "Eu suavizo a vontade de multitarefa.",
+      "transliteration": "eu SUA-vi-zo a von-ta-de de mul-ti-TAR-fa",
+      "category": "Balance",
+      "generated_at": "2026-12-30T20:49:02.177862"
+    },
+    {
+      "english": "One task at a time, always.",
+      "portuguese": "Uma tarefa de cada vez, sempre.",
+      "transliteration": "U-ma TA-re-fa de ca-da VEZ, SEM-pre",
+      "category": "Balance",
+      "generated_at": "2026-12-30T20:49:02.177862"
+    },
+    {
+      "english": "I notice imbalance, then adjust gently.",
+      "portuguese": "Eu percebo o desequilíbrio, e ajusto com leveza.",
+      "transliteration": "eu per-CĘ-bo o de-se-QUI-lí-brio, e a-JUS-to com le-VE-za",
+      "category": "Balance",
+      "generated_at": "2026-12-30T20:49:02.177862"
+    },
+    {
+      "english": "I drink water, then return to focus.",
+      "portuguese": "Eu bebo água, e volto ao foco.",
+      "transliteration": "eu BE-bo Á-gua, e VOL-to ao FO-co",
+      "category": "Balance",
+      "generated_at": "2026-12-30T20:49:02.177862"
+    },
+    {
+      "english": "Apply pressure with a clean cloth.",
+      "portuguese": "Aplique pressão com um pano limpo, por favor.",
+      "transliteration": "APLIQUE presSao com um PANO limpo, por favor.",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-30T20:49:02.177862"
+    },
+    {
+      "english": "Is the bleeding from a cut?",
+      "portuguese": "O sangramento é de um corte?",
+      "transliteration": "O sangraMENTO e de um CORTE?",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-30T20:49:02.177862"
+    },
+    {
+      "english": "Do you have a severe allergic reaction?",
+      "portuguese": "Você teve uma reação alérgica grave?",
+      "transliteration": "Voce TEVE uma reacao alERJica GRAve?",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-30T20:49:02.177862"
+    },
+    {
+      "english": "Do you have hives all over?",
+      "portuguese": "Você está com urticária pelo corpo todo?",
+      "transliteration": "Voce esta com urtiCARIA pelo CORPO TOdo?",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-30T20:49:02.177862"
+    },
+    {
+      "english": "Do you feel dizzy or about to pass out?",
+      "portuguese": "Você está tonto, ou vai desmaiar?",
+      "transliteration": "Voce esta TONto, ou vai DESmaiar?",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-30T20:49:02.177862"
+    },
+    {
+      "english": "Are you vomiting, especially blood?",
+      "portuguese": "Você está vomitando, ou tem sangue no vômito?",
+      "transliteration": "Voce esta voMINdanDo, ou tem SANgue no vomiTO?",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-30T20:49:02.177862"
+    },
+    {
+      "english": "Has this happened after a fall?",
+      "portuguese": "Isso aconteceu depois de uma queda?",
+      "transliteration": "ISso aconTEceu dePOIS de uma QUEda?",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-30T20:49:02.177862"
+    },
+    {
+      "english": "Notice three good things today.",
+      "portuguese": "Perceba três coisas boas hoje.",
+      "transliteration": "Per SE ba TRÊS coi sas BOAS HO je",
+      "category": "Positive Life",
+      "generated_at": "2026-12-30T20:49:02.177862"
+    },
+    {
+      "english": "Breathe in, loosen your shoulders.",
+      "portuguese": "Puxe o ar, solte os ombros.",
+      "transliteration": "PU xe o AR, SOL te os Ôm bros",
+      "category": "Positive Life",
+      "generated_at": "2026-12-30T20:49:02.177862"
+    },
+    {
+      "english": "Choose curiosity over judgment.",
+      "portuguese": "Escolha a curiosidade em vez do julgamento.",
+      "transliteration": "Es co lha a cu ri o si DA de EM vez do jul ga MEN to",
+      "category": "Positive Life",
+      "generated_at": "2026-12-30T20:49:02.177862"
+    },
+    {
+      "english": "I deserve gentle, steady support.",
+      "portuguese": "Eu mereço um apoio gentil e constante.",
+      "transliteration": "Eu me RE ço um a POI o GEN til e cons TAN te",
+      "category": "Positive Life",
+      "generated_at": "2026-12-30T20:49:02.177862"
+    },
+    {
+      "english": "Say yes to one small joy.",
+      "portuguese": "Diga sim a uma pequena alegria.",
+      "transliteration": "Di ga sim a u MA pe que na a LE gri a",
+      "category": "Positive Life",
+      "generated_at": "2026-12-30T20:49:02.177862"
+    },
+    {
+      "english": "Keep going, even imperfectly.",
+      "portuguese": "Continue, mesmo com imperfeições.",
+      "transliteration": "con ti NUE, mes mo com i im per FE i çõ es",
+      "category": "Positive Life",
+      "generated_at": "2026-12-30T20:49:02.177862"
+    },
+    {
+      "english": "Let your body lead today.",
+      "portuguese": "Deixe o corpo te guiar hoje.",
+      "transliteration": "De i xe o COR po te gui ar HO je",
+      "category": "Positive Life",
+      "generated_at": "2026-12-30T20:49:02.177862"
+    },
+    {
+      "english": "Can I have a wake-up call?",
+      "portuguese": "Pode acordar-me com chamada, por favor?",
+      "transliteration": "POME acordar-me com CHAMada, por favor?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-30T20:49:02.177862"
+    },
+    {
+      "english": "Is there a safe in the room?",
+      "portuguese": "Existe cofre no quarto?",
+      "transliteration": "eXISte COFRE no QUARTO?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-30T20:49:02.177862"
+    },
+    {
+      "english": "Is there hot water anytime?",
+      "portuguese": "A água quente funciona a qualquer hora?",
+      "transliteration": "A AGUA QUENTE funciona a QUALquer hora?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-30T20:49:02.177862"
+    },
+    {
+      "english": "What’s the best way to reach downtown?",
+      "portuguese": "Qual é a melhor forma de chegar ao centro?",
+      "transliteration": "Qual e a melhor FORma de chegar ao CENtro?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-30T20:49:02.177862"
+    },
+    {
+      "english": "Do you offer breakfast for early guests?",
+      "portuguese": "Vocês fazem pequeno-almoço para hóspedes que saem cedo?",
+      "transliteration": "VoceS fazem pequeno-ALMOco para HOSPes que saem CEDO?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-30T20:49:02.177862"
+    },
+    {
+      "english": "Can I borrow an adapter for my phone?",
+      "portuguese": "Posso pedir um adaptador para o meu telemóvel?",
+      "transliteration": "POSS o PEDIR um aDAPtador para o meu teLEMovel?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-30T20:49:02.177862"
+    },
+    {
+      "english": "Is there a gym or fitness room?",
+      "portuguese": "Há ginásio ou sala de fitness?",
+      "transliteration": "ha GI-nasio ou SAla de FITness?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-30T20:49:02.177862"
+    },
+    {
+      "english": "I choose discipline over mood today",
+      "portuguese": "Eu escolho disciplina em vez do humor.",
+      "transliteration": "Eu escoLHO DISciPLina EM vez do HUmor.",
+      "category": "Perseverance",
+      "generated_at": "2026-12-30T20:49:02.177862"
+    },
+    {
+      "english": "I pause, then start again calmly",
+      "portuguese": "Eu paro um minuto, e começo de novo com calma.",
+      "transliteration": "Eu paRO um MIno, e coMEço de NOvo com CALma.",
+      "category": "Perseverance",
+      "generated_at": "2026-12-30T20:49:02.177862"
+    },
+    {
+      "english": "I don’t quit on the boring days",
+      "portuguese": "Eu não desisto nos dias aborrecidos.",
+      "transliteration": "Eu NÃO deSIsto nos DIas aBORrecidos.",
+      "category": "Perseverance",
+      "generated_at": "2026-12-30T20:49:02.177862"
+    },
+    {
+      "english": "I show up, even under pressure",
+      "portuguese": "Eu apareço mesmo sob pressão.",
+      "transliteration": "Eu aPAreço mes-mo SOB PRESsão.",
+      "category": "Perseverance",
+      "generated_at": "2026-12-30T20:49:02.177862"
+    },
+    {
+      "english": "Hard feedback, I still keep moving",
+      "portuguese": "Recebi críticas, e mesmo assim continuo.",
+      "transliteration": "ReceBI CRÍticas, e mes-mo asSIM conTInuo.",
+      "category": "Perseverance",
+      "generated_at": "2026-12-30T20:49:02.177862"
+    },
+    {
+      "english": "I work before I feel ready",
+      "portuguese": "Eu trabalho antes de me sentir pronto.",
+      "transliteration": "Eu TRAba-lho anTES de me senTIR PRONto.",
+      "category": "Perseverance",
+      "generated_at": "2026-12-30T20:49:02.177862"
+    },
+    {
+      "english": "I stay gentle, but I persist",
+      "portuguese": "Eu sou gentil comigo, mas eu persisto.",
+      "transliteration": "Eu sou GENtil COmigo, mas eu PERsisto.",
+      "category": "Perseverance",
+      "generated_at": "2026-12-30T20:49:02.177862"
+    },
+    {
+      "english": "Absolutely, I’m on board with this",
+      "portuguese": "Claro, estou de acordo com isso",
+      "transliteration": "Klaro, estou de A-Kor-do com IS-so",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-30T20:49:02.177862"
+    },
+    {
+      "english": "I’m with you on the big idea",
+      "portuguese": "Estou contigo na ideia principal",
+      "transliteration": "es-TOU con-ti-go na i-E-i-a prin-si-pal",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-30T20:49:02.177862"
+    },
+    {
+      "english": "That sounds right to me, actually",
+      "portuguese": "Na verdade, isso parece certo para mim",
+      "transliteration": "na VEr-da-de, IS-so pa-re-ce CER-to pa-ra mim",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-30T20:49:02.177862"
+    },
+    {
+      "english": "Not really, I can’t support that",
+      "portuguese": "Na verdade, não posso apoiar isso",
+      "transliteration": "na ver-DA-de, nao pos-so a-poi-ar IS-so",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-30T20:49:02.177862"
+    },
+    {
+      "english": "I disagree, but I respect your view",
+      "portuguese": "Discordo, mas respeito a sua opinião",
+      "transliteration": "dis-KOR-do, mas res-pei-to a su-a opi-NI-a-o",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-30T20:49:02.177862"
+    },
+    {
+      "english": "I see your point, still not convinced",
+      "portuguese": "Entendo seu ponto, mas ainda não convence",
+      "transliteration": "en-TEN-do seu PON-to, mas ain-da nao kon-VEN-se",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-30T20:49:02.177862"
+    },
+    {
+      "english": "I’d rather not do it that way",
+      "portuguese": "Eu prefiro não fazer isso desse jeito",
+      "transliteration": "eu pre-FI-ro nao FA-zer IS-so des-se JE-i-to",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-30T20:49:02.177862"
+    },
+    {
+      "english": "I m focusing on perfect breathing",
+      "portuguese": "Estou me focando na respiração perfeita.",
+      "transliteration": "EStou me FOCando na respiRAcao PERfeita.",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-30T20:49:02.177862"
+    },
+    {
+      "english": "Can we do a quick mobility",
+      "portuguese": "Vamos fazer uma mobilidade rápida?",
+      "transliteration": "VAmos faZER uma mobiLI DA de RApi da?",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-30T20:49:02.177862"
+    },
+    {
+      "english": "I m listening to my body today",
+      "portuguese": "Hoje estou ouvindo meu corpo.",
+      "transliteration": "HOje EStou Ouin do meu CORpo.",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-30T20:49:02.177862"
+    },
+    {
+      "english": "That burn is my cue to slow",
+      "portuguese": "Essa queima é o sinal para desacelerar.",
+      "transliteration": "ESsa QUEi ma e o SI nal pa ra de sae ceLARar.",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-30T20:49:02.177862"
+    },
+    {
+      "english": "I m switching to safer form drills",
+      "portuguese": "Estou trocando por exercícios de forma mais segura.",
+      "transliteration": "EStou TROcan do por e xerCIcios de FORma mais seGUra.",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-30T20:49:02.177862"
+    },
+    {
+      "english": "After sprints, I walk to recover",
+      "portuguese": "Depois dos sprints, eu caminho para recuperar.",
+      "transliteration": "DePOIS dos SPri nts, eu caMINho pa ra re cuPErar.",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-30T20:49:02.177862"
+    },
+    {
+      "english": "I keep my elbows in, always",
+      "portuguese": "Mantenho os cotovelos para dentro, sempre.",
+      "transliteration": "manTENho os co to VE los pa ra DENtro SEMpre.",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-30T20:49:02.177862"
     }
   ],
-  "last_updated": "2026-12-29T21:16:15.863627"
+  "last_updated": "2026-12-30T20:49:02.177862"
 }
