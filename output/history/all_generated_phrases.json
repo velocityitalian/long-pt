@@ -37991,7 +37991,399 @@
       "transliteration": "Eu GO-sto da sua gen-til-E-za, de ver-DA-de.",
       "category": "Dating & Romance",
       "generated_at": "2027-01-01T21:22:49.893737"
+    },
+    {
+      "english": "Is there a pharmacy around here?",
+      "portuguese": "Tem alguma farmácia por aqui?",
+      "transliteration": "TEM al-gU-ma far-MÁ-cia por AH-qui?",
+      "category": "Asking for Directions",
+      "generated_at": "2027-01-02T19:30:04.374819"
+    },
+    {
+      "english": "Where can I buy tickets nearby?",
+      "portuguese": "Onde posso comprar bilhetes aqui perto?",
+      "transliteration": "ON-de PO-soh kom-PRAHR bi-LYEH-tis a-qui PER-to?",
+      "category": "Asking for Directions",
+      "generated_at": "2027-01-02T19:30:04.374819"
+    },
+    {
+      "english": "Can you tell me the closest supermarket?",
+      "portuguese": "Qual é o supermercado mais perto?",
+      "transliteration": "KWAL EH o su-per-MEHR-ka-do mais PER-to?",
+      "category": "Asking for Directions",
+      "generated_at": "2027-01-02T19:30:04.374819"
+    },
+    {
+      "english": "How far is the university from here?",
+      "portuguese": "A que distância fica a universidade?",
+      "transliteration": "ah keh DISTHAN-sia FI-ka a u-ni-ver-SI-dah-de?",
+      "category": "Asking for Directions",
+      "generated_at": "2027-01-02T19:30:04.374819"
+    },
+    {
+      "english": "Do I need to transfer to go there?",
+      "portuguese": "Preciso trocar de linha para chegar lá?",
+      "transliteration": "pre-SEE-soh TRO-kar je LIN-ya pa-ra CHEH-gar lah?",
+      "category": "Asking for Directions",
+      "generated_at": "2027-01-02T19:30:04.374819"
+    },
+    {
+      "english": "Is this stop near the main square?",
+      "portuguese": "Esta paragem fica perto da praça principal?",
+      "transliteration": "ES-tah pah-RA-gem FI-ka per-to da PRÁ-sa prin-SI-pal?",
+      "category": "Asking for Directions",
+      "generated_at": "2027-01-02T19:30:04.374819"
+    },
+    {
+      "english": "Where is the nearest taxi stand?",
+      "portuguese": "Onde fica a fila de táxis mais próxima?",
+      "transliteration": "ON-de FI-ka a FI-lah je TÁK-siys mais PROK-si-ma?",
+      "category": "Asking for Directions",
+      "generated_at": "2027-01-02T19:30:04.374819"
+    },
+    {
+      "english": "You always listen, no judgment.",
+      "portuguese": "Você sempre escuta, sem julgamento.",
+      "transliteration": "Voce SEMPRE esCUta, sem julGAmento.",
+      "category": "Friendship",
+      "generated_at": "2027-01-02T19:30:04.374819"
+    },
+    {
+      "english": "When I slip, you steady me.",
+      "portuguese": "Quando eu escorrego, você me põe de pé.",
+      "transliteration": "QuanDO eu esCORreG0, voCÊ me PÕE de pé.",
+      "category": "Friendship",
+      "generated_at": "2027-01-02T19:30:04.374819"
+    },
+    {
+      "english": "You make space for my feelings.",
+      "portuguese": "Você dá espaço para eu sentir.",
+      "transliteration": "Voce DA esPAco para eu senTIR.",
+      "category": "Friendship",
+      "generated_at": "2027-01-02T19:30:04.374819"
+    },
+    {
+      "english": "We laugh, and it resets me.",
+      "portuguese": "A gente ri, e tudo recomeça.",
+      "transliteration": "A genTE ri, e TUdo reCOmeça.",
+      "category": "Friendship",
+      "generated_at": "2027-01-02T19:30:04.374819"
+    },
+    {
+      "english": "You celebrate me, not just my wins.",
+      "portuguese": "Você comemora quem eu sou, também.",
+      "transliteration": "Voce comemoRA quem eu SOu, tamBÉM.",
+      "category": "Friendship",
+      "generated_at": "2027-01-02T19:30:04.374819"
+    },
+    {
+      "english": "You check on me without asking twice.",
+      "portuguese": "Você me procura sem precisar pedir.",
+      "transliteration": "Voce me PROcuRA sem preCIsar peDIR.",
+      "category": "Friendship",
+      "generated_at": "2027-01-02T19:30:04.374819"
+    },
+    {
+      "english": "Your friendship feels honest and warm.",
+      "portuguese": "A sua amizade é sincera e acolhedora.",
+      "transliteration": "A suA aMIzade é sinCÉra e acoLHEdoRA.",
+      "category": "Friendship",
+      "generated_at": "2027-01-02T19:30:04.374819"
+    },
+    {
+      "english": "I stop rushing, I start steady.",
+      "portuguese": "Eu paro de correr, começo firme.",
+      "transliteration": "Eu paro de CORrer, coMEco FIRme.",
+      "category": "Strength",
+      "generated_at": "2027-01-02T19:30:04.374819"
+    },
+    {
+      "english": "I make space, and I keep going.",
+      "portuguese": "Eu abro espaço, e sigo em frente.",
+      "transliteration": "Eu aBRO esPAco, e SIgo em FRENte.",
+      "category": "Strength",
+      "generated_at": "2027-01-02T19:30:04.374819"
+    },
+    {
+      "english": "My shoulders drop, my focus stays.",
+      "portuguese": "Meus ombros relaxam, minha atenção fica.",
+      "transliteration": "MEus OMbros reLAxam, miNHA aTENcão FICA.",
+      "category": "Strength",
+      "generated_at": "2027-01-02T19:30:04.374819"
+    },
+    {
+      "english": "I choose the next right action.",
+      "portuguese": "Eu escolho a próxima atitude certa.",
+      "transliteration": "Eu esCOlho a PROxIma aTItuDE cerTA.",
+      "category": "Strength",
+      "generated_at": "2027-01-02T19:30:04.374819"
+    },
+    {
+      "english": "I can be scared and still move.",
+      "portuguese": "Eu posso estar com medo e agir.",
+      "transliteration": "Eu POSso esTAR com meDO e aGIR.",
+      "category": "Strength",
+      "generated_at": "2027-01-02T19:30:04.374819"
+    },
+    {
+      "english": "I honor my limits, then plan.",
+      "portuguese": "Eu respeito meus limites, e planejo.",
+      "transliteration": "Eu resPEIto meus LImiTes, e plaNEJo.",
+      "category": "Strength",
+      "generated_at": "2027-01-02T19:30:04.374819"
+    },
+    {
+      "english": "I do it afraid, not after.",
+      "portuguese": "Eu faço com medo, não depois.",
+      "transliteration": "Eu faCO com MEdo, nao DEpois.",
+      "category": "Strength",
+      "generated_at": "2027-01-02T19:30:04.374819"
+    },
+    {
+      "english": "Your kindness makes me soften.",
+      "portuguese": "A tua bondade me faz amolecer.",
+      "transliteration": "a TUA bon-Da-de me faz a-mo-LE-ser",
+      "category": "Feelings & Emotions",
+      "generated_at": "2027-01-02T19:30:04.374819"
+    },
+    {
+      "english": "I can't stop worrying tonight.",
+      "portuguese": "Não consigo parar de me preocupar esta noite.",
+      "transliteration": "não kon-SI-go pa-RA R de me pre-o-ku-PAR es-ta NOi-te",
+      "category": "Feelings & Emotions",
+      "generated_at": "2027-01-02T19:30:04.374819"
+    },
+    {
+      "english": "I'm still angry about yesterday.",
+      "portuguese": "Ainda estou com raiva do que aconteceu ontem.",
+      "transliteration": "ain-da ES-tou com RAi-va do que a-kon-TE-ceu ON-tem",
+      "category": "Feelings & Emotions",
+      "generated_at": "2027-01-02T19:30:04.374819"
+    },
+    {
+      "english": "I feel brave, even with doubt.",
+      "portuguese": "Sinto-me corajoso, mesmo com dúvidas.",
+      "transliteration": "sin-to-me ko-ra-jo-ZO, mes-mo com DU-vi-das",
+      "category": "Feelings & Emotions",
+      "generated_at": "2027-01-02T19:30:04.374819"
+    },
+    {
+      "english": "This song lifts my mood.",
+      "portuguese": "Esta música melhora o meu humor.",
+      "transliteration": "es-ta MÚ-si-ka me-LHO-ra o MEU HU-mor",
+      "category": "Feelings & Emotions",
+      "generated_at": "2027-01-02T19:30:04.374819"
+    },
+    {
+      "english": "I feel embarrassed by that mistake.",
+      "portuguese": "Fico envergonhado por causa desse erro.",
+      "transliteration": "FIO en-ver-go-NHA-do por CAU-sa des-se E-ro",
+      "category": "Feelings & Emotions",
+      "generated_at": "2027-01-02T19:30:04.374819"
+    },
+    {
+      "english": "My chest feels heavy right now.",
+      "portuguese": "Sinto o peito pesado agora.",
+      "transliteration": "sin-to o PEI-to pe-SA-do A-go-ra",
+      "category": "Feelings & Emotions",
+      "generated_at": "2027-01-02T19:30:04.374819"
+    },
+    {
+      "english": "i paint watercolors on Sunday mornings",
+      "portuguese": "eu pinto aquarelas nos domingos de manhã",
+      "transliteration": "eu PINto aKUA-re-las nos DO-min-gos de ma-NÃ",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2027-01-02T19:30:04.374819"
+    },
+    {
+      "english": "i learn songs by ear",
+      "portuguese": "eu aprendo músicas de ouvido, devagar",
+      "transliteration": "eu aPREN-do MU-si-cas de OU-vi-do, de-va-GAR",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2027-01-02T19:30:04.374819"
+    },
+    {
+      "english": "i try a new walking route",
+      "portuguese": "eu experimento um caminho novo a pé",
+      "transliteration": "eu ex-PE-ri-men-to um ca-MIN-ho NO-vo a pe",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2027-01-02T19:30:04.374819"
+    },
+    {
+      "english": "i read mysteries with tea nearby",
+      "portuguese": "eu leio romances policiais com chá por perto",
+      "transliteration": "eu LE-io RO-man-ces po-LI-ci-ais com CHÁ por PER-to",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2027-01-02T19:30:04.374819"
+    },
+    {
+      "english": "i practice breathing during breaks",
+      "portuguese": "eu faço respiração consciente durante as pausas",
+      "transliteration": "eu FA-ço res-pi-ra-ção con-SCI-en-te DU-ran-te as PAU-sas",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2027-01-02T19:30:04.374819"
+    },
+    {
+      "english": "i organize weekend errands by vibe",
+      "portuguese": "eu separo as tarefas do fim de semana por energia",
+      "transliteration": "eu se-pa-ro as TA-re-fas do FIM de se-MA-na por eR-GIA",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2027-01-02T19:30:04.374819"
+    },
+    {
+      "english": "i try origami for small wins",
+      "portuguese": "eu faço origami, pequenas vitórias",
+      "transliteration": "eu FA-ço o-ri-GA-mi, pe-QUE-nas vi-TÓ-ri-as",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2027-01-02T19:30:04.374819"
+    },
+    {
+      "english": "No cap, that was amazing",
+      "portuguese": "Sem mentira, isso foi muito bom",
+      "transliteration": "Sem MENTIRA, isso foi MUITO bom",
+      "category": "Common Native Slang",
+      "generated_at": "2027-01-02T19:30:04.374819"
+    },
+    {
+      "english": "For sure, I’ll be there",
+      "portuguese": "Com certeza, eu chego lá",
+      "transliteration": "Com CERteza, eu CHEgo lá",
+      "category": "Common Native Slang",
+      "generated_at": "2027-01-02T19:30:04.374819"
+    },
+    {
+      "english": "That’s facts, I agree 100%",
+      "portuguese": "Isso é verdade, eu concordo",
+      "transliteration": "ISso é VERdade, eu conCORdo",
+      "category": "Common Native Slang",
+      "generated_at": "2027-01-02T19:30:04.374819"
+    },
+    {
+      "english": "I’m done, I can’t deal",
+      "portuguese": "Tô fora, não aguento mais",
+      "transliteration": "Tô FORA, não aGENto mais",
+      "category": "Common Native Slang",
+      "generated_at": "2027-01-02T19:30:04.374819"
+    },
+    {
+      "english": "You’re trolling me, right?",
+      "portuguese": "Você tá me zuando, é?",
+      "transliteration": "VoCÊ tá me ZUANdo, é",
+      "category": "Common Native Slang",
+      "generated_at": "2027-01-02T19:30:04.374819"
+    },
+    {
+      "english": "Relax, it’s not that deep",
+      "portuguese": "Relaxa, não é tão sério",
+      "transliteration": "reLAXA, não é TÃO séRIO",
+      "category": "Common Native Slang",
+      "generated_at": "2027-01-02T19:30:04.374819"
+    },
+    {
+      "english": "Say less, I got it",
+      "portuguese": "Blz, entendi",
+      "transliteration": "BLZ, enTENdi",
+      "category": "Common Native Slang",
+      "generated_at": "2027-01-02T19:30:04.374819"
+    },
+    {
+      "english": "You showed up for me today",
+      "portuguese": "Você apareceu por mim hoje, de verdade.",
+      "transliteration": "Voce APARECEU por mim HOJE, de verDADE.",
+      "category": "Kindness",
+      "generated_at": "2027-01-02T19:30:04.374819"
+    },
+    {
+      "english": "I felt supported, not pressured",
+      "portuguese": "Eu me senti apoiado, sem pressão.",
+      "transliteration": "Eu me SENti aPOIAdo, sem PRESsao.",
+      "category": "Kindness",
+      "generated_at": "2027-01-02T19:30:04.374819"
+    },
+    {
+      "english": "You listened like it mattered",
+      "portuguese": "Você ouviu de um jeito que fazia diferença.",
+      "transliteration": "Voce OUviu de um JEITO que FAziA DIFeRenCA.",
+      "category": "Kindness",
+      "generated_at": "2027-01-02T19:30:04.374819"
+    },
+    {
+      "english": "Your kindness noticed the little things",
+      "portuguese": "A sua bondade percebeu os detalhes pequenos.",
+      "transliteration": "A suA BONdade perCEbeu os deTAiLhes peQUENos.",
+      "category": "Kindness",
+      "generated_at": "2027-01-02T19:30:04.374819"
+    },
+    {
+      "english": "You defended my boundaries kindly",
+      "portuguese": "Você defendeu meus limites com carinho.",
+      "transliteration": "Voce deFENdeu meus LIMites com caRInho.",
+      "category": "Kindness",
+      "generated_at": "2027-01-02T19:30:04.374819"
+    },
+    {
+      "english": "You checked in, no judgment",
+      "portuguese": "Você perguntou como eu estava, sem julgar.",
+      "transliteration": "Voce perGUNtou coMO eu esTOva, sem JUlgar.",
+      "category": "Kindness",
+      "generated_at": "2027-01-02T19:30:04.374819"
+    },
+    {
+      "english": "Your help was steady and real",
+      "portuguese": "O seu apoio foi constante e verdadeiro.",
+      "transliteration": "O seu aPOIO foi consTANte e verDAdeiRO.",
+      "category": "Kindness",
+      "generated_at": "2027-01-02T19:30:04.374819"
+    },
+    {
+      "english": "Can we call Dad right now?",
+      "portuguese": "Podemos ligar para o papai agora, por favor?",
+      "transliteration": "Podemos LIGAR para o papai AGORA, por favor?",
+      "category": "Family & Home",
+      "generated_at": "2027-01-02T19:30:04.374819"
+    },
+    {
+      "english": "I’ll text my mom the plan.",
+      "portuguese": "Vou mandar uma mensagem para a mamãe com o plano.",
+      "transliteration": "Vou mandar uma MENSAGEM para a mamãe com o PLANO.",
+      "category": "Family & Home",
+      "generated_at": "2027-01-02T19:30:04.374819"
+    },
+    {
+      "english": "Who’s cooking tonight, Mom?",
+      "portuguese": "Quem vai cozinhar hoje à noite, mamãe?",
+      "transliteration": "Quem vai COZINHAR hoje à NOITE, mamãe?",
+      "category": "Family & Home",
+      "generated_at": "2027-01-02T19:30:04.374819"
+    },
+    {
+      "english": "Let’s make room for everyone.",
+      "portuguese": "Vamos abrir espaço na sala para todo mundo.",
+      "transliteration": "Vamos ABRIR espaÇo na sala para todo MUNDO.",
+      "category": "Family & Home",
+      "generated_at": "2027-01-02T19:30:04.374819"
+    },
+    {
+      "english": "Can you pick up bread on the way?",
+      "portuguese": "Você pode pegar pão no caminho, por favor?",
+      "transliteration": "Você pode PEgar PÃO no CAMinho, por favor?",
+      "category": "Family & Home",
+      "generated_at": "2027-01-02T19:30:04.374819"
+    },
+    {
+      "english": "The house is too quiet, let’s clean.",
+      "portuguese": "A casa está muito quieta, vamos arrumar juntos.",
+      "transliteration": "A casa está MUITO QUIETA, vamos ARRUMAR JUNTOS.",
+      "category": "Family & Home",
+      "generated_at": "2027-01-02T19:30:04.374819"
+    },
+    {
+      "english": "I’m bringing groceries inside, careful!",
+      "portuguese": "Vou trazer as compras para dentro, cuidado!",
+      "transliteration": "Vou TRARer as COMpras para denTRO, CUIDADO!",
+      "category": "Family & Home",
+      "generated_at": "2027-01-02T19:30:04.374819"
     }
   ],
-  "last_updated": "2027-01-01T21:22:49.893737"
+  "last_updated": "2027-01-02T19:30:04.374819"
 }

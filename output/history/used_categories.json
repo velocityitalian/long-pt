@@ -1731,7 +1731,39 @@
     {
       "category": "Dating & Romance",
       "date": "2027-01-01"
+    },
+    {
+      "category": "Asking for Directions",
+      "date": "2027-01-02"
+    },
+    {
+      "category": "Friendship",
+      "date": "2027-01-02"
+    },
+    {
+      "category": "Strength",
+      "date": "2027-01-02"
+    },
+    {
+      "category": "Feelings & Emotions",
+      "date": "2027-01-02"
+    },
+    {
+      "category": "Hobbies & Free Time",
+      "date": "2027-01-02"
+    },
+    {
+      "category": "Common Native Slang",
+      "date": "2027-01-02"
+    },
+    {
+      "category": "Kindness",
+      "date": "2027-01-02"
+    },
+    {
+      "category": "Family & Home",
+      "date": "2027-01-02"
     }
   ],
-  "last_updated": "2027-01-01T21:22:49.919453"
+  "last_updated": "2027-01-02T19:30:04.403986"
 }
